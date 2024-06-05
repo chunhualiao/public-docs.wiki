@@ -19,3 +19,6 @@ AutoCoder 是国人祝威廉团队在 3 月 18 日首次发布的命令行版 De
 
 Devika 是一个富有主动性的AI软件工程师，依托于Claude 3能够理解人类的高级指令，把这些指令分解成具体步骤，搜集所需的信息，并据此编写代码来完成既定目标。
 * https://github.com/stitionai/devika
+
+4月3日，普林斯顿大学的NLP团队开发了一个开源AI程序员SWE-agent，它利用GPT-4模型在GitHub存储库中自动解决问题。
+* https://github.com/princeton-nlp/SWE-agent
