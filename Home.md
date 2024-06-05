@@ -5,4 +5,17 @@ value
 * articles, codes, presentations, 
 * Automation
 
+## AI Software Engineer
+
+OpenDevin：https://github.com/OpenDevin/OpenDevin
+
 [[SWE-Bench]]
+
+3 月 13 日，微软提交了一篇关于全自动软件开发框架的论文AutoDev，还介绍了多智能体协同（Multi-Agent）的概念。
+* https://arxiv.org/pdf/2403.08299.pdf
+
+AutoCoder 是国人祝威廉团队在 3 月 18 日首次发布的命令行版 Devin。
+* https://github.com/allwefantasy/auto-coder
+
+Devika 是一个富有主动性的AI软件工程师，依托于Claude 3能够理解人类的高级指令，把这些指令分解成具体步骤，搜集所需的信息，并据此编写代码来完成既定目标。
+* https://github.com/stitionai/devika
