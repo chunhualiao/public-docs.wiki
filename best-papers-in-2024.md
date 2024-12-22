@@ -1,3 +1,5 @@
+[[best papers in 2023]]
+
 In 2024, several prestigious conferences in artificial intelligence (AI) and machine learning (ML) showcased groundbreaking research. Below is a curated list of the top 10 conferences, along with some of the most notable papers presented at each event:
 
 **1. Conference on Neural Information Processing Systems (NeurIPS) 2024**
