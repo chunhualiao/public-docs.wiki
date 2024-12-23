@@ -37,6 +37,21 @@ List
 https://rdi.berkeley.edu/
 <img width="592" alt="Screenshot 2024-12-22 at 8 45 11 PM" src="https://github.com/user-attachments/assets/3f484ba5-136b-487c-9f0d-7e8cd7949c7d" />
 * https://llmagents-learning.org/slides/intro.pdf
+
+## Tool Use
+
+Tools could be
+* search engines
+* calculators
+* task specific models
+* APIs
+
+Unnatural format requires task/tool-specific fine-tuning
+
+papers
+* TALM: Tool Augmented Language Models
+* Toolformer: Language Models Can Teach Themselves to Use Tools
+
 ## Courses
 
 Large Language Model Agents
@@ -45,7 +60,8 @@ https://llmagents-learning.org/f24
 
 ## Benchmarks
 
-[[GAIA]]
+[[benchmark]]
+* [[GAIA]]
 
 ## Hackathons
 
