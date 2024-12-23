@@ -8,7 +8,7 @@ Why LLM Agents?
 
 
 Domains
-* code generation: Cursor, Github Copilot, Devin, Replit...
+* [[code generation]]: Cursor, Github Copilot, Devin, Replit...
 * workflow automation: Microsoft Copilot, Multi-On
 * personal assistant: Google Astra, OpenAI GPT-ro
 * Robotics: Figure AI, Tesla Optimus
