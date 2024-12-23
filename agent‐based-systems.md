@@ -52,6 +52,10 @@ papers
 * TALM: Tool Augmented Language Models
 * Toolformer: Language Models Can Teach Themselves to Use Tools
 
+## prompting techniques
+
+[[Reflexion]]: Language Agents with Verbal Reinforcement Learning
+
 ## Courses
 
 Large Language Model Agents
