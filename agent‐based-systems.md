@@ -54,7 +54,9 @@ papers
 
 ## prompting techniques
 
-[[Reflexion]]: Language Agents with Verbal Reinforcement Learning
+[[Reflexion]]: Language Agents with Verbal Reinforcement Learning, 2023
+
+FireAct: Toward Language Agent Fine-tuning, 2023
 
 ## Courses
 
