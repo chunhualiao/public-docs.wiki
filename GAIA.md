@@ -1,3 +1,5 @@
+[[benchmark]]
+
 GAIA (General AI Assistants) benchmark consists of 466 questions designed to evaluate next-generation LLMs with augmented capabilities[1][3]. These tasks assess fundamental abilities such as:
 
 1. Reasoning
