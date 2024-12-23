@@ -5,7 +5,16 @@ Why LLM Agents?
 * Leveraging external tools and retrieving from external knowledge expand LLM’s capabilities
 * task decomposition: allocation of subtasks to specialized modules
 
+## Challenges
 
+List
+* Reasoning and planning: LLM agents tend to make mistakes when performing complex tasks end-to-end
+* Embodiment and learning from environment feedback
+  * LLM agents are not yet efficient at recovering from mistakes for long-horizon tasks
+  * Continuous learning, self-improvement
+  * Multimodal understanding, grounding and world models
+* safety and privacy: LLMs are susceptible to adversarial attacks, can emit harmful messages and leak private data
+* human-agent interaction, ethics: How to effectively control the LLM agent behavior, and design the interaction mode between humans and LLM agents
 
 ## Domains
 * [[code generation]]: Cursor, Github Copilot, Devin, Replit...
