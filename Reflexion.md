@@ -1,4 +1,4 @@
-Reflexion: Language Agents with Verbal Reinforcement Learning
+Reflexion: Language Agents with Verbal Reinforcement Learning, 2023
 
 The paper "Reflexion: Language Agents with Verbal Reinforcement Learning" introduces a novel framework for reinforcing language agents through linguistic feedback rather than traditional weight updates[1][3]. Key aspects of the Reflexion framework include:
 
