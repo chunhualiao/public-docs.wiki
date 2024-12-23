@@ -1,5 +1,11 @@
 ## Basics
 
+agent
+* An “intelligent” system that interacts with some “environment”
+  * Physical environments: robot, autonomous car, …
+  * Digital environments: DQN for Atari, Siri, AlphaGo, …
+  * Humans as environments: chatbot
+
 Why LLM Agents?
 * Solving real-world tasks typically involves a trial-and-error process
 * Leveraging external tools and retrieving from external knowledge expand LLM’s capabilities
