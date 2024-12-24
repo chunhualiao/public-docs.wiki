@@ -1,3 +1,5 @@
+[[Bayesian optimization]]
+
 You've done a great job in describing the class of algorithms that iteratively refine solutions using feedback mechanisms! Your explanation covers the key characteristics and provides a good overview of common examples.
 
 Let's refine the terminology and discuss common names used in literature to describe this class of algorithms.
