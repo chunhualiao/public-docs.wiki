@@ -1,14 +1,50 @@
 [[Bayesian optimization]]
 
-Monte Carlo Methods
-* Monte Carlo Tree Search (MCTS)
-* Random Sampling methods
+Popular generic and iterative, feedback-driven algorithms widely used across diverse application domains include:
 
-Game Theory and Mechanism Design:
-* Nash Equilibrium computation
-* Auction algorithms
+1. **Gradient Descent and Its Variants**:
+   - Iteratively optimizes functions by moving in the direction of the negative gradient to find local minima.
+   - Applications: Machine learning, neural networks, and optimization problems.
 
-You've done a great job in describing the class of algorithms that iteratively refine solutions using feedback mechanisms! Your explanation covers the key characteristics and provides a good overview of common examples.
+2. **Genetic Algorithms**:
+   - Inspired by natural selection, these algorithms use mechanisms like mutation, crossover, and selection to optimize problems.
+   - Applications: Scheduling, design optimization, and problem-solving in complex systems.
+
+3. **Monte Carlo Methods**:
+   - Uses randomness to solve problems that might be deterministic in principle.
+   - Applications: Simulation, numerical integration, and probabilistic systems modeling.
+
+4. **Bayesian Optimization**:
+   - Utilizes Bayes' theorem to iteratively update predictions and optimize objective functions.
+   - Applications: Hyperparameter tuning in machine learning models.
+
+5. **Simulated Annealing**:
+   - Mimics the annealing process in metallurgy to escape local optima and find a global optimum.
+   - Applications: Operations research, scheduling, and optimization.
+
+6. **Expectation-Maximization (EM)**:
+   - Iteratively improves estimates of model parameters by alternating between expectation (E) and maximization (M) steps.
+   - Applications: Statistical data modeling and clustering.
+
+7. **Markov Chain Monte Carlo (MCMC)**:
+   - Generates samples from complex probability distributions using Markov chains.
+   - Applications: Bayesian inference and sampling.
+
+8. **Q-Learning and Reinforcement Learning**:
+   - Uses feedback to learn optimal actions within an environment by maximizing cumulative rewards.
+   - Applications: Game AI, robotics, and dynamic system optimization.
+
+9. **Trust Region Methods**:
+   - Focus on a region around the current solution and solve a sub-problem within it to ensure convergence.
+   - Applications: Nonlinear optimization and control problems.
+
+10. **Iterative Closest Point (ICP)**:
+    - Iteratively minimizes the difference between two point clouds.
+    - Applications: Computer vision and 3D modeling.
+
+These algorithms leverage iterative feedback loops to refine solutions and adapt to diverse computational challenges. They are foundational in fields ranging from artificial intelligence and robotics to statistical modeling and operational research.
+
+## Terminology
 
 Let's refine the terminology and discuss common names used in literature to describe this class of algorithms.
 
