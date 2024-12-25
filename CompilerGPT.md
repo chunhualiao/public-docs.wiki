@@ -1,4 +1,4 @@
-For building a multi-agent system to guide developers in understanding and acting on compiler optimization reports, AutoGen appears to be the most suitable framework. Here's why:
+For building a multi-agent system to guide developers in understanding and acting on compiler optimization reports, [[AutoGen]] appears to be the most suitable framework. Here's why:
 
 1. Conversational approach: AutoGen's conversational model is ideal for interacting with developers, allowing for a more intuitive and user-friendly experience when discussing compiler optimization reports[3].
 
