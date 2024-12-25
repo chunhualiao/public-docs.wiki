@@ -1,4 +1,34 @@
 
+Based on the search results, I've created a comparison table of key features for the multi-agent frameworks mentioned:
+
+| Feature | LangChain/LangGraph | AutoGen | CrewAI | MetaGPT | Semantic Kernel |
+|---------|---------------------|---------|--------|---------|-----------------|
+| Multi-Agent Support | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Tool Coverage | Extensive | Modular | Extensive | Not specified | Extensive |
+| Memory Support | Comprehensive | Conversation-driven | Comprehensive | Not specified | Not specified |
+| Ease of Use | Moderate | High | High | High | High |
+| Structured Output | Strong | Not specified | Strong | ✅ | ✅ |
+| Documentation | Extensive | Not specified | Extensive | Not specified | Extensive |
+| Code Execution | ✅ | Strong | ✅ | ✅ | ✅ |
+| Human-in-the-Loop | ✅ | ✅ | ✅ | Not specified | Not specified |
+| Customization | High | High | High | High | High |
+| Open-source LLM Support | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Unique Feature | Graph-based approach | Docker support | Role-based design | SOP integration | Planner function |
+
+This table provides a high-level comparison of the key features across the mentioned frameworks. It's important to note that the information is based on the available search results, and some features may not be explicitly mentioned for all frameworks[1][4][8].
+
+Citations:
+* [1] https://www.cnblogs.com/lightsong/p/18415539
+* [2] https://smythos.com/ai-agents/ai-agent-builders/metagpt-vs-you-ai/
+* [3] https://learn.microsoft.com/en-us/semantic-kernel/overview/
+* [4] https://www.reddit.com/r/AutoGPT/comments/1asf368/crewai_vs_autogen_for_code_execution_ai_agents/
+* [5] https://arxiv.org/html/2308.00352v7
+* [6] https://www.infoworld.com/article/2518084/semantic-kernel-diving-into-microsofts-ai-orchestration-sdk.html
+* [7] https://sourceforge.net/software/compare/AutoGen-vs-LangChain-vs-MetaGPT/
+* [8] https://www.ibm.com/think/topics/metagpt
+* [9] https://learn.microsoft.com/en-us/semantic-kernel/concepts/text-search/
+* [10] https://docs.deepwisdom.ai/main/en/guide/get_started/introduction.html
+
 Several popular frameworks have emerged to help developers create multi-agent solutions using large language models (LLMs). These frameworks enable the creation of sophisticated AI systems that can tackle complex problems through collaboration between multiple specialized agents. Here are some of the most notable options:
 
 ## LangChain
