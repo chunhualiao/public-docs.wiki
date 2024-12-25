@@ -60,7 +60,7 @@ prompting techniques
 
 FireAct: Toward Language Agent Fine-tuning, 2023
 
-AutoGen: mutil-agent conversation programming
+[[AutoGen]]: mutil-agent conversation programming // seems popular
 
 Langraph:graph-based control flow
 
