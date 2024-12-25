@@ -41,7 +41,10 @@ LangChain is a widely-used open-source framework for building LLM-powered applic
 
 LangChain is known for its flexibility in designing complex agent behaviors and easy integration with various data sources and external tools[1].
 
-## AutoGen
+## AutoGen or AG2
+[[AutoGen]]
+
+https://github.com/orgs/ag2ai/repositories
 
 Developed by Microsoft, AutoGen is a framework for building multi-agent conversational systems. Key features include:
 
