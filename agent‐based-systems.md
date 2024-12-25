@@ -52,11 +52,19 @@ papers
 * TALM: Tool Augmented Language Models
 * Toolformer: Language Models Can Teach Themselves to Use Tools
 
-## prompting techniques
+## Frameworks: 
+
+prompting techniques
 
 [[Reflexion]]: Language Agents with Verbal Reinforcement Learning, 2023
 
 FireAct: Toward Language Agent Fine-tuning, 2023
+
+AutoGen: mutil-agent conversation programming
+
+Langraph:graph-based control flow
+
+CrewAI: high-level static agent-task workflow 
 
 ## Courses
 
