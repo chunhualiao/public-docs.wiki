@@ -7,6 +7,7 @@ common challenges , remember issues related to [[CompilerGPT]].
 * adding new reproducers or regression tests
 * high costs: lots of tokens consumed when providing history and running using many iterations. 
 * sensitive to the choices of prompts, LLMs used, temperatures, examples in context, etc. 
+* interacting with a wide range of different entities in the development ecosystems: terminals, web browsers, build systems, continuous integration systems, github issue trackers, wiki, word docs, compilers, debuggers, etc. 
 
 [[AutoCodeRover]]
 
