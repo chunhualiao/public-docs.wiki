@@ -1,4 +1,10 @@
-common challenges , remember issues related to [[CompilerGPT]].
+common challenges , remember issues related to [[CompilerGPT]]. also key steps in software engineering
+* understanding complex and evolving software requirements for a domain: must be an iterative process, with domain knowledge
+* designing correct and efficient algorithms
+* understanding hardware to write codes implementing the algorithms
+* handling edge cases as the work progress
+* able to debug problems and correct errors
+* collaborate and communicate with stakeholders: customers, product managers, QA, sales, finance??
 * large code bases vs limited context window sizes of LLMs
 * may need accompanying program analyses besides text form codes: AST, CFG, data-flow analysis, domain knowledge, etc. 
 * halluciations of LLMs: incorrect outputs
