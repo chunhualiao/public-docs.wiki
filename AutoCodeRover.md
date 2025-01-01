@@ -28,3 +28,17 @@ Difficulty in reasoning about bug locations, root cause analysis, and patch writ
 
 
 <p>Furthermore, the paper explores augmenting AutoCodeRover with program analysis techniques like Spectrum-based Fault Localization (SBFL) when test suites are available.  SBFL helps reveal relevant methods not explicitly mentioned in the issue description, further enhancing the context retrieval process and potentially leading to higher repair efficacy.</p></body></html>
+
+## AST
+
+The paper emphasizes using the **Abstract Syntax Tree (AST) representation of the codebase instead of simply viewing it as a collection of files**. This is a key aspect of AutoCodeRover's software engineering-oriented approach. 
+
+Here's why the paper advocates for using AST:
+
+* **Working on ASTs allows for a more precise and structured understanding of the code**. It goes beyond simple text-based analysis and enables the system to understand the relationships between different code elements (classes, methods, variables, etc.).
+* **This structured understanding is crucial for effectively identifying and retrieving relevant code context during the context retrieval stage**. By understanding the code's structure, AutoCodeRover can more accurately pinpoint potential bug locations and gather relevant information for patch generation.
+* **The use of ASTs facilitates code search that resembles human developers' processes**.  Human developers often think in terms of code structure and relationships when debugging or adding features. AutoCodeRover aims to mimic this approach, leading to more effective use of the context provided to the LLM.
+
+The paper **doesn't explicitly present a separate experiment to isolate and prove the effectiveness of using AST compared to a file-based approach**. However, its overall results on benchmark datasets, particularly the higher efficacy and lower token cost compared to the baseline (Swe-agent, which treats the codebase as a collection of files), suggest that working with ASTs contributes to AutoCodeRover's success.
+
+The paper's argument for ASTs lies in its ability to enable more sophisticated and human-like code search, which, combined with LLMs, leads to better performance in resolving GitHub issues. 
