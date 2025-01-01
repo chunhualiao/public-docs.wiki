@@ -29,6 +29,53 @@ Difficulty in reasoning about bug locations, root cause analysis, and patch writ
 
 <p>Furthermore, the paper explores augmenting AutoCodeRover with program analysis techniques like Spectrum-based Fault Localization (SBFL) when test suites are available.  SBFL helps reveal relevant methods not explicitly mentioned in the issue description, further enhancing the context retrieval process and potentially leading to higher repair efficacy.</p></body></html>
 
+## Code Search 
+
+You are right to highlight the **stratified context retrieval** process as a key contributor to AutoCodeRover's effectiveness. This iterative search strategy enables the LLM agent to navigate the codebase intelligently, gathering only the necessary information while avoiding overwhelming the LLM with excessive code context. 
+
+Let's break down how this process works using an example inspired by the paper's motivating example (Section 3, Figure 1) and the context retrieval APIs (Table 1). Imagine a GitHub issue requesting a feature addition to the class "ShoppingCart" in an e-commerce project. The issue description mentions the need to modify the "addItem" method and potentially the "calculateTotal" method for this new feature.
+
+**Stratum 1 (Initial Search):**
+
+* **Available Context:** The initial context only includes the GitHub issue description mentioning "ShoppingCart", "addItem", and "calculateTotal".
+
+* **LLM Agent Decision:** Based on these keywords, the LLM agent might decide to start by gathering information about the core class involved.
+
+* **API Invocations:** 
+    * `search_class("ShoppingCart")`
+
+* **Results:** This invocation returns the signature of the "ShoppingCart" class, potentially revealing additional methods and their signatures.
+
+**Stratum 2 (Refining the Search):**
+
+* **Available Context:** The context now includes the issue description and the signature of the "ShoppingCart" class. 
+
+* **LLM Agent Decision:**  The agent notices that the "addItem" method is indeed present in the "ShoppingCart" class signature, but the "calculateTotal" method is not. However, the signature reveals a new potentially relevant method, "updateTotal".
+
+* **API Invocations:**
+    * `search_method_in_class("addItem", "ShoppingCart")`  (to retrieve the implementation of "addItem")
+    * `search_method_in_class("updateTotal", "ShoppingCart")` (to explore the newly discovered method)
+
+* **Results:** These invocations return the implementations of the "addItem" and "updateTotal" methods.  
+
+**Stratum 3 (Analyzing and Deciding):**
+
+* **Available Context:** The context now includes the issue description, the "ShoppingCart" class signature, and the implementations of "addItem" and "updateTotal".
+
+* **LLM Agent Decision:** The LLM analyzes the gathered information. It determines that the "addItem" method needs modification as specified in the issue, and the "updateTotal" method seems closely related to the desired functionality of "calculateTotal".  The agent decides that it has sufficient context to proceed to patch generation.
+
+* **Buggy Locations:** The agent identifies "ShoppingCart.addItem" and "ShoppingCart.updateTotal" as the locations requiring modification for the new feature.
+
+**Key Advantages of Stratified Search:**
+
+* **Iterative Refinement:**  Each stratum builds upon the information gathered in the previous steps, allowing the LLM agent to refine its search and focus on increasingly specific areas of the codebase.
+* **Controlled Context:** The agent only retrieves the necessary information, avoiding overloading the LLM with irrelevant code. This controlled context enhances the LLM's understanding of the issue and its efficiency in generating relevant patches.
+* **Mimicking Human Developers:** The stratified search process resembles how human developers might approach a similar task, progressively gathering information and narrowing down their focus as they gain a better understanding of the issue.
+
+This strategic context retrieval process, combined with the capabilities of LLMs, significantly contributes to AutoCodeRover's ability to effectively and efficiently resolve real-life GitHub issues. 
+
+
+
 ## AST
 
 The paper emphasizes using the **Abstract Syntax Tree (AST) representation of the codebase instead of simply viewing it as a collection of files**. This is a key aspect of AutoCodeRover's software engineering-oriented approach. 
