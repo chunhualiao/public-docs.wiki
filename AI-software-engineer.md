@@ -1,6 +1,11 @@
 common challenges , remember issues related to [[CompilerGPT]]. also key steps in software engineering
 
 [[AI software engineer:challenge]]
+* for existing code bases: any changes involve several distinct tasks
+  * find relevant code portions: search from issue descriptions or requirements
+  * decide what changes to appy: generating patches
+  * ensure correctness of the changes
+
 
 Solutions
 * first, narrow down the scope by focusing on one or two key tasks of the entire software engineering task list: such as doc generation , bug fixes, feature additions, etc. 
