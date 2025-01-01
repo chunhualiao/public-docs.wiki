@@ -1,3 +1,12 @@
+common challenges , remember issues related to [[CompilerGPT]].
+* large code bases vs limited context window sizes of LLMs
+* halluciations of LLMs: incorrect outputs
+* complex and varying testing processes
+* randomness of LLMs for output patches/changes
+* adding new reproducers or regression tests
+* high costs: lots of tokens consumed when providing history and running using many iterations. 
+* sensitive to the choices of prompts, LLMs used, temperatures, examples in context, etc. 
+
 [[AutoCodeRover]]
 
 https://arxiv.org/pdf/2411.01114
