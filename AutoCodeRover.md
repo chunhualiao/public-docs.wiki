@@ -153,3 +153,16 @@ However, the paper focuses on presenting AutoCodeRover as a complete system that
 
 While the lack of explicit ablation studies might limit the granular analysis of individual components, the paper's comprehensive evaluation and insightful case studies provide sufficient evidence to support the effectiveness of AutoCodeRover's design and its key contributions to the field of autonomous software engineering. 
 
+## Prompting for Patch Generation
+
+The source material doesn't explicitly detail the specific prompting techniques used to guide the patch generation LLM agent in AutoCodeRover. However, based on the paper's description and our conversation, the following elements are likely included in the prompts to effectively generate patches:
+
+* **Problem Statement:** The complete issue description from the GitHub issue, containing details of the bug or desired feature, is provided to the patch generation agent. This ensures the agent understands the task's requirements.
+* **Buggy Locations:**  The context retrieval stage culminates in identifying the specific code locations (classes, methods) that require modification. These locations are explicitly provided to the patch generation agent, guiding its focus.
+* **Relevant Context:** The history of context retrieval, including the invoked APIs, their results (class signatures, method implementations, code snippets), and any analysis performed by the context retrieval agent, is provided as context. This comprehensive information aids the agent in understanding the code's structure and relationships, and identifying the necessary changes.
+* **Patch Format Specification:** The agent is instructed to generate patches in a specific format. This might involve using a structured format like the one depicted in Figure 1, Step 4, to ensure the patch is easily understandable and applicable to the codebase.
+
+While the specific phrasing and structure of these prompts aren't described in detail, they likely leverage the principles of clear instruction and comprehensive context to guide the LLM agent in crafting relevant and effective patches. 
+
+**In essence, the prompting techniques aim to provide the patch generation agent with a clear understanding of the problem, the relevant code context, and the desired patch format.** This approach leverages the LLM's capabilities for code generation and modification while incorporating the guidance and structure necessary for effective program repair. 
+ 
