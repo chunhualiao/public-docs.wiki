@@ -67,3 +67,13 @@ While AutoCodeRover effectively uses the AST and issue descriptions for context 
 The paper demonstrates this benefit through the example of issue "django-13964". Here, SBFL identified suspicious methods related to the bug, even though the issue description highlighted misleading classes. This enabled AutoCodeRover to retrieve the correct context and generate a successful patch.
 
 **In conclusion, SBFL acts as a powerful complement to AutoCodeRover's existing code search strategies, enhancing its context retrieval process and ultimately contributing to its ability to resolve real-life GitHub issues.**
+
+
+Question: I am not sure how many real github issues that can have both passing and failing tests. How many percentage of the benchmarks used in the paper meet the criteria of SBFL?
+
+The paper acknowledges that having a test suite with both passing and failing tests, a requirement for using SBFL,  is **"not always available in the real world"**. This implies that not all GitHub issues in their benchmarks would meet the criteria for applying SBFL.
+
+However, the paper **doesn't explicitly state the percentage of benchmark issues that have corresponding test suites**. The evaluation using SBFL ("ACR-sbﬂ" in Table 2) is conducted on SWE-bench lite, which comprises 300 real-life GitHub issues. While the paper mentions that SWE-bench lite provides developer-written test cases for each task instance, it doesn't specify whether all 300 instances have both passing and failing tests. 
+
+Therefore, based on the information provided in the paper, we cannot definitively determine the exact percentage of benchmark issues suitable for SBFL analysis.  
+
