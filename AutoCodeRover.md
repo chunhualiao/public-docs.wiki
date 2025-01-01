@@ -42,3 +42,28 @@ Here's why the paper advocates for using AST:
 The paper **doesn't explicitly present a separate experiment to isolate and prove the effectiveness of using AST compared to a file-based approach**. However, its overall results on benchmark datasets, particularly the higher efficacy and lower token cost compared to the baseline (Swe-agent, which treats the codebase as a collection of files), suggest that working with ASTs contributes to AutoCodeRover's success.
 
 The paper's argument for ASTs lies in its ability to enable more sophisticated and human-like code search, which, combined with LLMs, leads to better performance in resolving GitHub issues. 
+
+
+## SBFL
+
+Spectrum-Based Fault Localization (SBFL) is a debugging technique that helps pinpoint potential bug locations in a program by analyzing the execution behavior of passing and failing test cases.  Here's how it works:
+
+1. **Test Suite Execution:** A test suite containing both passing and failing tests is executed, recording the execution trace of each test. This trace often includes information about which program elements (e.g., statements, methods) were executed during the test.
+
+2. **Suspiciousness Score Calculation:** SBFL techniques analyze the execution traces and assign a "suspiciousness score" to different program elements based on how frequently they were executed in failing tests compared to passing tests. Several metrics exist for calculating these scores, such as Tarantula and Ochiai.
+
+3. **Ranking Suspicious Elements:** Program elements are ranked based on their suspiciousness scores, with those having higher scores considered more likely to be faulty.
+
+**How SBFL Helps AutoCodeRover:**
+
+While AutoCodeRover effectively uses the AST and issue descriptions for context retrieval, SBFL provides additional insights not explicitly stated in the issue text.  This complements AutoCodeRover's goals in several ways:
+
+* **Revealing Hidden Hints:** SBFL identifies suspicious methods based on test execution behavior, potentially uncovering methods related to the issue but not mentioned in the description.  This expands the pool of potential "hints" for AutoCodeRover's context retrieval agent.
+
+* **Prioritizing Code Search:** By incorporating SBFL results, the LLM agent can prioritize searching for methods with higher suspiciousness scores, potentially leading to faster and more accurate bug localization.
+
+* **Cross-Referencing Information:** The LLM agent can intelligently cross-reference information from both the issue description and SBFL results, focusing on methods that are both mentioned in the description and have high suspiciousness scores.
+
+The paper demonstrates this benefit through the example of issue "django-13964". Here, SBFL identified suspicious methods related to the bug, even though the issue description highlighted misleading classes. This enabled AutoCodeRover to retrieve the correct context and generate a successful patch.
+
+**In conclusion, SBFL acts as a powerful complement to AutoCodeRover's existing code search strategies, enhancing its context retrieval process and ultimately contributing to its ability to resolve real-life GitHub issues.**
