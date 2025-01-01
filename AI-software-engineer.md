@@ -3,7 +3,7 @@ common challenges , remember issues related to [[CompilerGPT]]. also key steps i
 [[AI software engineer:challenge]]
 
 Solutions
-* focus on one or two key tasks: such as doc generation , bug fixes, feature additions, etc. 
+* first, narrow down the scope by focusing on one or two key tasks of the entire software engineering task list: such as doc generation , bug fixes, feature additions, etc. 
 
 
 [[AutoCodeRover]]
