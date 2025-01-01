@@ -74,6 +74,19 @@ Let's break down how this process works using an example inspired by the paper's
 
 This strategic context retrieval process, combined with the capabilities of LLMs, significantly contributes to AutoCodeRover's ability to effectively and efficiently resolve real-life GitHub issues. 
 
+## How to prepare for code search?
+
+The paper doesn't explicitly detail how the context retrieval APIs gain knowledge of a new code base before processing user queries. However, based on the paper's description of AutoCodeRover's workflow and the functionality of these APIs, a **preparation step involving code analysis is likely required.**
+
+Here's a plausible explanation:
+
+* **Parsing into Abstract Syntax Tree (AST):** When a new codebase is introduced, AutoCodeRover likely performs an initial analysis of the entire project. This analysis would involve parsing the code into an Abstract Syntax Tree (AST), which represents the code's structural elements and relationships between them (classes, methods, variables, etc.).  
+* **Indexing for Efficient Search:** The context retrieval APIs then use this AST representation to efficiently search for specific elements. This might involve indexing the AST, creating lookup tables, or using other data structures that allow for quick retrieval of information about classes, methods, and code snippets. 
+* **Local Execution:** The paper mentions that these APIs run "locally" when invoked by the LLM agent. This suggests that the prepared AST representation and any associated search mechanisms are stored locally, enabling fast and efficient codebase exploration without relying on external resources.
+
+Therefore, before interacting with user queries, **AutoCodeRover probably performs a preliminary analysis of the new codebase, creating an AST-based representation and setting up efficient search mechanisms.** This preparation step ensures that the context retrieval APIs can effectively navigate the codebase and retrieve relevant information when invoked by the LLM agent during the stratified search process.
+
+This implicit preparation step is crucial for AutoCodeRover's efficiency and effectiveness in resolving GitHub issues. It enables the system to understand the code's structure and relationships, facilitating the precise and targeted retrieval of context, which ultimately contributes to its improved performance compared to file-based approaches that lack this deeper understanding of the codebase. 
 
 
 ## AST
