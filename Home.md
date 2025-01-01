@@ -8,3 +8,7 @@ value
 ## AI Software Engineer
 
 [[AI software engineer]]
+
+## AI scientist
+
+[[AI scientist]]
