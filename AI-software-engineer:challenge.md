@@ -23,6 +23,9 @@ Below is a more complete list of challenges when building AI-based systems to au
 - **Handling Edge Cases**
   - **Robustness**: Ensuring the system correctly handles unexpected or rare inputs and situations.
 
+- **Supporting new features**
+  - 
+
 ## **3. Coding and Implementation**
 
 - **Understanding Hardware Constraints**
