@@ -77,3 +77,19 @@ However, the paper **doesn't explicitly state the percentage of benchmark issues
 
 Therefore, based on the information provided in the paper, we cannot definitively determine the exact percentage of benchmark issues suitable for SBFL analysis.  
 
+
+## Missing ablation studies?
+
+Based on our conversation and the information presented in the paper, it is **fair to say that the paper does not include traditional ablation studies**. 
+
+Here's why:
+
+* **No Direct Comparison for AST Effectiveness:** While the paper strongly advocates for using the Abstract Syntax Tree (AST) representation, it doesn't include a separate experiment that directly compares the performance of AutoCodeRover with and without ASTs. The paper's argument for ASTs relies on its overall improved results and the conceptual advantages it offers for code understanding and search.
+* **SBFL as Augmentation, Not Isolation:** The paper explores the benefits of integrating Spectrum-Based Fault Localization (SBFL), but it doesn't isolate the impact of SBFL through a controlled experiment where other variables are held constant. Instead, SBFL is used as an additional feature when test suites are available, demonstrating its value as a complementary technique rather than quantifying its individual contribution to the performance improvement.
+
+**Traditional ablation studies involve systematically removing or disabling individual components of a system to measure their specific impact on overall performance.** This allows for a more precise understanding of each component's contribution.  
+
+However, the paper focuses on presenting AutoCodeRover as a complete system that combines multiple techniques (AST, stratified context retrieval, SBFL integration) to achieve its goals. The evaluation primarily emphasizes the overall effectiveness and efficiency compared to baselines, highlighting the benefits of the integrated approach.
+
+While the lack of explicit ablation studies might limit the granular analysis of individual components, the paper's comprehensive evaluation and insightful case studies provide sufficient evidence to support the effectiveness of AutoCodeRover's design and its key contributions to the field of autonomous software engineering. 
+
