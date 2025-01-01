@@ -3,6 +3,8 @@ common challenges , remember issues related to [[CompilerGPT]]. also key steps i
 ## Benchmarks and leaderboards
 
 https://www.swebench.com/
+* focus on the Verified Leaderboard
+
 
 ## Challenges
 [[AI software engineer:challenge]]
@@ -18,6 +20,8 @@ https://www.swebench.com/
 
 
 ## Example systems 
+
+OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 
 [[AutoCodeRover]]
 
