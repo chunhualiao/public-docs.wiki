@@ -1,5 +1,6 @@
 common challenges , remember issues related to [[CompilerGPT]].
 * large code bases vs limited context window sizes of LLMs
+* may need accompanying program analyses besides text form codes: AST, CFG, data-flow analysis, domain knowledge, etc. 
 * halluciations of LLMs: incorrect outputs
 * complex and varying testing processes
 * randomness of LLMs for output patches/changes
