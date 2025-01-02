@@ -6,15 +6,12 @@ https://www.swebench.com/
 * focus on the Verified Leaderboard
 <img width="1156" alt="Screenshot 2025-01-01 at 7 32 11 PM" src="https://github.com/user-attachments/assets/5ba65868-f083-4105-8d6c-1d2a4affca7b" />
 
-
-
 ## Challenges
 [[AI software engineer:challenge]]
 * for existing code bases: any changes involve several distinct tasks
   * find relevant code portions: search from issue descriptions or requirements
   * decide what changes to appy: generating patches
   * ensure correctness of the changes
-
 
 ## Solutions
 * first, narrow down the scope by focusing on one or two key tasks of the entire software engineering task list: such as doc generation , bug fixes, feature additions, etc. 
@@ -23,7 +20,7 @@ https://www.swebench.com/
 
 ## Example systems 
 
-OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
+[[OpenHands]] + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 
 [[AutoCodeRover]]
 
