@@ -4,6 +4,8 @@ common challenges , remember issues related to [[CompilerGPT]]. also key steps i
 
 https://www.swebench.com/
 * focus on the Verified Leaderboard
+<img width="1156" alt="Screenshot 2025-01-01 at 7 32 11 PM" src="https://github.com/user-attachments/assets/5ba65868-f083-4105-8d6c-1d2a4affca7b" />
+
 
 
 ## Challenges
@@ -26,9 +28,6 @@ OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 [[AutoCodeRover]]
 
 https://arxiv.org/pdf/2411.01114
-
-![Screenshot 2024-12-30 at 9 15 04 AM](https://github.com/user-attachments/assets/20372162-1893-447f-8b62-d74ab7e15a48)
-
 
 OpenDevin：https://github.com/OpenDevin/OpenDevin
 
