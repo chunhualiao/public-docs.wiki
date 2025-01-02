@@ -20,7 +20,7 @@ https://www.swebench.com/
 
 ## Example systems 
 
-[[OpenHands]] + CodeAct v2.1 (claude-3-5-sonnet-20241022)
+[[OpenHands]] + [[CodeAct]] v2.1 (claude-3-5-sonnet-20241022)
 
 [[AutoCodeRover]]
 
