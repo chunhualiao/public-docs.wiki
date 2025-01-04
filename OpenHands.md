@@ -19,6 +19,8 @@ Remember to:
 
 # Repository configuration
 
+https://docs.all-hands.dev/modules/usage/prompting/customization
+
 You can customize OpenHands' behavior for your repository by creating a .openhands directory in your repository's root. At minimum, it should contain the file .openhands/microagents/repo.md, which includes instructions that will be given to the agent every time it works with this repository.
 
 We suggest including the following information:
