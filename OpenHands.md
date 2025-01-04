@@ -17,6 +17,17 @@ Remember to:
 * Provide as much context as possible.
 * Commit and push frequently.
 
+# Repository configuration
+
+You can customize OpenHands' behavior for your repository by creating a .openhands directory in your repository's root. At minimum, it should contain the file .openhands/microagents/repo.md, which includes instructions that will be given to the agent every time it works with this repository.
+
+We suggest including the following information:
+* Repository Overview: A brief description of your project's purpose and architecture.
+* Directory Structure: Key directories and their purposes.
+* Development Guidelines: Project-specific coding standards and practices.
+* Testing Requirements: How to run tests and what types of tests are required.
+* Setup Instructions: Steps needed to build and run the project.
+
 
 # OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 
