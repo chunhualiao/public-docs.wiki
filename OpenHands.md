@@ -1,11 +1,21 @@
 [[OpenHands vs Cline]]
 
+# Overview
+
 Integrated environment with support for
 * chatting with agents
 * terminal
 * coding:  str_replace_editor // ?? patching generation and applying the patches. 
 * web browsing
 * Jupyter
+
+# Tips
+
+Remember to:
+* Keep your tasks small.
+* Be as specific as possible.
+* Provide as much context as possible.
+* Commit and push frequently.
 
 
 # OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
