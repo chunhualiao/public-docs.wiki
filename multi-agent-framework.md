@@ -31,6 +31,10 @@ Citations:
 
 Several popular frameworks have emerged to help developers create multi-agent solutions using large language models (LLMs). These frameworks enable the creation of sophisticated AI systems that can tackle complex problems through collaboration between multiple specialized agents. Here are some of the most notable options:
 
+## Agents with human characters
+
+we rely on the Sotopia platform (Zhou et al., 2024), which supports the creation of simulated human characters with LLMs. Each simulated colleague is equipped with a detailed profile that includes their name, role, responsibilities, and project affiliations.
+
 ## LangChain
 
 LangChain is a widely-used open-source framework for building LLM-powered applications. It offers:
