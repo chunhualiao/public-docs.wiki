@@ -2,7 +2,7 @@
 
 Integrated environment with support for
 * terminal
-* coding
+* coding:  str_replace_editor // ?? patching generation and applying the patches. 
 * web browsing
 
 
