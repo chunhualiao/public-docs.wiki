@@ -1,5 +1,10 @@
 [[OpenHands vs Cline]]
 
+Integrated environment with support for
+* terminal
+* coding
+* web browsing
+
 
 # OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 
