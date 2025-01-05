@@ -2,6 +2,8 @@ common challenges , remember issues related to [[CompilerGPT]]. also key steps i
 
 ## Benchmarks and leaderboards
 
+[[SWE-bench]]
+
 https://www.swebench.com/
 * focus on the Verified Leaderboard
 <img width="1156" alt="Screenshot 2025-01-01 at 7 32 11 PM" src="https://github.com/user-attachments/assets/5ba65868-f083-4105-8d6c-1d2a4affca7b" />
