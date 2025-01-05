@@ -17,6 +17,13 @@ Remember to:
 * Provide as much context as possible.
 * Commit and push frequently.
 
+
+Based on these findings and community feedback, the following models have been verified to work reasonably well with OpenHands:
+* claude-3-5-sonnet (recommended)
+* gpt-4 / gpt-4o
+* llama-3.1-405b // llama-3.3? 
+* deepseek-v2.5  // deepseek-v3?
+
 # Repository configuration
 
 https://docs.all-hands.dev/modules/usage/prompting/customization
