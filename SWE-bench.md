@@ -4,6 +4,8 @@ TODO
 * how to run it using [[OpenHands]]
 
 
+https://gist.github.com/chunhualiao/31480c116ba97a15396f23e2568d7131  FAQ
+
 https://www.swebench.com/
 * focus on the Verified Leaderboard
 <img width="1156" alt="Screenshot 2025-01-01 at 7 32 11 PM" src="https://github.com/user-attachments/assets/5ba65868-f083-4105-8d6c-1d2a4affca7b" />
