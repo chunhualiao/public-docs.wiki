@@ -1,8 +1,5 @@
-TODO
-* read the paper
-* understand how to run it in general
 * how to run it using [[OpenHands]]
-
+  * https://github.com/All-Hands-AI/OpenHands/tree/main/evaluation/benchmarks/swe_bench
 
 
 https://www.swebench.com/
