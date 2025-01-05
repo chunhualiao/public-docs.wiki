@@ -13,7 +13,44 @@ https://www.swebench.com/
 
 https://gist.github.com/chunhualiao/31480c116ba97a15396f23e2568d7131  FAQ
 
+Summarized version
 
+
+
+### Succinct Summary of QA Pairs:
+
+**Q: How does SWE-bench handle multiple solutions to the same issue?**  
+**A:** SWE-bench supports diverse solutions by validating correctness through execution-based testing, ensuring task flexibility and robustness without restricting solutions to a specific structure.
+
+---
+
+**Q: How does SWE-bench find suitable repositories, issues, and PRs from GitHub?**  
+**A:** It uses a systematic pipeline: selects popular Python repositories with open-source licenses, filters PRs resolving issues and modifying tests, and validates them through automated testing, narrowing down from 90,000 PRs to 2,294 task instances.
+
+---
+
+**Q: What does a SWE-bench task instance look like?**  
+**A:** Each task includes a problem statement, codebase snapshot, fail-to-pass tests, and a reference patch. Example: Fixing identity matrix handling in `sympy` with provided issue details, test, and expected patch.
+
+---
+
+**Q: How to use SWE-bench to evaluate an LLM?**  
+**A:**  
+1. Select a task instance.  
+2. Prepare model input (e.g., issue description, relevant code).  
+3. Prompt the model to generate a patch.  
+4. Apply the patch, run tests, and evaluate results (e.g., task resolution and patch quality).  
+5. Aggregate metrics over multiple tasks for performance analysis.
+
+---
+
+**Q: Who identifies relevant code from large codebases?**  
+**A:** SWE-bench uses retrieval techniques (e.g., BM25) to narrow the context, while the model interprets the issue and modifies retrieved files. This balances task realism and computational feasibility.
+
+---
+
+**Q: Do SWE-bench leaderboard submissions use oracle retrieval? Why not?**  
+**A:** No, because oracle retrieval is unrealistic and unfair. Submissions rely on sparse retrieval methods to simulate real-world challenges, ensuring fair evaluation of models' problem-solving abilities.
 
 ## How to check submissions?
 
