@@ -1,7 +1,7 @@
 TODO
 * read the paper
 * understand how to run it in general
-* how to run it using [[AllHands]]
+* how to run it using [[OpenHands]]
 
 
 https://www.swebench.com/
