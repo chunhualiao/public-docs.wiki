@@ -4,7 +4,7 @@ Official docker!
 
 https://github.com/All-Hands-AI/OpenHands/tree/main/evaluation/benchmarks/swe_bench
 
-
+https://github.com/All-Hands-AI/OpenHands/issues/6045  Installation problem for developers. 
 
 how to run SWE-Bench using OpenHands CodeAct 2.1?
 
