@@ -1,5 +1,6 @@
 Welcome to the public-docs wiki!
 
+[[taxonomy]]
 
 value
 * articles, codes, presentations, 
