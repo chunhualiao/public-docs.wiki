@@ -7,3 +7,5 @@ The ai scientist: Towards fully automated open-ended scientific discovery. arXiv
 * The AI Scientist framework generates novel research ideas, writes code, conducts experiments, and creates a full scientific paper with an automated peer-review system to evaluate the work.
 
 SCIAgents: automating scientific discovery through multi-agent intelligent graph reasoning, Sep, 2024
+
+Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
