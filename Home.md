@@ -1,3 +1,5 @@
+[[technology tree]]
+
 Welcome to the public-docs wiki!
 
 [[taxonomy]]
