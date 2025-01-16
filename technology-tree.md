@@ -4,6 +4,8 @@ This term is commonly used in gaming and strategic discussions to represent a st
 
 For a beginner with basic programming and machine learning skills, understanding the core techniques of **rStar-Math** involves learning various concepts and technologies related to **language models**, **search algorithms**, **reinforcement learning**, and **program synthesis**. Here's a structured **skill tree** and **learning roadmap**:
 
+[[agent-based system]]
+
 ---
 
 ### **1. Foundation in Programming**
