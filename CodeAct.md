@@ -1,3 +1,11 @@
+Previous LLM agents
+* each action is a single call to an external tool api
+
+CodeAct
+* each action can be a complex piece of code logic calling multiple tool api functions
+* few actions due to more capable actions
+
+
 CodeAct 2.1 is the latest version of the AI-powered software development agent within the OpenHands framework. This update brings significant improvements and capabilities:
 
 ## Performance
