@@ -38,9 +38,8 @@ In summary, Pass@K provides a practical measure of a model's ability to solve ta
 The formula provided describes how to calculate the **Pass@k** metric in a probabilistic way, incorporating combinatorics and the expected value across problems.
 
 ### Formula Breakdown
-\[
-\text{pass@k} := \mathbb{E}_{\text{Problems}}\left[ 1 - \frac{\binom{n-c}{k}}{\binom{n}{k}} \right]
-\]
+
+$\text{pass@k} := \mathbb{E}_{\text{Problems}}\left[ 1 - \frac{\binom{n-c}{k}}{\binom{n}{k}} \right]$
 
 ### Explanation of Terms:
 1. **\(\mathbb{E}_{\text{Problems}}\)**: 
@@ -58,9 +57,7 @@ The formula provided describes how to calculate the **Pass@k** metric in a proba
 
 5. **\(\binom{n}{k}\)**:
    - The binomial coefficient, also read as "n choose k," represents the total number of ways to select \(k\) solutions from \(n\) outputs.
-   - \[
-   \binom{n}{k} = \frac{n!}{k!(n-k)!}
-   \]
+   - $\binom{n}{k} = \frac{n!}{k!(n-k)!}$
 
 6. **\(\binom{n-c}{k}\)**:
    - The binomial coefficient representing the number of ways to select \(k\) solutions **excluding the correct ones**. This assumes there are \(n - c\) incorrect solutions.
