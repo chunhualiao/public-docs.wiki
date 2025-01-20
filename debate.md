@@ -1,3 +1,33 @@
+To quickly get up to speed on debate, here’s a structured plan:
+
+### 1. **Understand Debate Basics**
+   - **Formats of Debate**: Learn common formats like **Lincoln-Douglas**, **Policy Debate**, and **Public Forum**. These formats often define time limits, roles, and structures.
+   - **Roles in Debate**: 
+     - **Proposition** (affirmative) presents arguments supporting the resolution.
+     - **Opposition** (negative) refutes those arguments and presents counter-arguments.
+     - **Judges** evaluate based on criteria like logic, evidence, and delivery.
+
+### 2. **Learn Debate Skills**
+   - **Argumentation**: Understand how to structure arguments using:
+     - **Claim**: Your assertion.
+     - **Evidence**: Supporting facts/data.
+     - **Warrant**: Explanation linking evidence to the claim.
+   - **Rebuttals**: Practice countering opposing arguments logically and concisely.
+   - **Judging Criteria**: Learn common judging metrics like **impact**, **logic**, and **presentation**.
+
+### 3. **Study Debate Resources**
+   - **Books**: 
+     - *The Debater’s Guide* by Jon M. Ericson.
+     - *They Say / I Say* by Gerald Graff and Cathy Birkenstein.
+   - **Videos**: Watch debate examples on platforms like YouTube. Look for debates from organizations like the National Speech and Debate Association (NSDA).
+   - **Online Courses**: Explore platforms like Coursera or Udemy for debate courses.
+
+### 4. **Apply Concepts to AI Debating**
+   - **Understand Debate in AI Terms**:
+     - How AI models formulate arguments and structure debates.
+     - The role of logic and consistency in model-generated arguments.
+   - **Study Debate Simulations**:
+     - Review existing AI debate simulations like IBM’s Project Debater for insights.
 
 ## debate judge
 
