@@ -4,6 +4,8 @@ To quickly get up to speed on debate, here’s a structured plan:
 
 [[debate:mistakes]]
 
+[[debate:judge]]
+
 ## Definitions
 
 Here are some mainstream definitions of "debate":
