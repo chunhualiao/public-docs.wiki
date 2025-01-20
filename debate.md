@@ -72,6 +72,26 @@ Style | Formal and intellectual. | Technical and analytical. | Conversational an
 
 <p>Let me know if you'd like to refine this table for a specific purpose or audience!</p></body></html>
 
+## Types (by focus)
+
+<html><head></head><body><h3>Comparison of Approaches to Debates Focusing on Facts, Values, or Policies</h3>
+
+Aspect | Fact Debate | Value Debate | Policy Debate
+-- | -- | -- | --
+Objective | Determine the truth or accuracy of a statement. | Evaluate the worth or morality of an idea. | Advocate for or against a specific course of action.
+Focus | Verifiable evidence and factual data. | Ethical principles, societal norms, or priorities. | Practical solutions to address a specific problem.
+Key Questions | Is it true or false? What do the facts show? | Is it right or wrong? Which value is superior? | Is the plan necessary, feasible, and beneficial?
+Evidence | Empirical data, statistics, expert testimony. | Philosophical arguments, cultural examples, precedents. | Policy studies, cost-benefit analysis, real-world examples.
+Structure | - Define key terms.  - Present evidence.  - Disprove counter-evidence. | - Define key values.  - Rank competing values.  - Illustrate value alignment. | - Highlight the problem.  - Propose a plan.  - Prove feasibility and benefits.
+Argument Types | Logical and evidence-based reasoning. | Moral, ethical, or value-based reasoning. | Practical and solution-oriented reasoning.
+Approach to Refutation | Dispute accuracy or reliability of evidence. | Challenge value assumptions or priorities. | Question the practicality, cost, or risks of the plan.
+Appeals to Audience | Appeals to logic and objectivity (logos). | Appeals to values and ethics (ethos, pathos). | Appeals to practicality and benefits (logos, ethos).
+Examples | - “Global temperatures are rising due to human activity.”  - “Crime rates are declining in urban areas.” | - “Democracy is the most just form of government.”  - “Privacy is more important than security.” | - “The government should adopt universal healthcare.”  - “We should implement renewable energy subsidies.”
+Evaluation Criteria | Reliability and relevance of evidence. | Consistency and persuasiveness of value hierarchy. | Effectiveness, feasibility, and cost-benefit ratio of the proposed policy.
+
+
+<p>This table highlights the distinctions between the three types of debates and provides a clear guide on how to approach each one effectively. </p></body></html>
+
 ## AI-based debate simulation
 
 Several state-of-the-art AI-based debate simulation systems have emerged recently, leveraging advanced language models to create engaging and educational debate experiences:
