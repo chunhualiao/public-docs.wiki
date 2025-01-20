@@ -1,5 +1,24 @@
 To quickly get up to speed on debate, here’s a structured plan:
 
+## Definitions
+
+Here are some mainstream definitions of "debate":
+
+1. **Oxford English Dictionary**:
+   - *Debate*: A formal discussion on a particular topic in a public meeting or legislative assembly, in which opposing arguments are put forward and which usually ends with a vote.
+
+2. **Merriam-Webster Dictionary**:
+   - *Debate*: A contention by words or arguments; a regulated discussion of a proposition between two matched sides.
+
+3. **Cambridge Dictionary**:
+   - *Debate*: (a) Serious discussion of a subject in which many people take part. (b) A formal discussion, especially in a parliament, in which people express different opinions about a subject.
+
+4. **National Speech and Debate Association (NSDA)**:
+   - *Debate*: A competitive event where participants argue for or against a specific resolution or topic, judged based on argumentation, evidence, and presentation skills.
+
+5. **UNESCO (Educational Definition)**:
+   - *Debate*: An educational activity that promotes critical thinking, public speaking, and reasoned argumentation, allowing participants to articulate and defend a position while engaging with opposing viewpoints.
+
 ### 1. **Understand Debate Basics**
    - **Formats of Debate**: Learn common formats like **Lincoln-Douglas**, **Policy Debate**, and **Public Forum**. These formats often define time limits, roles, and structures.
    - **Roles in Debate**: 
