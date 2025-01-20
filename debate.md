@@ -6,6 +6,8 @@ To quickly get up to speed on debate, here’s a structured plan:
 
 [[debate:judge]]
 
+[[greatest debates]]
+
 ## Definitions
 
 Here are some mainstream definitions of "debate":
