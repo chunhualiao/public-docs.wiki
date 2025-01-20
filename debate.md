@@ -1,5 +1,7 @@
 To quickly get up to speed on debate, here’s a structured plan:
 
+[[debate:universal basic income]]
+
 ## Definitions
 
 Here are some mainstream definitions of "debate":
