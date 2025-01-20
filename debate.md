@@ -31,6 +31,26 @@ To quickly get up to speed on debate, here’s a structured plan:
 
 ## debate judge
 
+## Formats
+
+<html><head></head><body><p>Here's a table comparing the most common debate formats:</p>
+
+Aspect | Lincoln-Douglas (LD) | Policy Debate | Public Forum (PF)
+-- | -- | -- | --
+Focus | Values and philosophy. | Policy-making and implementation feasibility. | Current events and public issues.
+Team Structure | 1 vs. 1 (one debater per side). | 2 vs. 2 (teams of two). | 2 vs. 2 (teams of two).
+Resolution | Value-based, focused on morality or ethical questions. | Policy-based, calling for a specific action or plan. | Fact or policy-based, tied to current, real-world topics.
+Round Length | 40–45 minutes. | 1.5–2 hours. | 35–50 minutes.
+Speaking Time | Longer speeches, less emphasis on cross-examination. | Long speeches with detailed cross-examinations. | Shorter speeches and more rapid exchanges.
+Cross-Examination | Limited, typically done by one debater. | In-depth, often includes technical questioning. | Often more conversational and accessible.
+Judging Criteria | Philosophical consistency, value justification, and logic. | Policy impacts, feasibility, and evidence-based argumentation. | Persuasion, clarity, and audience understanding.
+Preparation Required | High, often requiring familiarity with philosophical concepts. | Very high, includes technical evidence and detailed plans. | Moderate, with focus on timely and relevant research.
+Audience | Judges with a background in values/philosophy. | Experienced judges familiar with policy and technical debates. | General audiences or lay judges.
+Style | Formal and intellectual. | Technical and analytical. | Conversational and persuasive.
+
+
+<p>Let me know if you'd like to refine this table for a specific purpose or audience!</p></body></html>
+
 ## AI-based debate simulation
 
 Several state-of-the-art AI-based debate simulation systems have emerged recently, leveraging advanced language models to create engaging and educational debate experiences:
