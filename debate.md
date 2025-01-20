@@ -82,7 +82,8 @@ Several state-of-the-art AI-based debate simulation systems have emerged recentl
 
 4. House: This software program allows users to define different personas and assign AI models to them, enabling customized debate simulations with multiple perspectives on topics of interest[5].
 
-These systems demonstrate the potential of AI in creating sophisticated debate simulations, offering valuable tools for education, critical thinking, and exploration of complex issues. They leverage large language models to generate coherent arguments, counterarguments, and facilitate dynamic discussions on a wide range of subjects.
+5. GPTs: https://chatgpt.com/g/g-5DuYEGd7Y-debate-master
+
 
 Citations:
 * [1] https://www.yeschat.ai/gpts-9t557fXcGzo-Debate-Club
