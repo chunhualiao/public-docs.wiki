@@ -38,7 +38,7 @@ Here are some mainstream definitions of "debate":
 
 ### 3. **Study Debate Resources**
    - **Books**: 
-     - *The Debater’s Guide* by Jon M. Ericson.
+     - *[[The Debater’s Guide]]* by Jon M. Ericson.
      - *They Say / I Say* by Gerald Graff and Cathy Birkenstein.
    - **Videos**: Watch debate examples on platforms like YouTube. Look for debates from organizations like the National Speech and Debate Association (NSDA).
    - **Online Courses**: Explore platforms like Coursera or Udemy for debate courses.
