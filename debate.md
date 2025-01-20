@@ -1,3 +1,7 @@
+
+
+## AI-based debate simulation
+
 Several state-of-the-art AI-based debate simulation systems have emerged recently, leveraging advanced language models to create engaging and educational debate experiences:
 
 1. Debate Club: This platform uses ChatGPT-4 to simulate one-on-one debates, presenting standalone arguments for each point. It randomly assigns users to argue for or against a given topic, promoting clear and direct exchanges of ideas[1].
