@@ -4,7 +4,7 @@
 
 Mistake | Description | How to Avoid It
 -- | -- | --
-1. Lack of Preparation | Insufficient research and weak evidence lead to unconvincing arguments. | Research extensively, anticipate counterarguments, and prepare robust evidence.
+Lack of Preparation | Insufficient research and weak evidence lead to unconvincing arguments. | Research extensively, anticipate counterarguments, and prepare robust evidence.
 2. Ignoring the Resolution | Straying off-topic or failing to address the resolution directly. | Stay focused on the resolution and ensure all arguments relate to it explicitly.
 3. Overloading Arguments | Presenting too many points without depth, leading to surface-level arguments. | Prioritize 2–3 strong points and develop them thoroughly with evidence and reasoning.
 4. Weak Rebuttals | Failing to address or effectively counter opposing arguments. | Listen carefully, take notes, and directly refute key points with logic and evidence.
