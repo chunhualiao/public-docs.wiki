@@ -1,4 +1,4 @@
-[[debate]>
+[[debate]]>
 
 ### Example Public Forum Debate Transcript: **"Should Universal Basic Income Be Implemented?"**
 
