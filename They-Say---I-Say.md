@@ -1,3 +1,5 @@
+[[debate]]>
+
 ### Top 20 Actionable Points from *They Say / I Say* by Gerald Graff and Cathy Birkenstein
 
 1. **Enter the Conversation**  
