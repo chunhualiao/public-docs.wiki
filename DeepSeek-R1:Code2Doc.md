@@ -1,4 +1,4 @@
-Borrowing ideas from **DeepSeek-R1**, you can design a training pipeline to build a model capable of generating high-quality comments from C++ functions. Below is a structured training pipeline inspired by the techniques used in DeepSeek-R1:
+Borrowing ideas from **[[DeepSeek-R1]]**, you can design a training pipeline to build a model capable of generating high-quality comments from C++ functions. Below is a structured training pipeline inspired by the techniques used in DeepSeek-R1:
 
 ---
 
