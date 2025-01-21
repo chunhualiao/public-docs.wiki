@@ -10,6 +10,11 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
   - It demonstrates that reasoning capabilities can emerge autonomously through RL, showcasing the potential for LLMs to evolve reasoning behaviors like self-verification and reflection.
 - It establishes that large-scale RL alone can incentivize reasoning behaviors, such as generating longer and more complex chains of thought (CoT).
 
+
+Algorithm: Group Relative Policy Optimization (GRPO) is used for RL. It avoids the computational cost of a critic model and uses group-based advantage estimation.
+* For each question q, multiple outputs are generated
+* Rewards for each output are calculated based on accuracy, format, and consistency.
+* The policy is updated to maximize the likelihood of outputs with higher rewards.
 ---
 
 ### **2. Multi-Stage Training Pipeline with Cold-Start Data**
