@@ -25,6 +25,8 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
   - **Accessibility**: This approach democratizes reasoning capabilities by making smaller, high-performing models available to the research community.
   - It demonstrates that distillation can be more computationally efficient than training smaller models with RL.
 
+
+[[DeepSeek-R1:distillation]]
 ---
 
 ### **4. Benchmark Performance and Open Source Contributions**
