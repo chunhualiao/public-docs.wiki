@@ -2,6 +2,8 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
 
 [[reasoning capabilities]]
 
+* [[DeepSeek-R1:Code2Doc]]
+
 ---
 
 ### **1. Pure Reinforcement Learning (RL) for Reasoning**
