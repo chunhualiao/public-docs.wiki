@@ -14,9 +14,7 @@ The **reward model** in the **DeepSeek-R1** paper is a critical component of the
 
 2. **Reward Formula**:
    - The reward \( R \) is a weighted sum of individual reward components:
-     \[
-     R = R_{\text{accuracy}} + R_{\text{format}} + R_{\text{language-consistency}}
-     \]
+    $R = R_{\text{accuracy}} + R_{\text{format}} + R_{\text{language-consistency}}$
 
 ---
 
