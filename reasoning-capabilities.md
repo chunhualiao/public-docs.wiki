@@ -1,4 +1,4 @@
-In the **DeepSeek-R1** paper, the term **reasoning capabilities** refers to a model's ability to perform structured, logical, and multi-step thinking to arrive at solutions for complex problems across a wide range of domains. While tasks like coding or solving math problems involve reasoning, the paper distinguishes reasoning capabilities more broadly as foundational skills applicable across diverse domains, transcending any specific task.
+In the **[[DeepSeek-R1]]** paper, the term **reasoning capabilities** refers to a model's ability to perform structured, logical, and multi-step thinking to arrive at solutions for complex problems across a wide range of domains. While tasks like coding or solving math problems involve reasoning, the paper distinguishes reasoning capabilities more broadly as foundational skills applicable across diverse domains, transcending any specific task.
 
 ---
 
