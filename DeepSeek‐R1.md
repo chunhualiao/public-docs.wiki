@@ -3,7 +3,7 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
 ---
 
 ### **1. Pure Reinforcement Learning (RL) for Reasoning**
-- **DeepSeek-R1-Zero** represents a novel approach by directly applying **pure RL without supervised fine-tuning (SFT)** as a preliminary step. 
+- **[[DeepSeek-R1-Zero]]** represents a novel approach by directly applying **pure RL without supervised fine-tuning (SFT)** as a preliminary step. 
   - This breaks from traditional methods, which heavily rely on large amounts of annotated data.
   - It demonstrates that reasoning capabilities can emerge autonomously through RL, showcasing the potential for LLMs to evolve reasoning behaviors like self-verification and reflection.
 - It establishes that large-scale RL alone can incentivize reasoning behaviors, such as generating longer and more complex chains of thought (CoT).
