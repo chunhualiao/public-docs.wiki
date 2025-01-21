@@ -13,7 +13,7 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
 
 Algorithm: Group Relative Policy Optimization (GRPO) is used for RL. It avoids the computational cost of a critic model and uses group-based advantage estimation.
 * For each question q, multiple outputs are generated
-* Rewards for each output are calculated based on accuracy, format, and consistency.
+* Rewards for each output are calculated based on accuracy, format, and consistency.  [[DeepSeek-R1:reward model]]
 * The policy is updated to maximize the likelihood of outputs with higher rewards.
 ---
 
