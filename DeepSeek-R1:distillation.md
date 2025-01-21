@@ -1,3 +1,5 @@
+[[DeepSeek-R1]]
+
 In the context of the DeepSeek-R1 paper, the **distillation process** refers to the transfer of reasoning capabilities from the large, high-performing model (DeepSeek-R1) to smaller, more efficient models that are easier to use and deploy. Let me break this down step by step, including why third-party models like Qwen and Llama were involved:
 
 ### **How the Distillation Process Works**
