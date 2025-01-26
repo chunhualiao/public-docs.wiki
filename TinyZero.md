@@ -73,7 +73,7 @@ Expected Output:
 
 Script Breakdown: `train_tiny_zero.sh`
 
-The script `train_tiny_zero.sh` is a shell script designed to execute a training process for a machine learning model using the PPO (Proximal Policy Optimization) algorithm within the Verl framework. Here's a detailed breakdown of its components and functionality:
+The script `train_tiny_zero.sh` is a shell script designed to execute a training process for a machine learning model using the PPO ([[Proximal Policy Optimization]]) algorithm within the Verl framework. Here's a detailed breakdown of its components and functionality:
 
 ## 1. Command Execution
 - The script runs a Python command using `python3 -m verl.trainer.main_ppo`, which initializes the PPO training process.
