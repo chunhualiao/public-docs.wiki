@@ -25,6 +25,8 @@ veRL implements **PPO (Proximal Policy Optimization)** for training Large Langua
 - The **action space** is the vocabulary size of the model.
 - Actions are sampled using the model's output logits during generation.
 
+[[TinyZero:Action]]
+
 ## 2. Environment
 - The **environment** is implicit in the conversation/task setup.
 - Input prompts serve as the **initial state**.
