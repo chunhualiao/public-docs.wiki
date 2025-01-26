@@ -1,5 +1,6 @@
 Goals
 * how does it work?
+   * veRL: Volcano Engine Reinforcement Learning for LLM [[veRL]]
    * 4 hours limit: 4 GPU, log.txt
    * TODO if it finishes. where to find things?
    * TODO [[checkpointing and resuming]]
