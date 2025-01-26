@@ -11,10 +11,7 @@ Goals
 perlmutter@nersc
 
 # Basics
-
-[[Ray]]
-
-[[veRL]]
+[[reinforcement learning]], [[Ray]], [[veRL]]
 
 veRL Implements PPO for Training LLMs
 
