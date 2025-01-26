@@ -1,3 +1,13 @@
+## Quick Start
+
+conda create -n zero python=3.9
+
+conda activate zero
+
+conda deactivate
+
+## Installation
+
 ```
 To activate this environment, use:
 
