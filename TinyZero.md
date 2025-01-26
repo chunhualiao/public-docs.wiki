@@ -1,5 +1,5 @@
 Goals
-* how does it work?
+* how does it work? https://github.com/Jiayi-Pan/TinyZero
    * veRL: Volcano Engine Reinforcement Learning for LLM [[veRL]]
    * 4 hours limit: 4 GPU, log.txt
    * TODO if it finishes. where to find things?
