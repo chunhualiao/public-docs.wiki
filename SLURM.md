@@ -134,3 +134,6 @@ srun python train.py  # Launches 8 tasks (2 nodes × 4 tasks/node)
   - `--ntasks`, `--cpus-per-task` define software parallelism
 
 For hands-on practice, start with small jobs (e.g., `srun --gpus=1 --time=10:00 python test.py`) before scaling up.
+
+can sbatch calls srun inside?
+* [[Slurm job script and srun]]
