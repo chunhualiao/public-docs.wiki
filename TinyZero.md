@@ -30,11 +30,13 @@ export VLLM_ATTENTION_BACKEND=XFORMERS
 bash ./scripts/train_tiny_zero.sh
 
 ```
-* where is the model saved?
+* where is the model saved?  checkpoints directory
 * test before and after RL-based training
 * test submission to job management for full-scale training
 
 ## training
+
+[[train_tiny_zero.sh]]
 
 Initializes model parallel training with 4-way tensor slicing
 
