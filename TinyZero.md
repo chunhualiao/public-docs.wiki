@@ -38,6 +38,8 @@ veRL implements **PPO (Proximal Policy Optimization)** for training Large Langua
   - **KL penalties** to prevent too much deviation from the reference policy.
 - Rewards can be computed at **token-level** or **sequence-level**.
 
+[[TinyZero:reward function]]
+
 ## 4. Policy
 - The LLM itself serves as the **policy network**.
 - Uses **actor-critic architecture**:
