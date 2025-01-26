@@ -1,6 +1,6 @@
 [[veRL]]
 
-Here's a step-by-step guide to configure a SLURM job for **veRL** (Volcano Engine Reinforcement Learning) training with multi-node/multi-GPU setups, along with the mapping of HPC concepts to veRL components:
+Here's a step-by-step guide to configure a [[SLURM]] job for **veRL** (Volcano Engine Reinforcement Learning) training with multi-node/multi-GPU setups, along with the mapping of HPC concepts to veRL components:
 
 ---
 
