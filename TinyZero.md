@@ -7,6 +7,9 @@ https://gist.github.com/chunhualiao/e901003664f01c69ba840670cf85a609
 
 
 ```
+pip install -r requirements.txt
+
+export WANDB_API_KEY=your_api_key
 export N_GPUS=4
 export BASE_MODEL=$PWD/models/Qwen2.5-3B-Instruct
 export DATA_DIR=$PWD/my_dataset
