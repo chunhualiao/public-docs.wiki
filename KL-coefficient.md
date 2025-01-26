@@ -8,9 +8,9 @@ The **Kullback-Leibler (KL) divergence** is a measure of how one probability dis
 - The **new policy** is the policy after the update.
 
 The KL divergence is calculated as:
-\[
-D_{KL}(\pi_{\text{old}} \| \pi_{\text{new}}) = \mathbb{E}_{\pi_{\text{old}}} \left[ \log \frac{\pi_{\text{old}}(a|s)}{\pi_{\text{new}}(a|s)} \right]
-\]
+
+$D_{KL}(\pi_{\text{old}} \| \pi_{\text{new}}) = \mathbb{E}_{\pi_{\text{old}}} \left[ \log \frac{\pi_{\text{old}}(a|s)}{\pi_{\text{new}}(a|s)} \right]$
+
 - If the new policy is very different from the old policy, the KL divergence will be large.
 - If the new policy is similar to the old policy, the KL divergence will be small.
 
