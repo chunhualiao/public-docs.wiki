@@ -56,6 +56,8 @@ veRL implements **PPO (Proximal Policy Optimization)** for training Large Langua
   - **Value function updates**.
   - **Sequence length balancing** for efficient parallel training.
 
+[[TinyZero:training]]
+
 ## 6. Distributed Architecture
 - **Ray-based distributed training**.
 - Resource pool management for different roles (Actor, Critic, Reference Policy).
