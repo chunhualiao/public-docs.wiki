@@ -59,3 +59,22 @@ Expected Output:
 * Regular model checkpoints
 * WandB integration for experiment tracking
 * Final model in checkpoints/[EXPERIMENT_NAME]/final_model
+
+
+## Troubleshooting
+
+(main_task pid=490163) /global/homes/l/liaoch/.local/perlmutter/pytorch1.13.1/lib/python3.11/site-packages/vllm/connections.py:8: RuntimeWarning: Failed to read commit hash:
+
+(main_task pid=490163) No module named 'vllm._version'
+
+```
+# First uninstall existing vllm
+pip uninstall -y vllm
+
+# Install vllm 0.6.3 from GitHub with build isolation disabled
+pip install git+https://github.com/vllm-project/vllm@v0.6.3 --no-build-isolation
+
+# Verify installation
+python -c "from vllm.version import __version__; print(__version__)"
+
+```
