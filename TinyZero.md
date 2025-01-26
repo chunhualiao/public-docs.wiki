@@ -1,14 +1,14 @@
 Goals
 * how does it work? https://github.com/Jiayi-Pan/TinyZero
    * veRL: Volcano Engine Reinforcement Learning for LLM [[veRL]]
-   * 4 hours limit: 4 GPU, log.txt
+   * TODO: submit perlmutter job of 10 hours, // 4 hours limit: 4 GPU, log.txt
    * TODO if it finishes. where to find things?
    * TODO [[checkpointing and resuming]]
+   * TODO: how things are set up for reinforcement learning? agent, env, reward, actions, etc. 
 * how to adapt it to solve my problems: code translation, code optimization, doc generation, etc?
 * do not use conda. it disappeared after re-login!
    * use venv instead!!
 perlmutter@nersc
-
 
 ## Basics
 
