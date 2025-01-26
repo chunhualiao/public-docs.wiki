@@ -20,3 +20,39 @@ bash ./scripts/train_tiny_zero.sh
 * where is the model saved?
 * test before and after RL-based training
 * test submission to job management for full-scale training
+
+## training
+
+Initializes model parallel training with 4-way tensor slicing
+
+Loads 327,680 training samples from my_dataset/train.parquet
+
+Uses XFormers optimized attention kernels
+
+Saves checkpoints to checkpoints/countdown-qwen2.5-3b-instruct-4gpu
+
+Implements RL training with:
+* PPO algorithm
+* Reward modeling
+* Experience rollout
+* Policy updates
+
+
+Key Components:
+```
+# From train_tiny_zero.sh implementation:
+trainer = PPOTrainer(
+    model=AutoModelForCausalLM.from_pretrained(BASE_MODEL),
+    reward_model=RuleBasedReward(),
+    tokenizer=AutoTokenizer.from_pretrained(BASE_MODEL),
+    rollout_parallel_size=ROLLOUT_TP_SIZE,
+    experiment_name=EXPERIMENT_NAME
+)
+trainer.train(data_dir=DATA_DIR)
+```
+
+Expected Output:
+* Training logs with metrics (loss, reward scores)
+* Regular model checkpoints
+* WandB integration for experiment tracking
+* Final model in checkpoints/[EXPERIMENT_NAME]/final_model
