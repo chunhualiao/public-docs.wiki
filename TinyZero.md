@@ -1,3 +1,7 @@
+Goals
+* how does it work?
+* how to adapt it to solve my problems: code translation, code optimization, doc generation, etc?
+
 perlmutter@nersc
 
 [liaoch@nid200349:~/workspace-scratch/TinyZero
