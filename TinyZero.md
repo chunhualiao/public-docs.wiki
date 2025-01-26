@@ -101,7 +101,7 @@ The script `train_tiny_zero.sh` is a shell script designed to execute a training
 - **`critic.ppo_micro_batch_size`**: Sets the micro-batch size for the critic's PPO training to 8.
 
 ## 5. Algorithm and Training Settings
-- **`algorithm.kl_ctrl.kl_coef`**: Sets the KL coefficient for KL control to 0.001.
+- **`algorithm.kl_ctrl.kl_coef`**: Sets the [[KL coefficient]] for KL control to 0.001.
 - **`trainer.logger`**: Enables logging using Weights & Biases (`wandb`).
 - **`trainer.val_before_train`**: Disables validation before training by setting it to `False`.
 - **`trainer.default_hdfs_dir`**: Configures the default HDFS directory to `null`, indicating no default HDFS storage.
