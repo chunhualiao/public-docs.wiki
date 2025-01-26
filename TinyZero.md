@@ -69,7 +69,56 @@ Expected Output:
 * Final model in checkpoints/[EXPERIMENT_NAME]/final_model
 
 
-## Troubleshooting
+# Details
+
+Script Breakdown: `train_tiny_zero.sh`
+
+The script `train_tiny_zero.sh` is a shell script designed to execute a training process for a machine learning model using the PPO (Proximal Policy Optimization) algorithm within the Verl framework. Here's a detailed breakdown of its components and functionality:
+
+## 1. Command Execution
+- The script runs a Python command using `python3 -m verl.trainer.main_ppo`, which initializes the PPO training process.
+
+## 2. Data Configuration
+- **`data.train_files`**: Specifies the path to the training data file, expected to be a Parquet file located in the directory referenced by `$DATA_DIR/train.parquet`.
+- **`data.val_files`**: Specifies the path to the validation data file, similarly located at `$DATA_DIR/test.parquet`.
+- **`data.train_batch_size`**: Sets the batch size for training to 256 samples.
+- **`data.val_batch_size`**: Sets the batch size for validation to 1312 samples.
+- **`data.max_prompt_length` and `data.max_response_length`**: Define the maximum sequence lengths for prompts (256 tokens) and responses (1024 tokens), respectively.
+
+## 3. Model and Training Parameters
+- **`actor_rollout_ref.model.path`**: The path to the base model used for training, referenced by the variable `$BASE_MODEL`.
+- **`actor_rollout_ref.actor.optim.lr`**: Sets the learning rate for the actor optimizer to `1e-6`.
+- **`actor_rollout_ref.actor.ppo_mini_batch_size`**: Configures the mini-batch size for PPO training to 128.
+- **`actor_rollout_ref.actor.ppo_micro_batch_size`**: Sets the micro-batch size to 8.
+- **`actor_rollout_ref.rollout.log_prob_micro_batch_size`**: Configures the micro-batch size for log probability calculations during rollout to 8.
+- **`actor_rollout_ref.rollout.tensor_model_parallel_size`**: Determines the tensor model parallel size, set via the variable `$ROLLOUT_TP_SIZE`.
+- **`actor_rollout_ref.rollout.gpu_memory_utilization`**: Sets GPU memory utilization to 0.4 (40%).
+- **`actor_rollout_ref.ref.log_prob_micro_batch_size`**: Configures the reference model's micro-batch size for log probabilities to 4.
+
+## 4. Critic Configuration
+- **`critic.optim.lr`**: Sets the learning rate for the critic optimizer to `1e-5`.
+- **`critic.model.path`**: Specifies the model path for the critic, using the same base model as the actor.
+- **`critic.ppo_micro_batch_size`**: Sets the micro-batch size for the critic's PPO training to 8.
+
+## 5. Algorithm and Training Settings
+- **`algorithm.kl_ctrl.kl_coef`**: Sets the KL coefficient for KL control to 0.001.
+- **`trainer.logger`**: Enables logging using Weights & Biases (`wandb`).
+- **`trainer.val_before_train`**: Disables validation before training by setting it to `False`.
+- **`trainer.default_hdfs_dir`**: Configures the default HDFS directory to `null`, indicating no default HDFS storage.
+- **`trainer.n_gpus_per_node`**: Specifies the number of GPUs per node, set via the variable `$N_GPUS`.
+- **`trainer.nnodes`**: Sets the number of nodes to 1, indicating a single-machine training setup.
+- **`trainer.save_freq` and `trainer.test_freq`**: Configure the model to save every 100 iterations and test every 100 iterations, respectively.
+- **`trainer.project_name` and `trainer.experiment_name`**: Set the project name to `"TinyZero"` and the experiment name to the value of `$EXPERIMENT_NAME`.
+- **`trainer.total_epochs`**: Specifies the total number of training epochs as 15.
+
+## 6. Logging and Output
+- The script redirects both standard output and standard error to a log file named `verl_demo.log` using `2>&1 | tee verl_demo.log`, ensuring that all training logs are captured for future reference.
+
+## Flexibility and Customization
+This script is designed to be flexible, allowing users to customize key parameters such as data paths, model configurations, and training settings by modifying the environment variables (`$DATA_DIR`, `$BASE_MODEL`, `$ROLLOUT_TP_SIZE`, `$N_GPUS`, `$EXPERIMENT_NAME`). The use of variables makes the script adaptable to different training environments and experimental setups without needing to edit the script itself. The integration with Weights & Biases facilitates comprehensive logging and monitoring of the training process, aiding in hyperparameter tuning and performance analysis.
+
+
+# Troubleshooting
 
 (main_task pid=490163) /global/homes/l/liaoch/.local/perlmutter/pytorch1.13.1/lib/python3.11/site-packages/vllm/connections.py:8: RuntimeWarning: Failed to read commit hash:
 
