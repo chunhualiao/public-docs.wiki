@@ -6,7 +6,10 @@ veRL: Volcano Engine Reinforcement Learning for LLM
 
 Here’s a concise tutorial on **veRL (Volcano Engine Reinforcement Learning)** and how to use it for LLM training, synthesized from its documentation and research papers:
 
----
+## Code Analysis
+
+[[veRL:trainer/main_generation.py]]
+
 
 ### **What is veRL?**
 veRL is an open-source reinforcement learning (RL) framework designed for **post-training large language models (LLMs)** like RLHF (Reinforcement Learning from Human Feedback). Developed by ByteDance’s Doubao team and collaborators, it focuses on:
