@@ -1,6 +1,7 @@
 Goals
 * how does it work?
 * how to adapt it to solve my problems: code translation, code optimization, doc generation, etc?
+* do not use conda. it disappeared after re-login!
 
 perlmutter@nersc
 
