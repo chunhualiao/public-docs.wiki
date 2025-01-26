@@ -10,11 +10,73 @@ Goals
    * use venv instead!!
 perlmutter@nersc
 
-## Basics
+# Basics
 
 [[Ray]]
 
 [[veRL]]
+
+veRL Implements PPO for Training LLMs
+
+veRL implements **PPO (Proximal Policy Optimization)** for training Large Language Models (LLMs) with the following key RL components:
+
+## 1. Action Space
+- **Actions** are token predictions from the LLM.
+- The **action space** is the vocabulary size of the model.
+- Actions are sampled using the model's output logits during generation.
+
+## 2. Environment
+- The **environment** is implicit in the conversation/task setup.
+- Input prompts serve as the **initial state**.
+- The model generates responses (actions) token by token.
+- The environment transitions are deterministic based on token generation.
+
+## 3. Reward Function
+- Implemented through the `RewardManager` class.
+- Supports multiple reward types:
+  - **Rule-based rewards** (e.g., GSM8K math problem scoring).
+  - **Model-based rewards** (using a separate reward model).
+  - **KL penalties** to prevent too much deviation from the reference policy.
+- Rewards can be computed at **token-level** or **sequence-level**.
+
+## 4. Policy
+- The LLM itself serves as the **policy network**.
+- Uses **actor-critic architecture**:
+  - **Actor**: The LLM generating responses.
+  - **Critic**: Value network estimating expected returns.
+- Reference policy for KL control.
+- Supports both **FSDP** and **Megatron** parallel training strategies.
+
+## 5. Training Loop
+- Implements the PPO algorithm with:
+  - **Experience collection** through batch generation.
+  - **Advantage estimation** (GAE or GRPO).
+  - **Policy updates** with KL divergence control.
+  - **Value function updates**.
+  - **Sequence length balancing** for efficient parallel training.
+
+## 6. Distributed Architecture
+- **Ray-based distributed training**.
+- Resource pool management for different roles (Actor, Critic, Reference Policy).
+- Support for **model parallelism** and **data parallelism**.
+- Efficient batch processing with **sequence length balancing**.
+
+---
+
+# Modularity and Extensibility
+
+The system is designed to be **modular** and **extensible**, allowing for:
+- Different **reward computation methods**.
+- Multiple **parallel training strategies**.
+- Various **advantage estimation techniques**.
+- Flexible **model architectures** and **tokenizers**.
+- Custom **environment configurations** through prompts and reward functions.
+
+---
+
+# Conclusion
+
+This architecture enables **effective RL fine-tuning of LLMs** while handling the complexities of large model training and distributed computation.
 
 ## Preparation
 
