@@ -61,9 +61,7 @@ veRL implements **PPO (Proximal Policy Optimization)** for training Large Langua
 - Support for **model parallelism** and **data parallelism**.
 - Efficient batch processing with **sequence length balancing**.
 
----
-
-# Modularity and Extensibility
+## Modularity and Extensibility
 
 The system is designed to be **modular** and **extensible**, allowing for:
 - Different **reward computation methods**.
@@ -71,10 +69,6 @@ The system is designed to be **modular** and **extensible**, allowing for:
 - Various **advantage estimation techniques**.
 - Flexible **model architectures** and **tokenizers**.
 - Custom **environment configurations** through prompts and reward functions.
-
----
-
-# Conclusion
 
 This architecture enables **effective RL fine-tuning of LLMs** while handling the complexities of large model training and distributed computation.
 
