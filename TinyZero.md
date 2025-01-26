@@ -9,6 +9,15 @@ Goals
    * use venv instead!!
 perlmutter@nersc
 
+
+## Basics
+
+[[Ray]]
+
+[[veRL]]
+
+## Preparation
+
 [liaoch@nid200349:~/workspace-scratch/TinyZero
 
 
