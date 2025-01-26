@@ -1,3 +1,5 @@
+[[TinyZero]]>
+
 To safely restart training from where it was stopped due to a session limit (e.g., a 4-hour limit on a GPU cluster), you need to implement **checkpointing** and **resuming** mechanisms in your training script. Here's a step-by-step guide to achieve this:
 
 ---
