@@ -1,6 +1,8 @@
 Goals
 * how does it work?
-   * 4 hours limit: 4 GPU, log.txt check TODO if it finishes. where to find things?
+   * 4 hours limit: 4 GPU, log.txt
+   * TODO if it finishes. where to find things?
+   * TODO [[checkpoiting and resuming]]
 * how to adapt it to solve my problems: code translation, code optimization, doc generation, etc?
 * do not use conda. it disappeared after re-login!
    * use venv instead!!
