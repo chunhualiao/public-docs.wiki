@@ -1,8 +1,10 @@
 example programs
 * [[rl_llm_gridworld.py]]
 
+
 When designing a reinforcement learning (RL) training system, several essential components must be carefully considered to ensure effective learning and performance. Below is a breakdown of the key components:
 
+[[rejection sampling]]
 
 [[on-policy vs. off-policy learning]]
 
