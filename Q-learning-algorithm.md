@@ -1,3 +1,14 @@
+[[reinforcement learning]]
+
+In Q-learning, the "Q" stands for "quality". It represents the quality of a certain action taken in a particular state.
+
+Here's a more detailed explanation:
+* Q-value: A measure of the expected future reward that an agent can obtain by taking a specific action in a specific state and following a particular policy thereafter.
+* Q-learning algorithm: Named as such because it involves learning and updating these Q-values iteratively. The agent learns the optimal Q-values by interacting with the environment and updating its estimates based on the rewards it receives.
+* Q-table: Stores the Q-values for each state-action pair. It is the central component of the Q-learning algorithm.
+* Goal of Q-learning: To find an optimal policy, which is a mapping from states to actions that maximizes the cumulative reward.
+* Optimal policy: Can be derived from the optimal Q-values. Once the optimal Q-values are learned, the agent can simply choose the action with the highest Q-value in each state to act optimally.
+
 # Q-learning Algorithm Explained
 
 Q-learning is a model-free, off-policy [[reinforcement learning]] algorithm. It aims to learn an optimal policy, which is a strategy that tells the agent what action to take in each state to maximize the cumulative reward over time.
