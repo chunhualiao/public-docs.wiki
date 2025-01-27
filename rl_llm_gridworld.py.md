@@ -15,7 +15,7 @@ This script combines reinforcement learning (RL) with a language model (LLM) to 
 
 ## 2. QLearning Agent:
 
-*   The `QLearningAgent` class implements the Q-learning algorithm.
+*   The `QLearningAgent` class implements the [[Q-learning algorithm]].
 *   It initializes a Q-table, which is a matrix that stores the expected cumulative reward for each state-action pair.
 *   The `choose_action(state)` method selects an action based on the current state. It uses an exploration-exploitation strategy: with a probability of `exploration_rate`, it chooses a random action; otherwise, it chooses the action with the highest Q-value for the current state.
 *   The `learn(state, action, reward, next_state)` method updates the Q-table based on the Bellman equation. It calculates the target Q-value using the reward and the maximum Q-value of the next state.
