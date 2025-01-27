@@ -1,3 +1,27 @@
+http://rosecompiler.org/ROSE_HTML_Reference/namespaceSageInterface.html
+
+Correct behavior
+
+```
+
+std::string | get_name (const SgNode *node)
+-- | --
+  | Generate a useful name to describe the SgNode.
+ 
+std::string | get_name (const SgStatement *stmt)
+  | Generate a useful name to describe the declaration.
+
+std::string 	[get_name](http://rosecompiler.org/ROSE_HTML_Reference/namespaceSageInterface.html#acbd105615b111c43782054ffad047560) (const [SgNode](http://rosecompiler.org/ROSE_HTML_Reference/classSgNode.html) *node)
+ 	Generate a useful name to describe the [SgNode](http://rosecompiler.org/ROSE_HTML_Reference/classSgNode.html).
+ 
+std::string 	[get_name](http://rosecompiler.org/ROSE_HTML_Reference/namespaceSageInterface.html#a3dac77c387a779e408064c33a49463a7) (const [SgStatement](http://rosecompiler.org/ROSE_HTML_Reference/classSgStatement.html) *stmt)
+ 	Generate a useful name to describe the declaration.
+
+```
+
+
+
+
 When documenting overloaded functions in Doxygen, it is important to ensure that each overload is clearly distinguished while still maintaining a cohesive documentation structure. Here’s how to properly document overloaded functions like `SageInterface::get_name` for both `SgNode` and `SgStatement`:
 
 ### Correct Way to Document Overloaded Functions
