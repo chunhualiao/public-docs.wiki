@@ -20,7 +20,7 @@ In off-policy learning, the agent learns about the optimal policy (the policy it
 
 **Example of Off-Policy Learning:**
 
-Q-learning is a classic example of an off-policy algorithm. The agent uses an epsilon-greedy policy (behavior policy) to explore the environment and generate experiences, but it updates the Q-table based on the maximum Q-value of the next state, which corresponds to the optimal policy (target policy).
+[[Q-learning algorithm]] is a classic example of an off-policy algorithm. The agent uses an epsilon-greedy policy (behavior policy) to explore the environment and generate experiences, but it updates the Q-table based on the maximum Q-value of the next state, which corresponds to the optimal policy (target policy).
 
 ## On-Policy Learning:
 
