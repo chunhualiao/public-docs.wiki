@@ -1,3 +1,5 @@
+[[leaderboard]]>
+
 OpenAI o1 is a series of advanced large language models designed to excel in complex reasoning tasks, particularly in STEM fields[1]. It has achieved top rankings in various leaderboards due to its significant performance improvements and innovative features.
 
 ## Performance Achievements
