@@ -1,3 +1,5 @@
+[[leaderboard]]>
+
 Gemini-2.0-Flash-Thinking-Exp-01-21 is Google's latest experimental AI model that has achieved top rankings in various leaderboards due to its significant performance improvements and innovative features[4][5]. This model excels in mathematics, scientific reasoning, and multimodal reasoning[4].
 
 ## Performance Improvements
