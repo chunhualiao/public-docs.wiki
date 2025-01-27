@@ -5,7 +5,6 @@ When designing a reinforcement learning (RL) training system, several essential 
 
 
 [[on-policy vs. off-policy learning]]
----
 
 ### 1. **Environment**
    - **Definition**: The environment is the world in which the agent operates. It defines the rules, dynamics, and interactions between the agent and its surroundings.
