@@ -1,1 +1,3 @@
 test
+
+[[doxygen:overloaded function]]
