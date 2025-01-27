@@ -5,8 +5,8 @@ example programs
 When designing a reinforcement learning (RL) training system, several essential components must be carefully considered to ensure effective learning and performance. Below is a breakdown of the key components:
 
 [[rejection sampling]]
-
-[[on-policy vs. off-policy learning]]
+* [[reinforcement learning:policy]]
+* [[on-policy vs. off-policy learning]]
 
 ### 1. **Environment**
    - **Definition**: The environment is the world in which the agent operates. It defines the rules, dynamics, and interactions between the agent and its surroundings.
