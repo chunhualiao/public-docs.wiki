@@ -2,6 +2,14 @@ Several reputable leaderboards for large language models (LLMs) have emerged as 
 
 https://livebench.ai/#/
 
+https://lmarena.ai/?leaderboard
+
+https://www.nebuly.com/blog/llm-leaderboards
+
+https://klu.ai/llm-leaderboard
+
+https://llm-stats.com
+
 ## Open LLM Leaderboard
 
 Hosted by Hugging Face, this leaderboard uses the Eleuther AI-Language Model Evaluation Harness to benchmark models across six tasks, including AI2 Reasoning Challenge, HellaSwag, MMLU, TruthfulQA, Winogrande, and GSM8k[2]. It offers detailed numerical results and model specifics, making it a comprehensive resource for evaluating open-source LLMs[1].
