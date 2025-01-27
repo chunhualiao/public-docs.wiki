@@ -1,3 +1,5 @@
+[[reinforcement learning]]>
+
 Here's a breakdown of the classes and their purpose in the context of common RL design patterns:
 
 **1. `GridWorld` Class:**
