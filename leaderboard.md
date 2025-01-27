@@ -4,6 +4,7 @@ https://livebench.ai/#/
 
 https://lmarena.ai/?leaderboard
 * [[Gemini-2.0]]
+* [[OpenAI o1]]
 
 https://www.nebuly.com/blog/llm-leaderboards
 
