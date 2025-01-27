@@ -1,6 +1,6 @@
 # Q-learning Algorithm Explained
 
-Q-learning is a model-free, off-policy reinforcement learning algorithm. It aims to learn an optimal policy, which is a strategy that tells the agent what action to take in each state to maximize the cumulative reward over time.
+Q-learning is a model-free, off-policy [[reinforcement learning]] algorithm. It aims to learn an optimal policy, which is a strategy that tells the agent what action to take in each state to maximize the cumulative reward over time.
 
 ## How Q-learning Works:
 
