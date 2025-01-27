@@ -3,6 +3,8 @@ example programs
 
 When designing a reinforcement learning (RL) training system, several essential components must be carefully considered to ensure effective learning and performance. Below is a breakdown of the key components:
 
+
+[[on-policy vs. off-policy learning]]
 ---
 
 ### 1. **Environment**
