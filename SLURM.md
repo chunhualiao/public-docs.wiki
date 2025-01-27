@@ -1,3 +1,7 @@
+Lesson learned: do not directly run slurm job script!!
+* must use sbatch thescripty.sh!!
+* or srun: error: Job request does not match any supported policy.
+
 Let me break down these **Slurm (Simple Linux Utility for Resource Management)** concepts in simple terms, using a HPC cluster analogy:
 
 ---
