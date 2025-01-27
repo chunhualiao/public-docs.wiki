@@ -3,7 +3,7 @@ Several reputable leaderboards for large language models (LLMs) have emerged as 
 https://livebench.ai/#/
 
 https://lmarena.ai/?leaderboard
-
+* [[Gemini-2.0]]
 https://www.nebuly.com/blog/llm-leaderboards
 
 https://klu.ai/llm-leaderboard
