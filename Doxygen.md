@@ -5,6 +5,28 @@ test
 [[doxygen:dox]]
 
 
+## config
+
 doxygen -G Doxygen # initialize a config file 
+
+```
+
+INPUT                  = .
+
+FILE_PATTERNS          = *.c \
+                         *.cc \
+                         *.cxx \
+                         *.cpp \
+                         *.c++ \
+                         *.dox
+
+
+EXCLUDE                =
+
+GENERATE_XML           = NO
+
+```
+
+## web server
 
 python3 -m http.server 8000 
