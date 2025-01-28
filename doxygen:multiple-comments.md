@@ -13,3 +13,7 @@ In Doxygen, if a function has comments in two places—one directly before the f
 ### Conclusion:
 
 If both comments are valid and scanned by Doxygen, the comment directly preceding the function prototype in the header file will be used for generating the HTML reference pages. If you want to ensure that the comments in the `.dox` file are also considered, you might need to explicitly reference them or ensure they are integrated properly in your documentation strategy.
+
+However, it's important to note that Doxygen may merge documentation from multiple sources in some cases[3](https://stackoverflow.com/questions/1272039/using-doxygen-with-c-do-you-comment-the-function-prototype-or-the-definition-o). If there are unique details in the .dox file that don't conflict with the header comments, Doxygen might include both. But in case of conflicts, the header file comments will typically take precedence.
+
+To avoid confusion and maintain consistency, it's recommended to document each entity in only one place, preferably near its declaration or definition in the source code[3](https://stackoverflow.com/questions/1272039/using-doxygen-with-c-do-you-comment-the-function-prototype-or-the-definition-o)[5](https://stackoverflow.com/questions/20842380/doxygen-does-not-generate-function-documentation).
