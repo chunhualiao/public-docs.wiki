@@ -5,6 +5,42 @@ Lesson
 * namespace SageInterface {   isScalar().. },  only .cxx file is sufficient!
 
 
+```
+
+/**
+ * @fn long long calculateFactorial(int n)
+ *
+ * @brief Calculates the factorial of a non-negative integer.
+ *
+ * This function computes the factorial of a given non-negative integer using
+ * a recursive algorithm. The factorial of a number n is defined as the product
+ * of all positive integers less than or equal to n.
+ *
+ * @param n The non-negative integer for which the factorial is to be calculated.
+ *          Must be greater than or equal to 0. If n is greater than 20, the result
+ *          may overflow a 64-bit integer.
+ *
+ * @return The factorial of the input integer n. Returns 1 if n is 0, as 0! is defined as 1.
+ *
+ * @warning Large values of n (n > 20) can cause an overflow in the return value,
+ *          since the result may exceed what a 64-bit long long can hold.
+ *
+ * @pre The input integer n must be non-negative (>= 0).
+ *
+ * @post The function returns the factorial of n, which is always positive or zero.
+ *
+ * @note This function uses recursion and might cause stack overflows for large values of n,
+ *       although this is unlikely to occur in practice due to the overflow issue mentioned above.
+ *
+ * @example This example demonstrates how to use this function:
+ *          @code
+ *              int num = 5;
+ *              long long result = calculateFactorial(num);
+ *              std::cout << "The factorial of " << num << " is: " << result << std::endl;
+ *          @endcode
+ */
+```
+
 for doxygen, i already have functions within .cpp files. Can I docoument these functions in a separated dox files? How to do so that Doxygen can correctly connect dox file content to the functions within .cpp files?
 
 Yes, you *can* keep the Doxygen comments for your functions in separate `.dox` (or similarly named) files rather than inline in the `.cpp` or header files. The key is that Doxygen must be able to “match up” those comments to your actual function definitions or declarations. Below is a step-by-step approach.
