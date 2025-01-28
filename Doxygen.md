@@ -25,6 +25,8 @@ EXCLUDE                =
 
 GENERATE_XML           = NO
 
+CALL_GRAPH             = NO
+
 ```
 
 ## web server
