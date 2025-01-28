@@ -4,6 +4,7 @@ test
 
 [[doxygen:dox]]
 
+[[doxygen:multiple comments]]
 
 ## config
 
