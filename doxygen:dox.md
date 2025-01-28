@@ -1,3 +1,5 @@
+[[Doxygen]]>
+
 for doxygen, i already have functions within .cpp files. Can I docoument these functions in a separated dox files? How to do so that Doxygen can correctly connect dox file content to the functions within .cpp files?
 
 Yes, you *can* keep the Doxygen comments for your functions in separate `.dox` (or similarly named) files rather than inline in the `.cpp` or header files. The key is that Doxygen must be able to “match up” those comments to your actual function definitions or declarations. Below is a step-by-step approach.
