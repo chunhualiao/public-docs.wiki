@@ -1,3 +1,11 @@
+List
+* Provide complete input (code, callees) 
+* Ask LLMs to check input and refuse the request, self/third-party critique and repair 
+* Using and testing generated docs:  generate unit tests based on docs, then test the original functions.
+* Cross-check with static analysis
+* Human-in-the loop: add labels or ratings as feedback to fine tune the models
+
+
 Generating documentation for C++ (or any other language) using large language models (LLMs) is a powerful technique, but ensuring **correctness** and avoiding **hallucinations** (i.e., plausible-sounding but incorrect outputs) can be challenging. Below are several strategies and best practices:
 
 ---
