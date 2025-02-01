@@ -87,7 +87,7 @@ For a beginner with basic programming and machine learning skills, understanding
 
 ---
 
-### **7. Reinforcement Learning**
+### **7. [[Reinforcement Learning]]**
 - **Core Concepts**:
   - Markov Decision Processes (MDPs): states, actions, rewards.
   - Policy learning vs. value learning.
