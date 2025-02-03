@@ -1,3 +1,5 @@
+http://20.3.246.40:3000/
+
 To quickly get up to speed on debate, here’s a structured plan:
 
 [[debate:universal basic income]]
