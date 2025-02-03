@@ -1,4 +1,5 @@
 http://20.3.246.40:3000/
+* the US should ban Chinese citizens from buying US lands due to national security concerns.
 
 To quickly get up to speed on debate, here’s a structured plan:
 
