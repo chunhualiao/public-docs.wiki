@@ -2,6 +2,8 @@
 
 Yes, your Slurm job script (`my_job.sh`) **can and often should contain `srun`**! Here’s why and how they work together:
 
+* [[perlmutter]]
+
 ---
 
 ### **1. `sbatch` vs. `srun`: Their Roles**
