@@ -1,3 +1,5 @@
+what is the best computer hardware configuration to run deekseek-R1 full model? why?
+
 The DeepSeek-R1 671B parameter model demands **high-end enterprise-grade hardware** due to its massive computational and memory requirements. Here's the optimal configuration and rationale:
 
 ### Core Hardware Requirements  
