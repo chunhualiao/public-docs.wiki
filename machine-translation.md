@@ -1,3 +1,5 @@
+[[translation]]>
+
 In 2025, machine learning-based translation systems have achieved **near-human parity in specific domains and use cases**, but they still struggle with nuanced, creative, and culturally sensitive tasks where human expertise remains superior. Here's a detailed breakdown:
 
 ---
