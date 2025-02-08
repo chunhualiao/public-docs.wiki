@@ -17,3 +17,37 @@ The **GAIA benchmark** (General AI Assistants) is a comprehensive evaluation fra
 - **Leaderboard and Ongoing Development:** To foster progress and encourage competition, GAIA maintains a leaderboard where AI systems are ranked based on their performance. As of December 2024, H2O.ai's h2oGPTe Agent secured the top position with a score of 65%, outperforming other major AI models.  cite  turn0search5  
 
 GAIA represents a significant step toward developing AI systems capable of robust, human-like problem-solving in real-world scenarios. By focusing on tasks that are simple for humans but challenging for AI, GAIA provides a valuable benchmark for measuring progress in the field of artificial intelligence.  
+
+The GAIA benchmark categorizes its 466 questions into three levels of complexity, each requiring varying degrees of reasoning, tool use, and multi-modal handling. Here are examples for each level:
+
+**Level 1: Basic Complexity**
+
+*Example:*
+
+> *What was the actual enrollment count of the clinical trial on H. pylori in acne vulgaris patients from Jan-May 2018 as listed on the NIH website?*
+
+*Expected Answer:* 90
+
+*Explanation:* This question necessitates retrieving specific information from a known database, involving straightforward web browsing and data extraction.
+
+**Level 2: Intermediate Complexity**
+
+*Example:*
+
+> *If this whole pint is made up of ice cream, how many percent above or below the US federal standards for butterfat content is it when using the standards as reported by Wikipedia in 2020? Answer as + or - a number rounded to one decimal place.*
+
+*Expected Answer:* +4.6
+
+*Explanation:* This task requires interpreting nutritional information from an image of an ice cream container, comparing it to textual data from a specific source, and performing calculations to determine the percentage difference.
+
+**Level 3: Advanced Complexity**
+
+*Example:*
+
+> *In NASA’s Astronomy Picture of the Day on 2006 January 21, two astronauts are visible, with one appearing much smaller than the other. As of August 2023, out of the astronauts in the NASA Astronaut Group that the smaller astronaut was a member of, which one spent the least time in space, and how many minutes did he spend in space, rounded to the nearest minute? Exclude any astronauts who did not spend any time in space. Give the last name of the astronaut, separated from the number of minutes by a semicolon.*
+
+*Expected Answer:* White; 5,876
+
+*Explanation:* This complex query involves multiple steps: analyzing a specific image to identify astronauts, determining their group affiliations, researching each member's time spent in space, and formatting the answer according to precise instructions.
+
+These examples illustrate the escalating complexity across GAIA's levels, highlighting the benchmark's design to assess AI systems' capabilities in handling tasks that range from simple data retrieval to intricate, multi-step reasoning and multi-modal integration. 
