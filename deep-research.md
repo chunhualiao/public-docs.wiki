@@ -1,6 +1,6 @@
 # Hugging Face's Open Deep Research
 
-Hugging Face's **Open Deep Research** is an open-source AI research agent designed to browse the web and generate research reports. Below is a detailed, step-by-step explanation of how it works, using a concrete example from the GAIA benchmark:
+Hugging Face's **Open Deep Research** is an open-source AI research agent designed to browse the web and generate research reports. Below is a detailed, step-by-step explanation of how it works, using a concrete example from the [[GAIA benchmark]]:
 
 ---
 
