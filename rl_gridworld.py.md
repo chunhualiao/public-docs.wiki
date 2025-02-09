@@ -48,7 +48,7 @@ $$\text{target} = \text{reward} + \gamma \times \max(Q(\text{next state}, \text{
 
 - **Q-value update**: Adjusts the Q-value to move it closer to the target.
 
-$$\text{self.q_table[state, action]} = \text{self.q_table[state, action]} + \alpha \times (\text{target} - \text{predict})$$
+$$ \text{self.q_table[state, action]} = \text{self.q_table[state, action]} + \alpha \times (\text{target} - \text{predict}) $$
 
   - The difference **($\text{target} - \text{predict}$)** is the **"error"** in our current guess.
   - We adjust our guess in the **direction of this error**, scaled by the **learning rate**.
