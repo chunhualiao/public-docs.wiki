@@ -1,3 +1,5 @@
+[[reinforcement learning]]
+
 <html><head></head><body><h3><strong>What is SARSA?</strong></h3>
 <p>SARSA is an <strong>on-policy reinforcement learning (RL) algorithm</strong> used to learn an optimal policy for decision-making problems. The name SARSA stands for the sequence of events it uses in its update rule:</p>
 <ul>
