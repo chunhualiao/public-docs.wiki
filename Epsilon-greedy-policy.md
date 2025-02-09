@@ -93,6 +93,8 @@ where:
 - \( \epsilon_{\min} \) is the minimum exploration probability (e.g., 0.01),
 - \( \lambda \) is the decay rate.
 
+![image](https://github.com/user-attachments/assets/c026d403-d2e6-4e5c-b29e-59b4a2521038)
+
 ✅ **Plot 1 (above)**: Shows how \( \epsilon_t \) decreases over time, shifting the balance from exploration to exploitation.
 
 ---
