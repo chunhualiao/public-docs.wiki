@@ -29,9 +29,7 @@ In each step, the agent takes an **action** in a state and observes:
 
 Then, it updates its Q-table using the **Q-learning formula**:
 
-\[
-Q(\text{state}, \text{action}) = Q(\text{state}, \text{action}) + \alpha \times \left( \text{reward} + \gamma \times \max(Q(\text{next state}, \text{all actions})) - Q(\text{state}, \text{action}) \right)
-\]
+$Q(\text{state}, \text{action}) = Q(\text{state}, \text{action}) + \alpha \times \left( \text{reward} + \gamma \times \max(Q(\text{next state}, \text{all actions})) - Q(\text{state}, \text{action}) \right)$
 
 ### **Breaking Down the Formula**
 - **\( Q(\text{state}, \text{action}) \)**: The current **Q-value** for the state-action pair we just took.
@@ -43,9 +41,8 @@ Q(\text{state}, \text{action}) = Q(\text{state}, \text{action}) + \alpha \times 
   - Represents the **best expected future reward** from the next state.
 - **predict**: The current guess of how good this action is in this state.
 
-  \[
-  \text{predict} = Q(\text{state}, \text{action})
-  \]
+
+$\text{predict} = Q(\text{state}, \text{action})$
 
 - **target**: The improved guess of how good this action should be, considering the immediate reward and the **best future reward** from the next state.
 
