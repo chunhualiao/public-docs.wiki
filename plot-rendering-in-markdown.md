@@ -8,7 +8,7 @@ GitHub now natively renders LaTeX math expressions using `$` for inline and `$$`
 The quadratic formula: $$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} $$
 ```
 Renders as:  
-The quadratic formula: $$ x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a} $$
+The quadratic formula: $x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}$
 
 However, complex LaTeX environments (e.g., `\begin{figure}`, `\tikz`) are **not supported**[5][9].
 
