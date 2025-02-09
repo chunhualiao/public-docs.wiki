@@ -115,6 +115,8 @@ $Q_{t+1}(a) = \frac{1}{N_t} \sum_{i=1}^{N_t} R_i$
 
 where \( N_t \) is the number of times action \( a \) has been chosen.
 
+![image](https://github.com/user-attachments/assets/ba5d9942-4b97-44a9-b5eb-41003ff2df68)
+
 ✅ **Plot 2 (above)**: Shows how the estimated values \( Q_t(a) \) for different actions evolve over time. Initially, estimates fluctuate, but as the agent gathers more experience, they converge to approximate the true action values.
 
 ---
