@@ -5,7 +5,7 @@
 
 | Feature                     | Q-learning (Off-Policy)                                             | SARSA (On-Policy)                                         |
 |-----------------------------|-------------------------------------------------------------------|-----------------------------------------------------------|
-| **Update Rule**             | \( Q(s, a) = Q(s, a) + \alpha [R + \gamma \max(Q(s', a')) - Q(s, a)] \) | \( Q(s, a) = Q(s, a) + \alpha [R + \gamma Q(s', a') - Q(s, a)] \) |
+| **Update Rule**             | $\( Q(s, a) = Q(s, a) + \alpha [R + \gamma \max(Q(s', a')) - Q(s, a)] \)$ | $\( Q(s, a) = Q(s, a) + \alpha [R + \gamma Q(s', a') - Q(s, a)] \)$ |
 | **Learning Type**           | Off-Policy                                                       | On-Policy                                                |
 | **Next Action (for update)**| Uses the maximum possible Q-value in the next state \( \max(Q(s', a')) \), regardless of the action actually taken. | Uses the Q-value of the action actually taken in the next state \( Q(s', a') \), following the current policy. |
 | **Policy Learned**          | Learns the optimal policy directly (\(\arg\max Q(s, a)\)).        | Learns a policy that is close to optimal while following the exploration policy. |
