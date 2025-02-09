@@ -1,4 +1,3 @@
-
 # Q-Learning Algorithm: How It Works
 
 ## Q-Table
@@ -12,7 +11,7 @@ Think of it like a cheat sheet where the agent will write down what it learns ab
 
 ### **Exploration**
 - At the beginning, the agent **explores** the grid world by randomly choosing actions (**up, down, left, right**), even if it doesn't know if they are good or bad.
-- This is controlled by the **exploration rate (epsilon, \( \epsilon \))**, which starts high (1.0) and gradually decreases.
+- This is controlled by the **exploration rate** ($\epsilon$), which starts high (1.0) and gradually decreases.
 - Imagine the agent is trying to figure out the maze by randomly trying different paths.
 
 ### **Exploitation**
@@ -29,34 +28,37 @@ In each step, the agent takes an **action** in a state and observes:
 
 Then, it updates its Q-table using the **Q-learning formula**:
 
-$Q(\text{state}, \text{action}) = Q(\text{state}, \text{action}) + \alpha \times \left( \text{reward} + \gamma \times \max(Q(\text{next state}, \text{all actions})) - Q(\text{state}, \text{action}) \right)$
+$$
+Q(\text{state}, \text{action}) = Q(\text{state}, \text{action}) + \alpha \times \left( \text{reward} + \gamma \times \max(Q(\text{next state}, \text{all actions})) - Q(\text{state}, \text{action}) \right)
+$$
 
 ### **Breaking Down the Formula**
-- **\( Q(\text{state}, \text{action}) \)**: The current **Q-value** for the state-action pair we just took.
-- **\( \alpha \) (learning rate)**: Controls how much we update the Q-value in each step. A smaller value means slower learning.
+- **$Q(\text{state}, \text{action})$**: The current **Q-value** for the state-action pair we just took.
+- **$\alpha$ (learning rate)**: Controls how much we update the Q-value in each step. A smaller value means slower learning.
 - **reward**: The immediate **reward received** (**0** or **1** in this case).
-- **\( \gamma \) (discount factor)**: Determines how much importance we give to **future rewards**.
+- **$\gamma$ (discount factor)**: Determines how much importance we give to **future rewards**.
   - A value close to **1** means we **consider future rewards heavily**.
-- **\( \max(Q(\text{next state}, \text{all actions})) \)**: The maximum **Q-value** for all possible actions in the next state.
+- **$\max(Q(\text{next state}, \text{all actions}))$**: The maximum **Q-value** for all possible actions in the next state.
   - Represents the **best expected future reward** from the next state.
 - **predict**: The current guess of how good this action is in this state.
 
-
-$\text{predict} = Q(\text{state}, \text{action})$
+  $$
+  \text{predict} = Q(\text{state}, \text{action})
+  $$
 
 - **target**: The improved guess of how good this action should be, considering the immediate reward and the **best future reward** from the next state.
 
-  \[
+  $$
   \text{target} = \text{reward} + \gamma \times \max(Q(\text{next state}, \text{all actions}))
-  \]
+  $$
 
 - **Q-value update**: Adjusts the Q-value to move it closer to the target.
 
-  \[
+  $$
   \text{self.q_table[state, action]} = \text{self.q_table[state, action]} + \alpha \times (\text{target} - \text{predict})
-  \]
+  $$
 
-  - The difference **(\(\text{target} - \text{predict}\))** is the **"error"** in our current guess.
+  - The difference **($\text{target} - \text{predict}$)** is the **"error"** in our current guess.
   - We adjust our guess in the **direction of this error**, scaled by the **learning rate**.
 
 ---
