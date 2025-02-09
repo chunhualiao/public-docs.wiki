@@ -43,13 +43,12 @@ Renders as:
 
 ### **3. Mermaid Diagrams for Visualizations**
 While GitHub supports **Mermaid diagrams** for flowcharts and graphs[8], this is separate from mathematical plotting:
-````markdown
-```
+
+````mermaid
 graph TD
   A[Math Formula] --> B{Plot}
   B --> C[Generate Image]
   B --> D[Use Mermaid]
-```
 ```
 Renders as a flowchart, not a mathematical plot.
 
