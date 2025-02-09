@@ -55,3 +55,70 @@ Over time, the robot optimizes its path efficiently.
 3. **Ensures sufficient exploration**: The agent gathers enough information to make informed decisions.
 
 Would you like a Python implementation of the epsilon-greedy algorithm to see it in action? 🚀
+
+
+### **Mathematical Explanation of the Epsilon-Greedy Policy**
+
+The epsilon-greedy policy involves **probabilistic decision-making** and **incremental updates** of action values based on received rewards. Let's break down the math behind it.
+
+---
+
+### **1. Action Selection in Epsilon-Greedy**
+At each time step \( t \), an agent must choose an action \( a \) from a set of \( n \) possible actions:
+
+
+$A = \{a_1, a_2, \dots, a_n\}$
+
+The selection follows this rule:
+
+\[
+a_t =
+\begin{cases}
+\arg\max Q_t(a), & \text{with probability } 1 - \epsilon_t \quad \text{(exploit)} \\
+\text{random action from } A, & \text{with probability } \epsilon_t \quad \text{(explore)}
+\end{cases}
+\]
+
+Where:
+- \( Q_t(a) \) is the estimated value of action \( a \) at time \( t \).
+- \( \epsilon_t \) is the probability of exploring at time \( t \).
+
+The **exploration probability \( \epsilon \)** often **decays over time** to encourage more exploitation as learning progresses:
+
+
+$\epsilon_t = \epsilon_{\min} + (\epsilon_{\max} - \epsilon_{\min}) e^{-\lambda t}$
+
+where:
+- \( \epsilon_{\max} \) is the initial exploration probability (e.g., 1.0),
+- \( \epsilon_{\min} \) is the minimum exploration probability (e.g., 0.01),
+- \( \lambda \) is the decay rate.
+
+✅ **Plot 1 (above)**: Shows how \( \epsilon_t \) decreases over time, shifting the balance from exploration to exploitation.
+
+---
+
+### **2. Updating Action-Value Estimates**
+Once an action is taken, the agent receives a **reward \( R_t \)**, and it updates the estimated value \( Q_t(a) \) using the **incremental mean update rule**:
+
+$Q_{t+1}(a) = Q_t(a) + \alpha (R_t - Q_t(a))$
+
+where:
+- \( \alpha \) is the **learning rate** (commonly \( \alpha = \frac{1}{t} \) for averaging),
+- \( R_t \) is the reward received after choosing action \( a \).
+
+Alternatively, using an averaging approach:
+
+
+$Q_{t+1}(a) = \frac{1}{N_t} \sum_{i=1}^{N_t} R_i$
+
+where \( N_t \) is the number of times action \( a \) has been chosen.
+
+✅ **Plot 2 (above)**: Shows how the estimated values \( Q_t(a) \) for different actions evolve over time. Initially, estimates fluctuate, but as the agent gathers more experience, they converge to approximate the true action values.
+
+---
+
+### **3. Key Insights from the Plots**
+- **Exploration decreases over time** (first plot), ensuring early randomness but favoring learned actions later.
+- **Action value estimates stabilize** (second plot), showing the agent learns which actions are best.
+
+Would you like me to run a **full simulation of an epsilon-greedy agent in a real reinforcement learning environment**, such as a **grid world** or a **multi-armed bandit**? 🚀
