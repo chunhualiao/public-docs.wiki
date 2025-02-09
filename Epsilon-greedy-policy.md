@@ -1,3 +1,5 @@
+[[Q learning algorithm](https://github.com/chunhualiao/public-docs/wiki/Q-learning-algorithm)]]
+
 ### **Epsilon-Greedy Policy in Reinforcement Learning**
 
 #### **How does it get its name?**
