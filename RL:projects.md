@@ -1,5 +1,7 @@
 [[reinforcement learning]]
 
+https://github.com/chunhualiao/reinforcement-learning-projects  // stored here
+
 * [[rl_gridworld.py]]
 * [[rl_llm_gridworld.py]]
   * [[Epsilon-greedy policy]]
