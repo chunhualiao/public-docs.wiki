@@ -35,6 +35,8 @@ This is a list of progressively more advanced reinforcement learning (RL) projec
 
 ## 4. CartPole Environment (Intermediate)
 
+[[cart pole]]
+
 - **Project:** Solve the CartPole environment from Gymnasium. The goal is to balance a pole on a cart by moving the cart left or right.
 - **Concepts:** 
   - Introduces continuous state space (pole angle and velocity, cart position and velocity) but discrete action space (left or right).
