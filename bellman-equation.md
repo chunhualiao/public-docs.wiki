@@ -1,3 +1,5 @@
+[[Q learning algorithm]]>
+
 I'll explain the Bellman equation in an intuitive way for beginners, using simple examples.
 
 The Bellman equation is like a recipe for making good decisions by thinking about both immediate and future rewards. Let's break it down:
