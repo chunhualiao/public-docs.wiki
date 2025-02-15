@@ -1,3 +1,5 @@
+[[Q learning algorithm]]>
+
 Let me explain episodes and steps using concrete examples from the GridWorld code:
 
 An **episode** is one complete attempt by the agent to reach the goal - like one game or one try. It ends when either:
