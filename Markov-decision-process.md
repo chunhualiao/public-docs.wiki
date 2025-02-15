@@ -1,3 +1,43 @@
+A **Markov Decision Process (MDP)** is a mathematical framework for modeling decision-making in situations where outcomes are partly random and partly under the control of a decision-maker. It provides a formal way to describe sequential decision problems where an agent interacts with an environment.
+
+### **MDP Components**
+An MDP is defined by the tuple **(S, A, P, R, γ)**:
+
+1. **S (State Space)**: A finite or infinite set of possible states of the environment.
+2. **A (Action Space)**: A finite or infinite set of possible actions that the agent can take.
+3. **P (Transition Probability)**: A function \( P(s' | s, a) \) that defines the probability of transitioning from state \( s \) to state \( s' \) given that action \( a \) was taken.
+4. **R (Reward Function)**: A function \( R(s, a) \) that defines the immediate reward received after taking action \( a \) in state \( s \).
+5. **γ (Discount Factor)**: A parameter \( \gamma \in [0,1] \) that determines how much future rewards are valued compared to immediate rewards.
+
+### **MDP Process**
+1. The agent starts in a state \( s \).
+2. The agent chooses an action \( a \) from the available action space.
+3. The environment responds by transitioning the agent to a new state \( s' \) according to \( P(s' | s, a) \).
+4. The agent receives a reward \( R(s, a) \).
+5. The process repeats, forming a trajectory of states, actions, and rewards.
+
+### **Goal of MDP**
+The objective in an MDP is to find an **optimal policy** \( \pi^* \), which is a mapping from states to actions that maximizes the **expected cumulative reward** over time:
+
+```math
+V^\pi(s) = \mathbb{E} \left[ \sum_{t=0}^{\infty} \gamma^t R(s_t, a_t) \right]
+```
+
+where \( V^\pi(s) \) is the expected return when following policy \( \pi \) from state \( s \).
+
+### **Applications**
+MDPs are widely used in:
+- **Reinforcement Learning (RL)**: Where agents learn optimal policies through trial and error.
+- **Robotics**: For autonomous navigation and planning.
+- **Finance**: To model decision-making under uncertainty.
+- **Healthcare**: For optimal treatment planning.
+- **Game AI**: To optimize strategies in games.
+
+Would you like a more detailed explanation of a specific aspect, like solving MDPs or their applications in reinforcement learning?
+
+
+## How to determine
+
 Here's how to determine if a problem is a **Markov Decision Process (MDP)** and whether Q-learning applies, with concrete examples:
 
 ---
