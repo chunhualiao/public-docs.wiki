@@ -1,4 +1,5 @@
 [[Q learning algorithm]]
+* [[bellman equation]]
 
 # Q-Learning Convergence Analysis
 
