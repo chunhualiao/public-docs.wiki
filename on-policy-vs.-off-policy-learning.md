@@ -52,3 +52,58 @@ SARSA (State-Action-Reward-State-Action) is a classic example of an on-policy al
 | Example          | Q-learning                                        | SARSA                                               |
 
 In summary, off-policy learning allows an agent to learn about an optimal policy using data generated from a different policy, while on-policy learning requires the agent to learn about the policy it is currently following. The choice between off-policy and on-policy learning depends on the specific problem and the desired trade-offs between flexibility, stability, and efficiency.
+
+
+
+## code comparison
+
+No, this is actually correct for SARSA's on-policy implementation. Let me explain why this isn't a mistake and clarify the nuance:
+
+**Key Distinction:**
+- Both algorithms *use* epsilon-greedy exploration, but they *handle policy updates differently*:
+
+1. **SARSA (On-Policy):**
+```python
+# Uses epsilon-greedy for:
+# - Action selection (behavior policy)
+# - Next action selection (target policy)
+# Both are the SAME policy
+next_action = agent.choose_action(next_state)  # Same epsilon-greedy
+agent.update(..., next_action)  # Uses this exploratory action in update
+```
+
+2. **Q-Learning (Off-Policy):**
+```python
+# Uses epsilon-greedy for:
+# - Action selection (behavior policy)
+# But uses greedy policy for:
+# - Value updates (target policy)
+max_next_q = np.max(self.q_table[next_state])  # Ignores exploration
+```
+
+**Why the SARSA Implementation is Correct:**
+- The `choose_action` method being epsilon-greedy is *intentional* for on-policy learning
+- SARSA uses the **same policy** for:
+  - Action selection (behavior during training)
+  - Action selection for the *next step* (used in Q-value update)
+- This makes it "on-policy" because it evaluates/improves the same policy it uses for exploration
+
+**The critical difference is in the update mechanism:**  
+- SARSA's update uses the *actual next action* that will be taken (which might be exploratory)
+- Q-learning's update uses the *theoretical best action* (ignoring exploration)
+
+**Visual Comparison:**
+
+| Aspect                | SARSA (On-Policy)               | Q-Learning (Off-Policy)        |
+|-----------------------|---------------------------------|--------------------------------|
+| Action Selection      | ε-greedy                        | ε-greedy                       |
+| Update Policy         | Uses next ε-greedy action       | Uses max Q-value (greedy)      |
+| Policy Consistency    | Same policy for both            | Different policies used        |
+| Exploration Handling  | Conservative (accounts for ε)   | Optimistic (ignores ε)         |
+
+**Your SARSA Implementation is Correct Because:**
+1. It uses ε-greedy for action selection (as it should)
+2. The `update()` method later uses the *actual next action* (which comes from the same ε-greedy policy)
+3. This maintains policy consistency between behavior and updates
+
+The confusion is understandable because both use ε-greedy exploration - the difference is in how they handle the *update rule*, not in the exploration mechanism itself. The "on-policy" vs "off-policy" distinction refers to whether the update uses actions from the same policy being learned (SARSA) vs a different policy (Q-learning).
