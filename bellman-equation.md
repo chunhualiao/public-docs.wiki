@@ -79,7 +79,12 @@ Would you like me to:
 2. Explain how different discount factors affect behavior?
 3. Demonstrate how this works in specific scenarios?
 
-## in practice: add a learning rate
+## in practice: add a learning rate: alpha
+
+R + γ max(Q(s', a')) - Q(s, a)
+* the difference between new score and old score
+* times a learning rate: alpha
+
 
 Let's break down the Q-learning formula in simple terms:
 
