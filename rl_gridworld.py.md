@@ -1,5 +1,8 @@
 [[reinforcement learning]]
 
+a much more complete program
+* https://gist.github.com/chunhualiao/88df64982476dcaf4ea59a5791eefe27
+
 https://gist.github.com/chunhualiao/34df94d1f1f8bc33a2745f6e58205753
 
 [[rl_gridworld.py:understanding]]
