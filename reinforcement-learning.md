@@ -2,6 +2,9 @@ Learn by doing example projects [[RL:projects]]
 
 When designing a reinforcement learning (RL) training system, several essential components must be carefully considered to ensure effective learning and performance. Below is a breakdown of the key components:
 
+TD stands for Temporal Difference.
+* Temporal Difference learning is a class of reinforcement learning algorithms that learn from the difference in the estimated values of states over time. The "TD error" represents the difference between the updated value estimate (based on the observed reward and the value of the succeeding state) and the previously estimated value.
+
 
 [[SARSA]]
 
