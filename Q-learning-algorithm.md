@@ -1,6 +1,7 @@
 [[reinforcement learning]]
 * [[Q learning algorithm:convergence]]
 * [[bellman equation]]
+* [[Q learning algorithm:episodes and steps]]
 
 In Q-learning, the "Q" stands for "quality". It represents the quality of a certain action taken in a particular state.
 
