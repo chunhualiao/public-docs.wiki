@@ -2,6 +2,8 @@
 
 https://gist.github.com/chunhualiao/34df94d1f1f8bc33a2745f6e58205753
 
+[[rl_gridworld.py:understanding]]
+
 # Q-Learning Algorithm: How It Works
 
 ## Q-Table
