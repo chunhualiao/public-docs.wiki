@@ -60,6 +60,7 @@ Q(s, a) = Q(s, a) + α[R + γQ(s', a') - Q(s, a)]
 - R + γQ(s', a') - Q(s, a): The **TD error** (difference between old estimate and new estimate).
 - α scales the update size.
 
+TD: temporal difference
 ---
 
 # Example: SARSA in a Grid World
