@@ -14,15 +14,15 @@ J(\theta) = \mathbb{E}_t \left[ \min \left( r_t(\theta) A_t, \text{clip}(r_t(\th
 ```
 
 where:
-- \( \theta \) are the parameters of the policy \( \pi_{\theta} \).
-- \( r_t(\theta) \) is the **probability ratio** between the new and old policies:
+- $\theta$ are the parameters of the policy $\pi_{\theta}$.
+- $ r_t(\theta) $ is the **probability ratio** between the new and old policies:
   ```math
   r_t(\theta) = \frac{\pi_{\theta}(a_t | s_t)}{\pi_{\theta_{\text{old}}}(a_t | s_t)}
   ```
   It represents how much the new policy deviates from the old one.
-- \( A_t \) is the **advantage function**, which measures how much better an action is compared to the expected value.
-- **Clipping Mechanism**: The `clip` function ensures that the ratio \( r_t(\theta) \) stays within the range \([1-\epsilon, 1+\epsilon]\), preventing excessively large policy updates.
-- \( \epsilon \) (typically 0.1 - 0.2) is a small hyperparameter controlling the allowed deviation from the old policy.
+- $ A_t $ is the **advantage function**, which measures how much better an action is compared to the expected value.
+- **Clipping Mechanism**: The `clip` function ensures that the ratio $ r_t(\theta) $ stays within the range $[1-\epsilon, 1+\epsilon]$, preventing excessively large policy updates.
+- $ \epsilon $ (typically 0.1 - 0.2) is a small hyperparameter controlling the allowed deviation from the old policy.
 
 The **clipping mechanism** stabilizes training by discouraging extreme updates that could destabilize learning.
 
