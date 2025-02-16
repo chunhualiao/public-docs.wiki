@@ -1,3 +1,5 @@
+[[reinforcement learning]]
+
 https://gist.github.com/chunhualiao/dad878d8ff55f19c8cde013568f37d82
 * [[cart pole: checkpoint vs. final model files]]
 
