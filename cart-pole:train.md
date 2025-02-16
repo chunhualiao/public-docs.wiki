@@ -17,36 +17,37 @@ Below, we break down the function into algorithmic steps and **map each part of 
 The **DQN training loop** follows this algorithm:  
 
 **Initialize:**
-1. **Initialize** environment **\( env \)** and **agent \( \mathcal{A} \)** with neural network \( Q_{\theta} \)  
-2. **Set** replay memory \( \mathcal{D} \) (experience buffer)  
-3. **Initialize** target network \( Q_{\theta^-} \) with weights \( \theta^- \gets \theta \)  
+1. **Initialize** environment **$env$** and **agent $\mathcal{A}$** with neural network $Q_{\theta}$  
+2. **Set** replay memory $\mathcal{D}$ (experience buffer)  
+3. **Initialize** target network $Q_{\theta^-}$ with weights $ \theta^- \gets \theta $  
 
-**Training Loop (For each episode \( e \)):**  
-4. **Reset environment** and obtain initial state \( s_0 \)  
+**Training Loop (For each episode $e$):**  
+4. **Reset environment** and obtain initial state $s_0$  
 5. **Repeat until episode terminates:**  
-    - **Select action** \( a_t \) using ε-greedy policy:  
-      \[
+    - **Select action** $a_t$ using ε-greedy policy:  
+      ```math
       a_t =
       \begin{cases}  
       \text{random action}, & \text{with probability } \epsilon \\  
       \arg\max_a Q_{\theta}(s_t, a), & \text{otherwise}
       \end{cases}
-      \]  
-    - **Execute action** \( a_t \), observe **reward** \( R_t \), and **next state** \( s_{t+1} \)  
-    - **Store transition** \( (s_t, a_t, R_t, s_{t+1}, \text{done}) \) in replay buffer \( \mathcal{D} \)  
+      ```
+    - **Execute action** $a_t$, observe **reward** $R_t$, and **next state** $s_{t+1}$  
+    - **Store transition** $(s_t, a_t, R_t, s_{t+1}, \text{done})$ in replay buffer $\mathcal{D}$  
     - **Sample mini-batch** from replay buffer  
     - **Compute target Q-value** using Bellman equation:  
-      \[
+      ```math
       Q_{\text{target}} = R_t + \gamma \max_{a'} Q_{\theta^-}(s', a')
-      \]  
-    - **Update network parameters** \( \theta \) by minimizing loss:  
-      \[
+      ```
+    - **Update network parameters** $\theta$ by minimizing loss:  
+      ```math
       L = (Q_{\theta}(s, a) - Q_{\text{target}})^2
-      \]  
-    - **Update target network** periodically: \( \theta^- \gets \theta \)  
+      ```
+    - **Update target network** periodically: $ \theta^- \gets \theta $  
 
-6. **Decay exploration rate** \( \epsilon \)  
+6. **Decay exploration rate** $ \epsilon $  
 7. **Check termination condition** (solved if average reward > threshold)  
+ 
 
 ---
 
