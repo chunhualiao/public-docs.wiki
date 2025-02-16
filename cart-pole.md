@@ -40,6 +40,7 @@ The thought process outlines a structured approach to implementing a Deep Q-Netw
      - Optimizer: **Adam** with a learning rate of **0.001**  
    - Consideration for **MPS acceleration** (for MacBooks) via **PyTorch**.  
 
+[[cart pole:neural network]]
 
 [[cart pole:state space]]
 
