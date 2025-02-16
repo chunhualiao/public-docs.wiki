@@ -10,9 +10,9 @@ The `replay()` function in the **DQN Agent** is responsible for training the **n
 ### **1. The Bellman Equation in DQN**
 The goal of Q-learning is to update the Q-value estimates to minimize the error between the predicted Q-value and the target Q-value. The update follows:
 
-\[
+```math
 Q(s, a) \leftarrow Q(s, a) + \alpha \left[ R + \gamma \max_{a'} Q(s', a') - Q(s, a) \right]
-\]
+```
 
 where:
 - \( Q(s, a) \) → Current Q-value estimate for state \( s \) and action \( a \)
@@ -95,9 +95,9 @@ loss.backward()
 self.optimizer.step()
 ```
 - **Maps to:** Minimizing the loss function
-  \[
-  L = \left( Q(s, a) - (R + \gamma \max_{a'} Q(s', a')) \right)^2
-  \]
+```math
+L = \left( Q(s, a) - (R + \gamma \max_{a'} Q(s', a')) \right)^2
+```
 - **Breakdown:**
   - `F.mse_loss(current_q, target)`: Computes Mean Squared Error (MSE) between current Q-values and target Q-values.
   - `self.optimizer.zero_grad()`: Clears previous gradients.
