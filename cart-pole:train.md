@@ -25,13 +25,13 @@ The **DQN training loop** follows this algorithm:
 4. **Reset environment** and obtain initial state $s_0$  
 5. **Repeat until episode terminates:**  
     - **Select action** $a_t$ using ε-greedy policy:  
-      ```math
+```math
       a_t =
       \begin{cases}  
       \text{random action}, & \text{with probability } \epsilon \\  
       \arg\max_a Q_{\theta}(s_t, a), & \text{otherwise}
       \end{cases}
-      ```
+```
     - **Execute action** $a_t$, observe **reward** $R_t$, and **next state** $s_{t+1}$  
     - **Store transition** $(s_t, a_t, R_t, s_{t+1}, \text{done})$ in replay buffer $\mathcal{D}$  
     - **Sample mini-batch** from replay buffer  
