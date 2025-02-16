@@ -1,5 +1,8 @@
 [[Q learning algorithm]]>
 
+mathematical proof of convergence
+* https://gist.github.com/chunhualiao/eb717e3133c336a91776a6aa66df5a17
+
 I'll explain the Bellman equation in an intuitive way for beginners, using simple examples.
 
 The Bellman equation is like a recipe for making good decisions by thinking about both immediate and future rewards. Let's break it down:
