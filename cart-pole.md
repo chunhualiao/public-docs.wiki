@@ -1,11 +1,12 @@
 [[reinforcement learning]]
 
 https://gist.github.com/chunhualiao/dad878d8ff55f19c8cde013568f37d82
+* [[cart pole:state space]]
 * [[cart pole: checkpoint vs. final model files]]
 * [[cart pole:agent]]
 * [[cart pole:neural network]]
-* [[cart pole:state space]]
 * [[cart pole:train]]
+* [[cart pole:simulate]]
 
 4. CartPole Environment (Intermediate)
 
