@@ -1,3 +1,5 @@
+[[reinforcement learning]]>
+
 Proximal Policy Optimization
 
 ## **Proximal Policy Optimization (PPO) Explained**
