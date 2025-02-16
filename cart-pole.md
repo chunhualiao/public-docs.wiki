@@ -14,7 +14,7 @@ https://gist.github.com/chunhualiao/dad878d8ff55f19c8cde013568f37d82
 - **Next Step:** Implement a basic neural network to approximate the Q-function instead of using a Q-table.
 
 
-### Summary of Thinking Process
+## Summary of Thinking Process
 
 The thought process outlines a structured approach to implementing a Deep Q-Network (DQN) to solve the **CartPole-v1** problem using reinforcement learning, optimized for execution on a **MacBook Air M3**. The reasoning follows these main steps:
 
@@ -39,6 +39,26 @@ The thought process outlines a structured approach to implementing a Deep Q-Netw
      - Two hidden layers (**64, 64 units**) with **ReLU activations**  
      - Optimizer: **Adam** with a learning rate of **0.001**  
    - Consideration for **MPS acceleration** (for MacBooks) via **PyTorch**.  
+
+
+The value of state_size in cart-pole/cart-pole.py is 4.
+
+This is because the CartPole-v1 environment from Gym defines the state space with 4 dimensions, representing:
+* Cart Position: The horizontal position of the cart on the track.
+* Cart Velocity: The velocity of the cart.
+* Pole Angle: The angle of the pole with respect to the vertical axis.
+* Pole Angular Velocity: The angular velocity of the pole.
+In the code, state_size is set using the following lines:
+
+```
+    env = gym.make('CartPole-v1')
+    state_size = env.observation_space.shape[0]
+```
+gym.make('CartPole-v1') creates an instance of the CartPole-v1 environment.
+env.observation_space accesses the observation space of the environment, which describes the format of the state. For CartPole-v1, it's a continuous space (Box) with a shape of (4,).
+env.observation_space.shape[0] retrieves the first element of the shape tuple, which is 4. This gives the number of dimensions in the state space, hence state_size becomes 4.
+Therefore, state_size = 4 because the state of the CartPole environment is defined by these four parameters.
+
 
 4. **Setting Up DQN Components**  
    - **Experience Replay Buffer** (stores transitions for better learning stability).  
