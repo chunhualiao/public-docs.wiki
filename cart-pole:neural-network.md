@@ -72,3 +72,65 @@ These factors play a crucial role in optimizing performance.
 Designing the neural network for DQN is an iterative process. Start with a reasonable architecture based on the problem complexity and input/output dimensions. Then, experiment, evaluate, and adjust the network architecture and hyperparameters to find the configuration that works best for your specific environment.
 
 The architecture in `cart-pole/cart-pole.py` (2 hidden layers of 64 units) is a good starting point for CartPole and similar simple control tasks.
+
+# two models
+
+
+**Current Q-Values vs. Target Q-Values in DQN**
+
+In Deep Q-Networks (DQN), we estimate **Q-values**—which represent the expected cumulative reward for taking a certain action in a given state. However, to train the network effectively, we differentiate between **current Q-values** (predicted by the main model) and **target Q-values** (computed using the target network).
+
+---
+
+## **1. Current Q-Values (`self.model`)**
+- These are **predicted** by the main Q-network (`self.model`) during training.
+- The model takes the **current state** and outputs Q-values for all possible actions.
+- The specific Q-value for the action taken is extracted for training.
+
+### **In the `replay()` function in `cart-pole.py`:**
+```python
+current_q = self.model(states).gather(1, actions.unsqueeze(1)).squeeze(1)
+```
+- `self.model(states)`: Predicts Q-values for all actions.
+- `.gather(1, actions.unsqueeze(1))`: Extracts the Q-value corresponding to the action taken.
+- `.squeeze(1)`: Removes unnecessary dimensions.
+
+---
+
+## **2. Target Q-Values (`self.target_model`)**
+- These represent a more stable **learning target**, helping prevent instability.
+- The target Q-value is calculated using the **Bellman equation**:
+  
+  ```math
+  Q_{\text{target}}(s, a) = R + \gamma \max_{a'} Q_{\text{target}}(s', a')
+  ```
+  
+- Instead of using the same network for both predicting and target computation, we use a **separate target network (`self.target_model`)**.
+- The Q-value for the next state (`s'`) is taken from `self.target_model` and remains stable for some time.
+
+### **In the `replay()` function in `cart-pole.py`:**
+```python
+next_q = self.target_model(next_states).detach().max(1)[0]
+target = rewards + (1 - dones) * self.gamma * next_q
+```
+- `self.target_model(next_states)`: Computes Q-values for all actions in the next state.
+- `.detach()`: Prevents gradient updates (ensuring it's a stable target).
+- `.max(1)[0]`: Selects the highest Q-value (best action) for the next state.
+- `target = rewards + (1 - dones) * self.gamma * next_q`: Implements the Bellman update rule.
+
+---
+
+## **Key Differences**
+| Aspect              | Current Q-Values (`self.model`) | Target Q-Values (`self.target_model`) |
+|---------------------|---------------------------------|---------------------------------------|
+| **Purpose**        | Represents the learned Q-value estimates for each action in a given state. | Provides stable Q-values for training to reduce instability. |
+| **Where Computed** | Extracted from the **main Q-network** (`self.model`). | Extracted from the **target Q-network** (`self.target_model`). |
+| **Usage in Training** | Used to compute the predicted Q-value for the action taken. | Used as a stable target for updating the Q-values in the loss function. |
+| **Update Frequency** | Updated in **every training step**. | Updated **every 100 steps** (or periodically). |
+| **Impact on Learning** | Adapts quickly but can cause oscillations if used as a target. | Provides a stable reference point, reducing fluctuations and improving convergence. |
+
+---
+
+## **Why Use Target Q-Values?**
+If we used the same network (`self.model`) for **both** current and target Q-values, the target would be constantly changing as the model updates—causing instability. Using a **separate target network (`self.target_model`)** ensures that the target values change more gradually, leading to more stable training.
+
