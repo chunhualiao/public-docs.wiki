@@ -147,3 +147,40 @@ Comparison of `self.model` and `self.target_model` in `Agent` Class
 | **Impact on Training** | Adapts quickly to new experiences, but if used for targets, can cause instability. | Provides stable target values, reducing oscillations and improving convergence. |
 
 This table clearly outlines the differences between `self.model` and `self.target_model`, their roles in the code, and how they contribute to the stability and learning process in DQN. Let me know if you need any modifications! 🚀
+
+
+# Full Code Comparison: Single vs. Two-Model DQN
+
+| Implementation         | Code Snippet |
+|------------------------|-------------|
+| **Single Model (Unstable)** |  
+```python
+# Q-Value Prediction & Target Calculation (Unstable)
+current_q = self.model(states).gather(1, actions.unsqueeze(1)).squeeze(1)
+target_q = rewards + (1 - dones) * self.gamma * self.model(next_states).max(1)[0]
+
+# Loss Calculation and Model Update
+loss = F.mse_loss(current_q, target_q.detach())
+self.optimizer.zero_grad()
+loss.backward()
+self.optimizer.step()
+```
+| **Two Models (Stable DQN)** |  
+```python
+# Q-Value Prediction (Stable DQN)
+current_q = self.model(states).gather(1, actions.unsqueeze(1)).squeeze(1)
+
+# Target Q-Value Calculation Using Target Model
+next_q = self.target_model(next_states).detach().max(1)[0]
+target_q = rewards + (1 - dones) * self.gamma * next_q
+
+# Loss Calculation and Model Update
+loss = F.mse_loss(current_q, target_q)
+self.optimizer.zero_grad()
+loss.backward()
+self.optimizer.step()
+
+# Target Model Synchronization (every 100 steps)
+def update_target_model(self):
+    self.target_model.load_state_dict(self.model.state_dict())
+```
