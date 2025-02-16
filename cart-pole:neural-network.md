@@ -136,8 +136,8 @@ If we used the same network (`self.model`) for **both** current and target Q-val
 
 Here is the comparison table in Markdown syntax:
 
-```markdown
-# Comparison of `self.model` and `self.target_model` in `Agent` Class
+
+Comparison of `self.model` and `self.target_model` in `Agent` Class
 
 | Aspect              | `self.model` | `self.target_model` |
 |---------------------|-------------|---------------------|
@@ -145,6 +145,5 @@ Here is the comparison table in Markdown syntax:
 | **Where Used in Code** | - `agent.act(state)`: Used for selecting actions during exploration and exploitation.  <br> - `self.model(states).gather(...)`: Used to compute the current Q-values during training. <br> - `self.optimizer.step()`: Updated in every training step via backpropagation. | - `self.target_model(next_states).detach().max(1)[0]`: Used to compute target Q-values. <br> - `agent.update_target_model()`: Synchronizes weights with `self.model` every 100 steps. |
 | **Update Frequency** | Updated in every training step. | Updated every 100 steps (or periodically). |
 | **Impact on Training** | Adapts quickly to new experiences, but if used for targets, can cause instability. | Provides stable target values, reducing oscillations and improving convergence. |
-```
 
 This table clearly outlines the differences between `self.model` and `self.target_model`, their roles in the code, and how they contribute to the stability and learning process in DQN. Let me know if you need any modifications! 🚀
