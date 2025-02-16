@@ -3,7 +3,8 @@
 https://gist.github.com/chunhualiao/dad878d8ff55f19c8cde013568f37d82
 * [[cart pole: checkpoint vs. final model files]]
 * [[cart pole:agent]]
-
+* [[cart pole:neural network]]
+* [[cart pole:state space]]
 4. CartPole Environment (Intermediate)
 
 - **Project:** Solve the CartPole environment from Gymnasium. The goal is to balance a pole on a cart by moving the cart left or right.
@@ -40,12 +41,6 @@ The thought process outlines a structured approach to implementing a Deep Q-Netw
      - Two hidden layers (**64, 64 units**) with **ReLU activations**  
      - Optimizer: **Adam** with a learning rate of **0.001**  
    - Consideration for **MPS acceleration** (for MacBooks) via **PyTorch**.  
-
-[[cart pole:neural network]]
-
-[[cart pole:state space]]
-
-
 
 4. **Setting Up DQN Components**  
    - **Experience Replay Buffer** (stores transitions for better learning stability).  
