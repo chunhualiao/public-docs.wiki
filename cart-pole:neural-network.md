@@ -134,3 +134,17 @@ target = rewards + (1 - dones) * self.gamma * next_q
 ## **Why Use Target Q-Values?**
 If we used the same network (`self.model`) for **both** current and target Q-values, the target would be constantly changing as the model updates—causing instability. Using a **separate target network (`self.target_model`)** ensures that the target values change more gradually, leading to more stable training.
 
+Here is the comparison table in Markdown syntax:
+
+```markdown
+# Comparison of `self.model` and `self.target_model` in `Agent` Class
+
+| Aspect              | `self.model` | `self.target_model` |
+|---------------------|-------------|---------------------|
+| **Purpose** | Main Q-Network, learns from experience and updates via gradient descent. | Target Q-Network, provides stable Q-value estimates to prevent instability. |
+| **Where Used in Code** | - `agent.act(state)`: Used for selecting actions during exploration and exploitation.  <br> - `self.model(states).gather(...)`: Used to compute the current Q-values during training. <br> - `self.optimizer.step()`: Updated in every training step via backpropagation. | - `self.target_model(next_states).detach().max(1)[0]`: Used to compute target Q-values. <br> - `agent.update_target_model()`: Synchronizes weights with `self.model` every 100 steps. |
+| **Update Frequency** | Updated in every training step. | Updated every 100 steps (or periodically). |
+| **Impact on Training** | Adapts quickly to new experiences, but if used for targets, can cause instability. | Provides stable target values, reducing oscillations and improving convergence. |
+```
+
+This table clearly outlines the differences between `self.model` and `self.target_model`, their roles in the code, and how they contribute to the stability and learning process in DQN. Let me know if you need any modifications! 🚀
