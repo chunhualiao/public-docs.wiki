@@ -24,13 +24,13 @@ The **DQN training loop** follows this algorithm:
 **Training Loop (For each episode $e$):**  
 4. **Reset environment** and obtain initial state $s_0$  
 5. **Repeat until episode terminates:**  
-    - **Select action** $a_t$ using ε-greedy policy
-    - **Execute action** $a_t$, observe **reward** $R_t$, and **next state** $s_{t+1}$
-    - **Store transition** $(s_t, a_t, R_t, s_{t+1}, \text{done})$ in replay buffer $\mathcal{D}$
-    - **Sample mini-batch** from replay buffer
-    - **Compute target Q-value** using Bellman equation: $Q_{\text{target}} = R_t + \gamma \max_{a'} Q_{\theta^-}(s', a')$
-    - **Update network parameters** $\theta$ by minimizing loss:$L = (Q_{\theta}(s, a) - Q_{\text{target}})^2$
-    - **Update target network** periodically: $\theta^- \gets \theta$
+  - **Select action** $a_t$ using ε-greedy policy
+  - **Execute action** $a_t$, observe **reward** $R_t$, and **next state** $s_{t+1}$
+  - **Store transition** $(s_t, a_t, R_t, s_{t+1}, \text{done})$ in replay buffer $\mathcal{D}$
+  - **Sample mini-batch** from replay buffer
+  - **Compute target Q-value** using Bellman equation: $Q_{\text{target}} = R_t + \gamma \max_{a'} Q_{\theta^-}(s', a')$
+  - **Update network parameters** $\theta$ by minimizing loss:$L = (Q_{\theta}(s, a) - Q_{\text{target}})^2$
+  - **Update target network** periodically: $\theta^- \gets \theta$
 6. **Decay exploration rate** $\epsilon$  
 7. **Check termination condition** (solved if average reward > threshold)  
  
