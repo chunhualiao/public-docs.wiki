@@ -1,6 +1,6 @@
 [[cart pole]]>
 
-# The Role of `self.model` and `self.target_model` in DQN
+The Role of `self.model` and `self.target_model` in DQN
 
 The Agent in the code has two models, `self.model` and `self.target_model`, to address a critical stability issue in Deep Q-Networks (DQNs) called instability due to moving targets. Let's break down why this is necessary.
 
