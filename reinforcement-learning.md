@@ -5,6 +5,7 @@ When designing a reinforcement learning (RL) training system, several essential 
 TD stands for Temporal Difference.
 * Temporal Difference learning is a class of reinforcement learning algorithms that learn from the difference in the estimated values of states over time. The "TD error" represents the difference between the updated value estimate (based on the observed reward and the value of the succeeding state) and the previously estimated value.
 
+[[reinforcement learning:suitable problems]]
 
 [[SARSA]]
 
