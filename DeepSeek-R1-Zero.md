@@ -1,4 +1,5 @@
 [[DeepSeek-R1]]
+* [[DeepSeek R1 Zero:reproducers]]
 
 Reinforcement Learning (RL) plays a critical role in improving the reasoning capabilities of **DeepSeek-R1**. The process is designed to incentivize reasoning behaviors such as generating long **chains of thought (CoT)**, self-verification, and reflection. Here's a step-by-step breakdown with examples:
 
