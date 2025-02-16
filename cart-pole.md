@@ -41,6 +41,7 @@ The thought process outlines a structured approach to implementing a Deep Q-Netw
    - Consideration for **MPS acceleration** (for MacBooks) via **PyTorch**.  
 
 
+[[cart pole:state space]]
 The value of state_size in cart-pole/cart-pole.py is 4.
 
 This is because the CartPole-v1 environment from Gym defines the state space with 4 dimensions, representing:
