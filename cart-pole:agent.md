@@ -4,6 +4,17 @@ The Role of `self.model` and `self.target_model` in DQN
 
 The Agent in the code has two models, `self.model` and `self.target_model`, to address a critical stability issue in Deep Q-Networks (DQNs) called instability due to moving targets. Let's break down why this is necessary.
 
+
+## Comparison of `self.model` and `self.target_model` in `Agent` Class
+
+| Aspect              | `self.model` | `self.target_model` |
+|---------------------|-------------|---------------------|
+| **Purpose** | Main Q-Network, learns from experience and updates via gradient descent. | Target Q-Network, provides stable Q-value estimates to prevent instability. |
+| **Where Used in Code** | - `agent.act(state)`: Used for selecting actions during exploration and exploitation.  <br> - `self.model(states).gather(...)`: Used to compute the current Q-values during training. <br> - `self.optimizer.step()`: Updated in every training step via backpropagation. | - `self.target_model(next_states).detach().max(1)[0]`: Used to compute target Q-values. <br> - `agent.update_target_model()`: Synchronizes weights with `self.model` every 100 steps. |
+| **Update Frequency** | Updated in every training step. | Updated every 100 steps (or periodically). |
+| **Impact on Training** | Adapts quickly to new experiences, but if used for targets, can cause instability. | Provides stable target values, reducing oscillations and improving convergence. |
+
+
 ## The Problem: Unstable Targets in Q-Learning
 
 In standard Q-learning, the update rule for the Q-value of a state-action pair \((s, a)\) is based on the Bellman equation:
