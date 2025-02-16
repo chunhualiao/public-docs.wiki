@@ -2,7 +2,12 @@
 
 # **Explanation of `train_agent()` Function in `Agent` Class**  
 
-The `train_agent()` function is responsible for training a **Deep Q-Network (DQN)** agent to solve the **CartPole-v1** environment using **reinforcement learning**. It follows the **standard DQN algorithm** by integrating key components such as **experience replay**, **ε-greedy exploration**, and **target network updates**. Below, we break down the function into algorithmic steps and **map each part of the code** to its corresponding **textbook-style** algorithm.  
+The `train_agent()` function is responsible for training a **Deep Q-Network (DQN)** agent to solve the **CartPole-v1** environment using **reinforcement learning**. It follows the **standard DQN algorithm** by integrating key components such as 
+* experience replay, 
+* ε-greedy exploration, and 
+* target network updates. 
+
+Below, we break down the function into algorithmic steps and **map each part of the code** to its corresponding **textbook-style** algorithm.  
 
 ---
 
