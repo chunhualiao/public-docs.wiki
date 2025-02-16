@@ -2,6 +2,8 @@
 
 explain the command below in details, including what each option does:
 
+The script scripts/train_tiny_zero.sh is used to train a model using the [[PPO]] (Proximal Policy Optimization) algorithm. It executes the verl.trainer.main_ppo
+
 ```
 python3 -m verl.trainer.main_ppo \
 data.train_files=$DATA_DIR/train.parquet \
