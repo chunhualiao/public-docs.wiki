@@ -1,6 +1,42 @@
 [[TinyZero]]
 
+## test small dataset
 
+```
+{
+  "target": 36,
+  "nums": [
+    79,
+    17,
+    60
+  ],
+  "data_source": "countdown",
+  "prompt": [
+    {
+      "content": "A conversation between User and Assistant. The user asks a question, and the Assistant solves it. The assistant first thinks about the reasoning process in the mind and then provides the user with the answer.\nUser: Using the numbers [79, 17, 60], create an equation that equals 36. You can use basic arithmetic operations (+, -, *, /) and each number can only be used once. Show your work in <think> </think> tags. And return the final answer in <answer> </answer> tags, for example <answer> (1 + 2) / 3 </answer>.\nAssistant: Let me solve this step by step.\n<think>",
+      "role": "user"
+    }
+  ],
+  "ability": "math",
+  "reward_model": {
+    "ground_truth": {
+      "numbers": [
+        79,
+        17,
+        60
+      ],
+      "target": 36
+    },
+    "style": "rule"
+  },
+  "extra_info": {
+    "index": 0,
+    "split": "test"
+  }
+}
+```
+
+## another view
 [liaoch@login17:~/workspace-scratch/TinyZero]python my_dataset/read_test_data.py 
 
 Prompt examples:
