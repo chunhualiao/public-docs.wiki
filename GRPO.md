@@ -1,3 +1,5 @@
+[[GRPO:Objective Function]]
+
 Improvements in Reinforcement Learning for [[DeepSeek-R1-Zero]]
 
 Here’s a table comparing **Proximal Policy Optimization (PPO)** and **Group Relative Policy Optimization (GRPO)** based on key characteristics:
