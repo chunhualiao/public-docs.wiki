@@ -14,9 +14,9 @@ PPO follows an **actor-critic** framework where the **policy network (actor)** a
 
 1. **Policy Network (Actor) Chooses an Action**
    - Given a state **$s_t$**, the **policy network** (actor) outputs a probability distribution over possible actions:
-     ```math
+```math
      \pi_{\theta}(a_t | s_t)
-     ```
+```
    - It **samples an action** from this distribution.
 
 2. **Environment Provides a Reward**
@@ -24,27 +24,27 @@ PPO follows an **actor-critic** framework where the **policy network (actor)** a
 
 3. **Value Network (Critic) Evaluates the State**
    - The **value network** estimates the expected future rewards (called the **state value function**):
-     ```math
+```math
      V_{\phi}(s_t) \approx \mathbb{E} \left[ R_t \right]
-     ```
+```
    - This helps measure **how good a state is** and is used to compute the **advantage function**:
-     ```math
+```math
      A_t = R_t - V_{\phi}(s_t)
-     ```
+```
      where **$A_t$** tells us **how much better or worse an action is** compared to the expected return.
 
 4. **Policy Updates Using the Advantage Function**
    - The **policy network** is trained to maximize the probability of good actions using **advantage-weighted updates**:
-     ```math
+```math
      J(\theta) = \mathbb{E}_t \left[ \min \left( r_t(\theta) A_t, \text{clip}(r_t(\theta), 1-\epsilon, 1+\epsilon) A_t \right) \right]
-     ```
+```
    - The **clipping mechanism** ensures that updates do not become too aggressive.
 
 5. **Value Network Updates**
    - The **value network** is trained to minimize the error in its **state value predictions** using a mean squared error loss:
-     ```math
+```math
      L_V(\phi) = \mathbb{E}_t \left[ (V_{\phi}(s_t) - R_t)^2 \right]
-     ```
+```
    - This ensures that future **advantage estimates** are accurate.
 
 ---
