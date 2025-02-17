@@ -27,6 +27,30 @@ What should be the final output?
 | std              | 0.964            |
 | value_loss       | 0.222            |
 -----------------------------------------
+
+
+--------------------------------------
+| rollout/                |          |
+|    ep_len_mean          | 1e+03    |
+|    ep_rew_mean          | 301      |
+| time/                   |          |
+|    fps                  | 72       |
+|    iterations           | 42       |
+|    time_elapsed         | 4722     |
+|    total_timesteps      | 344064   |
+| train/                  |          |
+|    approx_kl            | 6.300992 |
+|    clip_fraction        | 0.86     |
+|    clip_range           | 0.2      |
+|    entropy_loss         | -0.317   |
+|    explained_variance   | 0.928    |
+|    learning_rate        | 0.0003   |
+|    loss                 | 0.158    |
+|    n_updates            | 410      |
+|    policy_gradient_loss | 0.0584   |
+|    std                  | 0.269    |
+|    value_loss           | 3.48     |
+--------------------------------------
 ```
 
 ### Understanding the Output
