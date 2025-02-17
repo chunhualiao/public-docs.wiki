@@ -1,4 +1,4 @@
-[[verRL]]
+[[veRL]]
 
 # Training Algorithm Overview
 
