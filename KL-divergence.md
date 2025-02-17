@@ -22,10 +22,10 @@ D_{KL}(P || Q) = \int_{-\infty}^{\infty} P(x) \log \frac{P(x)}{Q(x)} \,dx
 ```
 
 #### **Breaking Down Each Term**
-- \( P(x) \): True (reference) distribution.
-- \( Q(x) \): Approximate distribution.
-- \( \frac{P(x)}{Q(x)} \): How much \( Q(x) \) underestimates or overestimates \( P(x) \).
-- \( \log \frac{P(x)}{Q(x)} \): Measures the divergence at each \( x \), with larger values meaning greater differences.
+- $P(x)$: True (reference) distribution.
+- $Q(x)$: Approximate distribution.
+- $\frac{P(x)}{Q(x)}$: How much \( Q(x) \) underestimates or overestimates \( P(x) \).
+- $\log \frac{P(x)}{Q(x)}$: Measures the divergence at each \( x \), with larger values meaning greater differences.
 
 ---
 
