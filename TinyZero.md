@@ -12,7 +12,7 @@ perlmutter@nersc
 
 # Basics
 [[reinforcement learning]], [[Ray]], [[veRL]]
-
+* [[veRL:training]]
 veRL Implements PPO for Training LLMs
 
 veRL implements **PPO (Proximal Policy Optimization)** for training Large Language Models (LLMs) with the following key RL components:
