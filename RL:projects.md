@@ -5,6 +5,8 @@ https://github.com/chunhualiao/reinforcement-learning-projects  // stored here
 * [[rl_gridworld.py]]
 * [[rl_llm_gridworld.py]]
   * [[Epsilon-greedy policy]]
+* [[cart pole]]
+* [[car racing]]
 
 # DeepSeek-R1 Suggestion
 
