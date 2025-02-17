@@ -1,6 +1,6 @@
 [[reinforcement learning]]>
 * [[Actor-critic algorithm]]
-
+* [[PPO:implementation]]
 Proximal Policy Optimization
 
 **Proximal Policy Optimization (PPO) Explained**
