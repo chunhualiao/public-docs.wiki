@@ -382,3 +382,49 @@ if self.config.trainer.critic_warmup <= self.global_steps:
 - Over time, the model learns to **generate better responses** by maximizing rewards and improving the policy.
 
 🚀 **This structured approach ensures stability and performance in PPO training.** 🎯
+
+
+# **Does the Code Use Group Relative Policy Optimization (GRPO) or Classic PPO?**
+
+## **Summary**
+The **scripts/train_tiny_zero.sh** script is configured to use **classic PPO (Proximal Policy Optimization)** with **Generalized Advantage Estimation (GAE)**, not **Group Relative Policy Optimization (GRPO)**.
+
+## **Analysis of the Code**
+The **RayPPOTrainer** class in `verl/trainer/ppo/ray_trainer.py` determines whether to use **GAE (classic PPO)** or **GRPO** based on the configuration parameter **algorithm.adv_estimator**.
+
+### **Key Findings:**
+1. **Default Configuration (`verl/trainer/config/ppo_trainer.yaml`)**
+   - The parameter **algorithm.adv_estimator** is set to `"gae"` by default.
+   - The script **train_tiny_zero.sh** does not override this setting.
+   - Therefore, the default behavior is **classic PPO with GAE**.
+
+2. **Additional GRPO-Related Parameters**
+   - `actor_rollout_ref.rollout.n: 1`  
+     - **Comment in config:** `# > 1 for grpo`  
+     - **train_tiny_zero.sh does not override this.**
+   - `actor_rollout_ref.actor.use_kl_loss: False`  
+     - **Comment in config:** `# True for GRPO`  
+     - **train_tiny_zero.sh does not override this.**
+
+3. **How the Decision is Made in Code**
+   - The function `compute_advantage` is called in `RayPPOTrainer.fit()`.
+   - `compute_advantage` calls either:
+     - `compute_gae_advantage_return` (**used in classic PPO with GAE**).
+     - `compute_grpo_outcome_advantage` (**used for GRPO**).
+   - The choice is determined by **algorithm.adv_estimator**.
+   - Since the **default setting is `"gae"`**, the script **uses classic PPO.**
+
+## **Conclusion**
+Although the codebase **supports** GRPO, the **scripts/train_tiny_zero.sh** script **does not enable it**.  
+To enable **GRPO**, the script would need to be modified to:
+```yaml
+algorithm:
+  adv_estimator: grpo  # Change from 'gae' to 'grpo'
+actor_rollout_ref:
+  rollout:
+    n: >1  # Set to a value greater than 1
+  actor:
+    use_kl_loss: True  # Enable KL loss
+```
+
+🚀 **As provided, TinyZero uses Classic PPO, not GRPO.** 🎯
