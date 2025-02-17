@@ -1,4 +1,4 @@
-### Improvements in Reinforcement Learning for DeepSeek-R1-Zero
+Improvements in Reinforcement Learning for [[DeepSeek-R1-Zero]]
 
 The authors of the DeepSeek-R1 paper introduced improvements in reinforcement learning (RL) for DeepSeek-R1-Zero primarily through **Group Relative Policy Optimization (GRPO)**. This method optimizes RL efficiency by:
 
