@@ -1,5 +1,6 @@
 See also [[veRL:HPC cluster]]
 * [[verRL:load dataset]]
+* [[verRL:training]]
 
 [[reinforcement learning]]>
 
