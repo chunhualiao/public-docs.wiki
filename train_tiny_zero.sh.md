@@ -150,3 +150,235 @@ sbatch job_script.sh
 For more details, refer to:
 - [NERSC Perlmutter Documentation](https://docs.nersc.gov/systems/perlmutter/)
 - [Weights & Biases Logging](https://wandb.ai)
+
+# Step-by-Step Execution of `scripts/train_tiny_zero.sh`
+
+## Overview
+The script `scripts/train_tiny_zero.sh` runs the `verl.trainer.main_ppo` module with a set of configuration parameters. These parameters define data paths, model paths, batch sizes, learning rates, and other training settings. Environment variables like `$DATA_DIR`, `$BASE_MODEL`, etc., are used to parameterize the script.
+
+---
+
+## 1. **Script Execution and Configuration**
+When executed, the script:
+1. **Loads configuration settings** (model, dataset, training hyperparameters).
+2. **Starts the PPO training loop** using `RayPPOTrainer.fit()`.
+3. **Iterates over the training data**, updating the policy and value networks.
+
+---
+
+## 2. **Data Loading**
+The dataset is loaded using `RLHFDataset` (in `verl/utils/dataset/rl_dataset.py`).  
+Example raw data entry **before processing** by `__getitem__`:
+
+```json
+{
+  "prompt": [{"role": "user", "content": "Explain the theory of relativity."}],
+  "response": "...",
+  "data_source": "some_dataset",
+  "extra_info": {"index": 123, "some_other_info": "value"}
+}
+```
+
+### **Processed Batch (After `collate_fn`)**
+After tokenization and processing, a batch (with batch size = 1 for simplicity) looks like:
+
+```python
+batch_dict = {
+  'input_ids': torch.tensor([[...token IDs for prompt...]]),  # Tokenized prompt
+  'attention_mask': torch.tensor([[1, 1, 1, ..., 1]]),  # Attention mask
+  'position_ids': torch.tensor([[0, 1, 2, ..., ...]]),  # Position IDs
+  'response': '...',
+  'data_source': 'some_dataset',
+  'raw_prompt': [{'role': 'user', 'content': 'Explain the theory of relativity.'}],
+  'index': 123,
+  'extra_info': {'index': 123, 'some_other_info': 'value'}
+}
+```
+
+---
+
+## 3. **Training Loop (`RayPPOTrainer.fit()`)**
+The `fit()` method contains the main PPO training loop.
+
+### **Step 1: Data Preparation**
+- Converts `batch_dict` into a `DataProto` object.
+- Extracts generation-related inputs.
+
+```python
+batch: DataProto = DataProto.from_single_dict(batch_dict)
+gen_batch = batch.pop(batch_keys=['input_ids', 'attention_mask', 'position_ids'])
+```
+
+Now, `gen_batch` contains only the data needed for response generation:
+
+```python
+gen_batch = {
+ 'input_ids': torch.tensor([[...token IDs for prompt...]]),
+ 'attention_mask': torch.tensor([[1, 1, 1, ..., 1]]),
+ 'position_ids': torch.tensor([[0, 1, 2, ..., ...]])
+}
+```
+
+---
+
+### **Step 2: Generation (Rollout)**
+- The actor network generates a response to the prompt.
+
+```python
+gen_batch_output = self.actor_rollout_wg.generate_sequences(gen_batch)
+```
+
+Assume the generated response is **"General relativity explains gravity..."**.  
+The output (`gen_batch_output`) contains:
+
+```python
+gen_batch_output = {
+    'responses': torch.tensor([[...token IDs for response...]]),  # Tokenized response
+    'old_log_probs': torch.tensor([[-2.5, -1.8, ..., -3.2]]),  # Log probabilities
+    'attention_mask': torch.tensor([[1, 1, 1, ..., 0, 0]])  # Attention mask
+}
+```
+
+- The batch is updated with new response data:
+
+```python
+batch.batch['uid'] = np.array([str(uuid.uuid4()) for _ in range(len(batch.batch))], dtype=object)
+batch = batch.repeat(repeat_times=self.config.actor_rollout_ref.rollout.n, interleave=True)
+batch = batch.union(gen_batch_output)
+```
+
+---
+
+### **Step 3: Sequence Length Balancing**
+Balances batch sequence lengths across processes:
+
+```python
+self._balance_batch(batch, metrics=metrics)
+```
+
+---
+
+### **Step 4: Reference Policy Log Probabilities (Optional)**
+- If a reference policy is used, its log probabilities for the generated response are computed:
+
+```python
+if self.use_reference_policy:
+    ref_log_prob = self.ref_policy_wg.compute_ref_log_prob(batch)
+    batch = batch.union(ref_log_prob)
+```
+
+Example log probabilities:
+
+```python
+ref_log_prob = {
+    'ref_log_prob': torch.tensor([[-2.7, -1.9, ..., -3.0]])
+}
+```
+
+---
+
+### **Step 5: Value Estimation**
+- The critic network estimates state values (prompt + response).
+
+```python
+if self.use_critic:
+    values = self.critic_wg.compute_values(batch)
+    batch = batch.union(values)
+```
+
+Example estimated values:
+
+```python
+values = {
+    'values': torch.tensor([[-0.1, 0.2, ..., 0.5]])
+}
+```
+
+---
+
+### **Step 6: Reward Calculation and Advantage Estimation**
+- Computes reward using the **reward function**.
+
+```python
+reward_tensor = self.reward_fn(batch)
+batch.batch['token_level_scores'] = reward_tensor
+```
+
+Example rewards:
+
+```python
+reward_tensor = torch.tensor([[0.1, 0.3, 0.5, ..., 0.8]])
+```
+
+- Applies KL penalty (if needed):
+
+```python
+if not self.config.actor_rollout_ref.actor.use_kl_loss:
+    batch, kl_metrics = apply_kl_penalty(batch, kl_ctrl=self.kl_ctrl, kl_penalty=self.config.algorithm.kl_penalty)
+    metrics.update(kl_metrics)
+else:
+    batch.batch['token_level_rewards'] = batch.batch['token_level_scores']
+```
+
+- Computes **advantage function** (GAE or GRPO):
+
+```python
+batch = compute_advantage(batch, ...)
+```
+
+Example computed values:
+
+```python
+batch.batch['advantages'] = torch.tensor([[0.05, 0.1, ..., 0.2]])  # Example advantages
+batch.batch['returns'] = torch.tensor([[0.15, 0.4, ..., 1.0]])  # Example returns
+```
+
+---
+
+### **Step 7: Critic Update**
+- The critic network updates based on returns.
+
+```python
+if self.use_critic:
+    critic_output = self.critic_wg.update_critic(batch)
+```
+
+---
+
+### **Step 8: Actor Update**
+- The policy network (actor) is updated.
+
+```python
+if self.config.trainer.critic_warmup <= self.global_steps:
+    actor_output = self.actor_rollout_wg.update_actor(batch)
+```
+
+---
+
+### **Step 9: Metrics and Logging**
+- Logs key metrics (policy loss, value loss, KL divergence).
+
+---
+
+### **Step 10: Checkpointing (Periodically)**
+- Saves model weights periodically.
+
+---
+
+## **Summary**
+1. **Script Execution** loads configurations and starts the PPO training loop.
+2. **Data Loading** converts input JSON into tokenized tensors.
+3. **Training Loop:**
+   - **Data Preparation:** Extracts required tensors for training.
+   - **Response Generation:** Uses actor network.
+   - **Reference Policy Check (Optional):** Computes log probabilities.
+   - **Value Estimation:** Uses critic network.
+   - **Reward Calculation & Advantage Computation.**
+   - **Critic and Actor Updates.**
+   - **Logging and Checkpointing.**
+
+### **Final Notes**
+- The **entire process repeats** for multiple batches and epochs.
+- Over time, the model learns to **generate better responses** by maximizing rewards and improving the policy.
+
+🚀 **This structured approach ensures stability and performance in PPO training.** 🎯
