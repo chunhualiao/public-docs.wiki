@@ -13,9 +13,9 @@ J(\theta) = \mathbb{E}_t \left[ \min \left( r_t(\theta) A_t, \text{clip}(r_t(\th
 
 Where:
 - **$r_t(\theta)$** is the probability ratio between the new and old policy:
-  ```math
+```math
   r_t(\theta) = \frac{\pi_{\theta}(a_t | s_t)}{\pi_{\theta_{\text{old}}}(a_t | s_t)}
-  ```
+```
 - **$A_t$** is the **advantage function**, measuring whether an action was better or worse than expected.
 - **Clipping** ensures policy updates stay within **$[1-\epsilon, 1+\epsilon]$** for stability.
 
