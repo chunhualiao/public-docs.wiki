@@ -172,7 +172,7 @@ env.close()
 ## **3. How Each Part of the Code Maps to the PPO Objective Function**
 | **Code Section** | **Mathematical Equivalent** | **Explanation** |
 |-----------------|-----------------|--------------------------------------------|
-| `self.policy_net.forward(state)` | `\pi_{\theta}(a_t|s_t)` | Policy network outputs probabilities of actions. |
+| `self.policy_net.forward(state)` | $\pi_{\theta}(a_t\|s_t)$ | Policy network outputs probabilities of actions. |
 | `self.value_net.forward(state)` | $V_{\phi}(s_t)$ | Value network estimates how good a state is. |
 | `ratio = new_probs / old_probs` | $r_t(\theta)=\frac{\pi_{\theta}(a_t|s_t)}{\pi_{\theta_{\text{old}}}(a_t|s_t)}$ | Computes how much the policy has changed. |
 | `advantages = self.compute_advantage(rewards, values, self.gamma)` | $A_t=R_t - V_{\phi}(s_t)$ | Computes advantage estimates. |
