@@ -21,13 +21,61 @@ For continuous distributions, the sum becomes an integral:
 D_{KL}(P || Q) = \int_{-\infty}^{\infty} P(x) \log \frac{P(x)}{Q(x)} \,dx
 ```
 
+
 #### **Breaking Down Each Term**
 - $P(x)$: True (reference) distribution.
 - $Q(x)$: Approximate distribution.
 - $\frac{P(x)}{Q(x)}$: How much \( Q(x) \) underestimates or overestimates \( P(x) \).
 - $\log \frac{P(x)}{Q(x)}$: Measures the divergence at each \( x \), with larger values meaning greater differences.
 
+### **Explanation of KL Divergence Terms**
+
+KL divergence is defined in a way that **quantifies the difference between two probability distributions**, ensuring meaningful comparisons in various applications, including reinforcement learning. The table below explains why each term is defined as it is.
+
 ---
+
+### **Table: Explanation of KL Divergence Terms**
+| **Term**                           | **Mathematical Representation**                                        | **Why is it Defined This Way?**                                              |
+|-------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **KL Divergence Formula**           | \( D_{KL}(P || Q) = \sum_{x} P(x) \log \frac{P(x)}{Q(x)} \)           | Measures how much \( Q(x) \) deviates from \( P(x) \) on a per-event basis.  |
+| **True Distribution**               | \( P(x) \)                                                            | Represents the actual distribution of data (ground truth).                    |
+| **Approximate Distribution**        | \( Q(x) \)                                                            | Represents an estimated or learned distribution.                             |
+| **Probability Ratio**               | \( \frac{P(x)}{Q(x)} \)                                               | Measures how much \( Q(x) \) underestimates or overestimates \( P(x) \).      |
+| **Log of Probability Ratio**        | \( \log \frac{P(x)}{Q(x)} \)                                          | Converts ratio differences into a logarithmic scale for better interpretability. |
+| **Weighting by True Probability**   | \( P(x) \log \frac{P(x)}{Q(x)} \)                                     | Ensures that more probable events contribute more to the divergence.         |
+| **Summation Over All Events**       | \( \sum_{x} P(x) \log \frac{P(x)}{Q(x)} \)                           | Computes an aggregate measure of how different \( P \) and \( Q \) are.      |
+| **Expectation Formulation**         | \( D_{KL}(P || Q) = \mathbb{E}_{x \sim P} \left[ \log \frac{P(x)}{Q(x)} \right] \) | KL divergence can also be viewed as the expected log-difference between distributions. |
+| **Non-Negativity**                  | \( D_{KL}(P || Q) \geq 0 \)                                           | Ensures that divergence is always non-negative and zero only when \( P = Q \). |
+| **Asymmetry**                       | \( D_{KL}(P || Q) \neq D_{KL}(Q || P) \)                             | Because it measures information loss from \( Q \) approximating \( P \), not vice versa. |
+
+---
+
+### **Key Insights**
+1. **Why Use a Log Function?**
+   - The **log function** transforms **multiplicative differences** (ratios) into **additive differences**, making divergence easier to interpret.
+   - Small differences become more prominent, helping detect model misalignment early.
+
+2. **Why Weight by \( P(x) \)?**
+   - Events that are **more common in \( P \)** contribute more to the divergence measure.
+   - Rare events don’t dominate the divergence calculation, preventing outliers from misleading optimization.
+
+3. **Why is KL Divergence Non-Negative?**
+   - The **log ratio is zero** when \( P(x) = Q(x) \), making the entire sum zero.
+   - Since \( \log x \geq 0 \) for \( x \geq 1 \), and probability ratios are always positive, KL divergence cannot be negative.
+
+4. **Why is KL Divergence Asymmetric?**
+   - \( D_{KL}(P || Q) \) measures how much **information is lost when using \( Q \) instead of \( P \)**.
+   - \( D_{KL}(Q || P) \) would measure how much information is lost when reversing the roles.
+   - In RL, using **one-way divergence** ensures a stable learning signal by keeping updates conservative.
+
+---
+
+### **Final Takeaway**
+- Each term in KL divergence is defined **to ensure it correctly quantifies the difference between distributions**.
+- The log function, probability weighting, and summation work together to **provide a meaningful measure of divergence**.
+- KL divergence is used in **reinforcement learning (PPO, GRPO)** to **regularize policy updates and prevent drastic changes**.
+
+🚀 **This formulation ensures that learning remains stable, interpretable, and effective!**
 
 ### **Python Code to Compute KL Divergence**
 Here’s how you can compute KL divergence using Python:
