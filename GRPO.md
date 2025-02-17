@@ -1,5 +1,23 @@
 Improvements in Reinforcement Learning for [[DeepSeek-R1-Zero]]
 
+Here’s a table comparing **Proximal Policy Optimization (PPO)** and **Group Relative Policy Optimization (GRPO)** based on key characteristics:
+
+| Feature                     | **PPO (Proximal Policy Optimization)** | **GRPO (Group Relative Policy Optimization)** |
+|-----------------------------|--------------------------------------|--------------------------------------|
+| **Critic Model**            | Requires a critic model to estimate value functions. | Does not require a critic model, reducing computational cost. |
+| **Optimization Approach**   | Uses a clipped objective function to constrain policy updates. | Uses a group-based comparison approach to estimate policy updates. |
+| **Baseline Estimation**     | Uses a learned value function (critic) to estimate advantages. | Estimates the baseline from the group scores instead of a critic. |
+| **Computational Cost**      | High due to critic training and bootstrapping. | Lower since it avoids the critic and uses simpler relative comparisons. |
+| **Stability of Training**   | More stable due to critic-guided learning. | May be more sensitive to sample quality but benefits from comparative scoring. |
+| **Sample Efficiency**       | Requires extensive exploration due to critic reliance. | More sample-efficient due to direct advantage estimation from group comparisons. |
+| **Use in DeepSeek-R1**      | Not used due to high computational overhead. | Chosen for DeepSeek-R1-Zero due to efficiency and ability to improve reasoning performance. |
+| **Suitability**             | Well-suited for continuous control tasks (e.g., robotics, game playing). | Better suited for **reasoning tasks** in LLMs, where direct group comparisons help refine policy updates. |
+
+In summary:
+- **PPO** is widely used for **general RL tasks** but requires a critic model, making it more computationally expensive.
+- **GRPO** is **more efficient** for **LLMs** as it removes the critic and focuses on direct **group-based optimization**, making it a better fit for **reasoning-oriented RL** in DeepSeek-R1.
+
+
 The authors of the DeepSeek-R1 paper introduced improvements in reinforcement learning (RL) for DeepSeek-R1-Zero primarily through **Group Relative Policy Optimization (GRPO)**. This method optimizes RL efficiency by:
 
 1. **Avoiding a Critic Model**: Traditional RL methods, such as Proximal Policy Optimization (PPO), rely on a critic model to estimate value functions, requiring extra computation. Instead, GRPO estimates the baseline using group scores, making training more computationally efficient.
