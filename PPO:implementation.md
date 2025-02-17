@@ -174,7 +174,7 @@ env.close()
 |-----------------|-----------------|--------------------------------------------|
 | `self.policy_net.forward(state)` | $\pi_{\theta}(a_t\|s_t)$ | Policy network outputs probabilities of actions. |
 | `self.value_net.forward(state)` | $V_{\phi}(s_t)$ | Value network estimates how good a state is. |
-| `ratio = new_probs / old_probs` | $r_t(\theta)=\frac{\pi_{\theta}(a_t|s_t)}{\pi_{\theta_{\text{old}}}(a_t|s_t)}$ | Computes how much the policy has changed. |
+| `ratio = new_probs / old_probs` | $r_t(\theta)=\frac{\pi_{\theta}(a_t\|s_t)}{\pi_{\theta_{\text{old}}}(a_t\|s_t)}$ | Computes how much the policy has changed. |
 | `advantages = self.compute_advantage(rewards, values, self.gamma)` | $A_t=R_t - V_{\phi}(s_t)$ | Computes advantage estimates. |
 | `torch.clamp(ratio, 1 - self.epsilon, 1 + self.epsilon)` | $\text{clip}(r_t(\theta), 1-\epsilon, 1+\epsilon)$ | Ensures stability by clipping updates. |
 | `policy_loss = -torch.min(ratio * advantages, clipped_ratio * advantages).mean()` | $\min(r_t(\theta) A_t, \text{clip}(r_t(\theta), 1-\epsilon, 1+\epsilon) A_t)$ | PPO loss function ensuring controlled updates. |
