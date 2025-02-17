@@ -1,4 +1,5 @@
 [[reinforcement learning]]>
+* [[Actor-critic algorithm]]
 
 Proximal Policy Optimization
 
