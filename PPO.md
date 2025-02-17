@@ -237,25 +237,28 @@ env.close()
 ```
 
 ---
+Here’s the updated table with a new column comparing PPO to **Trust Region Policy Optimization (TRPO)**, the classic algorithm that PPO improves upon.
 
-## **Comparison of PPO and Q-Learning with Deep Q-Network (DQN)**
+### **Comparison of PPO, Q-Learning (DQN), and TRPO**
 
-| Feature          | **PPO (Policy-Based)** | **DQN (Q-Learning, Value-Based)** |
-|-----------------|----------------------|---------------------------------|
-| **Approach** | Directly optimizes the policy | Estimates action-value function (Q-values) |
-| **Exploration** | Uses stochastic policies | Uses an ε-greedy policy |
-| **Update Stability** | Clipped policy updates prevent instability | Uses target network and experience replay to stabilize |
-| **Action Space** | Works well for **continuous** and discrete action spaces | Works best for **discrete** action spaces |
-| **Training Efficiency** | More sample efficient and parallelizable | Needs more interactions but less computational cost per update |
-| **Use Cases** | Robotics, continuous control, large action spaces | Simple discrete action problems like Atari, CartPole |
-
-### **When to Use PPO vs DQN**
-- **Use PPO** when dealing with continuous action spaces (e.g., robotics) or if smooth, stable updates are preferred.
-- **Use DQN** for problems with discrete action spaces and smaller state spaces.
+| Feature          | **PPO (Policy-Based)** | **DQN (Q-Learning, Value-Based)** | **TRPO (Policy-Based, Classic Algorithm PPO Improves On)** |
+|-----------------|----------------------|---------------------------------|------------------------------------------|
+| **Approach** | Directly optimizes the policy | Estimates action-value function (Q-values) | Directly optimizes the policy with trust region constraints |
+| **Exploration** | Uses stochastic policies | Uses an ε-greedy policy | Uses stochastic policies |
+| **Update Stability** | Clipped policy updates prevent instability | Uses a target network and experience replay to stabilize | Uses a **KL-divergence trust region constraint** to limit policy changes |
+| **Action Space** | Works well for **continuous** and discrete action spaces | Works best for **discrete** action spaces | Works well for **continuous** and discrete action spaces |
+| **Training Efficiency** | More sample efficient and parallelizable | Needs more interactions but less computational cost per update | Less sample efficient due to complex constraint calculations |
+| **Computational Complexity** | Lower than TRPO, does not require second-order optimization | Lower complexity, only requires backpropagation | High complexity, involves solving a **constrained optimization problem** |
+| **Update Mechanism** | Uses **clipping** to constrain policy updates | Uses **Bellman equation** to update Q-values | Uses **KL-divergence constraint** to ensure smooth updates |
+| **Use Cases** | Robotics, continuous control, large action spaces | Simple discrete action problems like Atari, CartPole | Robotics, continuous control, but with **higher computational cost** |
+| **Main Improvement Over Previous** | More stable than TRPO due to **clipped objective function** | More stable than basic Q-learning due to **experience replay and target network** | Solves traditional policy gradient issues but requires expensive second-order optimization |
 
 ---
 
-## **Conclusion**
-- **PPO** is a policy-based method that optimizes a policy directly using clipped policy updates.
-- **DQN** is a value-based method that learns Q-values and selects actions greedily.
-- PPO tends to be **more stable** and works better with **continuous actions**, whereas DQN is **simpler** and effective for **discrete actions**.
+### **Why PPO Is an Improvement Over TRPO**
+PPO was designed as a **simpler alternative to TRPO**:
+- **TRPO uses a KL-divergence constraint**, which requires solving a **complicated constrained optimization problem**.
+- **PPO replaces this with a simple clipping mechanism**, which **removes the need for second-order optimization** while still maintaining stability.
+- **PPO is easier to implement, computationally cheaper, and more scalable** than TRPO.
+
+Thus, **PPO retains the stability of TRPO but is more efficient and widely used in real-world applications**.
