@@ -159,64 +159,64 @@ Implementation teams should prioritize:
 Future advancements will likely focus on real-time compilation feedback integration and whole-program analysis capabilities, potentially revolutionizing how developers interact with complex codebases.
 
 Citations:
-[1] https://docs.llamaindex.ai/en/stable/examples/low_level/oss_ingestion_retrieval/
-[2] https://pyimagesearch.com/2024/08/26/llama-cpp-the-ultimate-guide-to-efficient-llm-inference-and-applications/
-[3] https://bencher.dev/learn/benchmarking/cpp/google-benchmark/
-[4] https://github.com/sourcegraph/handbook/blob/main/content/departments/engineering/teams/cody/about-cody-faq.md
-[5] https://neurips.cc/virtual/2024/poster/97797
-[6] https://myscale.com/blog/mastering-rag-in-cpp-langchain-step-by-step-guide/
-[7] https://learnopencv.com/rag-with-llms/
-[8] https://bjlkeng.github.io/posts/building-a-qa-bot-of-me-with-openai-and-cloudflare/
-[9] https://huggingface.co/blog/leaderboard-livecodebench
-[10] https://sourcegraph.com/blog/combining-chat-and-search
-[11] https://arxiv.org/pdf/2412.14764.pdf
-[12] https://medium.aiplanet.com/understanding-and-querying-code-a-rag-powered-approach-b85cf6f30d11
-[13] https://developer.nvidia.com/blog/creating-rag-based-question-and-answer-llm-workflows-at-nvidia/
-[14] https://stackoverflow.com/questions/78856891/how-to-effective-pre-process-prepare-a-large-codebase-for-rag-using-a-local-ll
-[15] https://www.youtube.com/watch?v=q9MD_hU2Yd8
-[16] https://news.ycombinator.com/item?id=39604961
-[17] https://jettro.dev/question-answering-through-retrieval-augmented-generation-9b54806c214e
-[18] https://www.together.ai/blog/rag-fine-tuning
-[19] https://dev.to/llmware/top-5-beginner-friendly-open-source-libraries-for-rag-1mhb
-[20] https://stackoverflow.blog/2023/10/18/retrieval-augmented-generation-keeping-llms-relevant-and-current/
-[21] https://www.reddit.com/r/LangChain/comments/12erl4n/using_question_answer_over_docs_with_llms_other/
-[22] https://www.youtube.com/watch?v=HRvyei7vFSM
-[23] https://github.com/infiniflow/ragflow
-[24] https://github.com/sandeeppvn/PDF-Question-Answering-RAG-LLM
-[25] https://blog.gopenai.com/lets-build-a-completely-open-source-rag-system-for-question-answering-on-azure-ml-documentation-c136831ba117
-[26] https://dataphoenix.info/rag-with-llama-2-and-langchain-building-with-open-source-llm-ops/
-[27] https://sourcegraph.com/blog/how-cody-understands-your-codebase
-[28] https://swharden.com/blog/2023-07-30-ai-document-qa/
-[29] https://aider.chat/docs/leaderboards/
-[30] https://www.youtube.com/watch?v=BmIv4TuZo3U
-[31] https://www.reddit.com/r/opensource/comments/13wq1bg/open_source_questionanswering_for_your_internal/
-[32] https://quac.ai
-[33] https://studios.trychroma.com/kalan-on-sourcegraph-cody
-[34] https://github.com/ggml-org/llama.cpp
-[35] https://evalplus.github.io/leaderboard.html
-[36] https://sourcegraph.com/blog/announcing-the-llm-litmus-test
-[37] https://www.e2enetworks.com/blog/top-8-open-source-llms-for-coding
-[38] https://livecodebench.github.io/leaderboard.html
-[39] https://www.reddit.com/r/LocalLLaMA/comments/1efw7ji/best_coding_leaderboard/
-[40] https://github.com/SAILResearch/awesome-foundation-model-leaderboards
-[41] https://livebench.ai
-[42] https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard
-[43] https://arxiv.org/html/2408.09174v1
-[44] https://github.com/KGQA/leaderboard
-[45] https://wielded.com/blog/gpt-4o-benchmark-detailed-comparison-with-claude-and-gemini
-[46] https://blog.continue.dev/an-introduction-to-code-llm-benchmarks-for-software-engineers/
-[47] https://da-code-bench.github.io
-[48] https://www.reddit.com/r/LocalLLaMA/comments/1gf2mg5/does_rag_work_on_large_codebases_or_does_chunking/
-[49] https://morph.so/blog/sota-search-auto-evals/
-[50] https://github.com/deepset-ai/haystack
-[51] https://www.reddit.com/r/LocalLLaMA/comments/16cbimi/yet_another_rag_system_implementation_details_and/
-[52] https://engineering.fb.com/2024/12/19/developer-tools/glean-open-source-code-indexing/
-[53] https://python.langchain.com/v0.1/docs/use_cases/code_understanding/
-[54] https://www.datacamp.com/tutorial/llama-cpp-tutorial
-[55] https://proceedings.neurips.cc/paper_files/paper/2024/file/e888eb9400fe14bb70e057aa1d719188-Paper-Datasets_and_Benchmarks_Track.pdf
-[56] https://paperswithcode.com/task/question-answering/codeless
-[57] https://paperswithcode.com/task/question-answering/latest
-[58] https://www.acorn.io/resources/learning-center/llm-leaderboards/
-[59] https://www.restack.io/p/understanding-ai-concepts-for-developers-answer-llm-leaderboard-code-generation
-[60] https://openreview.net/forum?id=zZa7Ke7WAJ
-[61] https://github.com/umbertogriffo/rag-chatbot
+* [1] https://docs.llamaindex.ai/en/stable/examples/low_level/oss_ingestion_retrieval/
+* [2] https://pyimagesearch.com/2024/08/26/llama-cpp-the-ultimate-guide-to-efficient-llm-inference-and-applications/
+* [3] https://bencher.dev/learn/benchmarking/cpp/google-benchmark/
+* [4] https://github.com/sourcegraph/handbook/blob/main/content/departments/engineering/teams/cody/about-cody-faq.md
+* [5] https://neurips.cc/virtual/2024/poster/97797
+* [6] https://myscale.com/blog/mastering-rag-in-cpp-langchain-step-by-step-guide/
+* [7] https://learnopencv.com/rag-with-llms/
+* [8] https://bjlkeng.github.io/posts/building-a-qa-bot-of-me-with-openai-and-cloudflare/
+* [9] https://huggingface.co/blog/leaderboard-livecodebench
+* [10] https://sourcegraph.com/blog/combining-chat-and-search
+* [11] https://arxiv.org/pdf/2412.14764.pdf
+* [12] https://medium.aiplanet.com/understanding-and-querying-code-a-rag-powered-approach-b85cf6f30d11
+* [13] https://developer.nvidia.com/blog/creating-rag-based-question-and-answer-llm-workflows-at-nvidia/
+* [14] https://stackoverflow.com/questions/78856891/how-to-effective-pre-process-prepare-a-large-codebase-for-rag-using-a-local-ll
+* [15] https://www.youtube.com/watch?v=q9MD_hU2Yd8
+* [16] https://news.ycombinator.com/item?id=39604961
+* [17] https://jettro.dev/question-answering-through-retrieval-augmented-generation-9b54806c214e
+* [18] https://www.together.ai/blog/rag-fine-tuning
+* [19] https://dev.to/llmware/top-5-beginner-friendly-open-source-libraries-for-rag-1mhb
+* [20] https://stackoverflow.blog/2023/10/18/retrieval-augmented-generation-keeping-llms-relevant-and-current/
+* [21] https://www.reddit.com/r/LangChain/comments/12erl4n/using_question_answer_over_docs_with_llms_other/
+* [22] https://www.youtube.com/watch?v=HRvyei7vFSM
+* [23] https://github.com/infiniflow/ragflow
+* [24] https://github.com/sandeeppvn/PDF-Question-Answering-RAG-LLM
+* [25] https://blog.gopenai.com/lets-build-a-completely-open-source-rag-system-for-question-answering-on-azure-ml-documentation-c136831ba117
+* [26] https://dataphoenix.info/rag-with-llama-2-and-langchain-building-with-open-source-llm-ops/
+* [27] https://sourcegraph.com/blog/how-cody-understands-your-codebase
+* [28] https://swharden.com/blog/2023-07-30-ai-document-qa/
+* [29] https://aider.chat/docs/leaderboards/
+* [30] https://www.youtube.com/watch?v=BmIv4TuZo3U
+* [31] https://www.reddit.com/r/opensource/comments/13wq1bg/open_source_questionanswering_for_your_internal/
+* [32] https://quac.ai
+* [33] https://studios.trychroma.com/kalan-on-sourcegraph-cody
+* [34] https://github.com/ggml-org/llama.cpp
+* [35] https://evalplus.github.io/leaderboard.html
+* [36] https://sourcegraph.com/blog/announcing-the-llm-litmus-test
+* [37] https://www.e2enetworks.com/blog/top-8-open-source-llms-for-coding
+* [38] https://livecodebench.github.io/leaderboard.html
+* [39] https://www.reddit.com/r/LocalLLaMA/comments/1efw7ji/best_coding_leaderboard/
+* [40] https://github.com/SAILResearch/awesome-foundation-model-leaderboards
+* [41] https://livebench.ai
+* [42] https://huggingface.co/spaces/bigcode/bigcode-models-leaderboard
+* [43] https://arxiv.org/html/2408.09174v1
+* [44] https://github.com/KGQA/leaderboard
+* [45] https://wielded.com/blog/gpt-4o-benchmark-detailed-comparison-with-claude-and-gemini
+* [46] https://blog.continue.dev/an-introduction-to-code-llm-benchmarks-for-software-engineers/
+* [47] https://da-code-bench.github.io
+* [48] https://www.reddit.com/r/LocalLLaMA/comments/1gf2mg5/does_rag_work_on_large_codebases_or_does_chunking/
+* [49] https://morph.so/blog/sota-search-auto-evals/
+* [50] https://github.com/deepset-ai/haystack
+* [51] https://www.reddit.com/r/LocalLLaMA/comments/16cbimi/yet_another_rag_system_implementation_details_and/
+* [52] https://engineering.fb.com/2024/12/19/developer-tools/glean-open-source-code-indexing/
+* [53] https://python.langchain.com/v0.1/docs/use_cases/code_understanding/
+* [54] https://www.datacamp.com/tutorial/llama-cpp-tutorial
+* [55] https://proceedings.neurips.cc/paper_files/paper/2024/file/e888eb9400fe14bb70e057aa1d719188-Paper-Datasets_and_Benchmarks_Track.pdf
+* [56] https://paperswithcode.com/task/question-answering/codeless
+* [57] https://paperswithcode.com/task/question-answering/latest
+* [58] https://www.acorn.io/resources/learning-center/llm-leaderboards/
+* [59] https://www.restack.io/p/understanding-ai-concepts-for-developers-answer-llm-leaderboard-code-generation
+* [60] https://openreview.net/forum?id=zZa7Ke7WAJ
+* [61] https://github.com/umbertogriffo/rag-chatbot
