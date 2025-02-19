@@ -1,3 +1,5 @@
+[[chat with your code]]>
+
 # Comprehensive Analysis of Open-Source Solutions and Benchmarks for Codebase Question Answering Using LLMs and RAG Techniques
 
 The growing complexity of large-scale C++ codebases has necessitated advanced tools for automated question answering. This report evaluates open-source solutions leveraging large language models (LLMs) and retrieval-augmented generation (RAG) techniques while analyzing standardized benchmarks for evaluating performance in codebase question-answering tasks.
