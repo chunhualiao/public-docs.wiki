@@ -3,4 +3,4 @@ Question: what are best open source solutions to answer questions about a large 
 ## survey the field
 
 * [[QA of codebases:Gemini 1.5 Pro deep research]]
-
+* [[QA of codebases:Perplexity deep research]]
