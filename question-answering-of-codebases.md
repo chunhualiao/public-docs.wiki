@@ -1,3 +1,5 @@
+Question: what are best open source solutions to answer questions about a large scale C++ codebase, possibly using Large language models and RAG techniques? What are the standardized benchmarks and leaderboards for this codebase question answering task?
+
 # **Open-Source Solutions for C++ Codebase Question Answering with LLMs and RAG**
 
 Developers often grapple with understanding and navigating large-scale codebases. This challenge is compounded by factors like time constraints, insufficient documentation, and the inherent complexity of software projects1. Large Language Models (LLMs) offer a promising solution, and Retrieval Augmented Generation (RAG) techniques further enhance their capabilities by grounding responses in relevant external knowledge. This article delves into the best open-source solutions for answering questions about a large-scale C++ codebase using LLMs and RAG, examining standardized benchmarks and leaderboards for this task.
