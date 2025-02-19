@@ -4,3 +4,4 @@ Question: what are best open source solutions to answer questions about a large 
 
 * [[QA of codebases:Gemini 1.5 Pro deep research]]
 * [[QA of codebases:Perplexity deep research]]
+* [[QA of codebases:GPT-4o]]
