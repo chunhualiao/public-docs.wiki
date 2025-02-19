@@ -1,3 +1,9 @@
+Choices
+* OpenAI's deep research: $200/month
+* Gemini Advanced: 1.5 Pro with Deep Research
+* Perplexity's deep research
+* Hugging Face's Open Deep Research
+
 # Hugging Face's Open Deep Research
 
 Hugging Face's **Open Deep Research** is an open-source AI research agent designed to browse the web and generate research reports. Below is a detailed, step-by-step explanation of how it works, using a concrete example from the [[GAIA benchmark]]:
