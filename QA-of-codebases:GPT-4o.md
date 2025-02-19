@@ -1,3 +1,5 @@
+[[chat with your code]]
+
 To effectively address questions about a large-scale C++ codebase using open-source solutions that leverage Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) techniques, consider the following tools and frameworks:
 
 **Open-Source Solutions:**
