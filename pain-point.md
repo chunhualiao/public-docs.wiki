@@ -6,5 +6,7 @@ a constant one
 * https://www.perplexity.ai/search/what-are-popular-frameworks-no-2bv7VwC8QOuAce4tgVmKYw
 
 work
+* what is the state of the art for a problem?  benchmarks, datasets, leaderboards
+* what can I propose to solve a problem? The proposal ideas must be innovative, feasible, and effective. 
 * questions about large scale codebases using C++: code understanding, debugging, why things fail, etc.
   * [[chat with your code]] or [[question answering of codebases]]
