@@ -6,6 +6,19 @@ Choices
 * Perplexity's deep research
 * Hugging Face's Open Deep Research
 
+## ChatGPT Pro: Deep Research
+
+ChatGPT Pro subscribers can now use 120 Deep Research prompts per month[[1](https://www.tomsguide.com/ai/chatgpt/chatgpt-plus-just-got-a-huge-deep-research-upgrade-how-to-try-it-now)][[4](https://bgr.com/tech/heres-how-often-you-can-use-deep-research-with-chatgpt-plus/)]. This is an increase from the initial allocation of 100 queries per month when the feature was first introduced[[4](https://bgr.com/tech/heres-how-often-you-can-use-deep-research-with-chatgpt-plus/)]. The increase in the monthly limit for Pro users aims to provide more opportunities for in-depth analyses and detailed report generation[[1](https://www.tomsguide.com/ai/chatgpt/chatgpt-plus-just-got-a-huge-deep-research-upgrade-how-to-try-it-now)].
+
+It's important to note that:
+
+1. A Deep Research task is counted as one complete report, not individual message interactions[[5](https://www.reddit.com/r/ChatGPTPro/comments/1igr55q/100_deep_research_task_limit_per_month_is_low/)].
+2. The feature can take between 5 to 30 minutes to compile an answer, depending on the complexity of the question[[2](https://www.engadget.com/ai/openai-expands-deep-research-to-all-paying-chatgpt-users-200045108.html)].
+3. Deep Research is currently very compute-intensive, which is why there are usage limits in place[[2](https://www.engadget.com/ai/openai-expands-deep-research-to-all-paying-chatgpt-users-200045108.html)].
+
+OpenAI has indicated that they are exploring ways to allow users to pay for compute more dynamically in the future, which could potentially affect how Deep Research queries are allocated[[4](https://bgr.com/tech/heres-how-often-you-can-use-deep-research-with-chatgpt-plus/)].
+
+
 # Hugging Face's Open Deep Research
 
 Hugging Face's **Open Deep Research** is an open-source AI research agent designed to browse the web and generate research reports. Below is a detailed, step-by-step explanation of how it works, using a concrete example from the [[GAIA benchmark]]:
