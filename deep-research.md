@@ -1,3 +1,5 @@
+https://gist.github.com/chunhualiao/c83b883b98ad11380227553cda7ff74c
+
 Choices
 * OpenAI's deep research: $200/month
 * Gemini Advanced: 1.5 Pro with Deep Research
