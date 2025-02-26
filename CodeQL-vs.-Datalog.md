@@ -1,3 +1,5 @@
+[[CodeQL]]
+
 GitHub CodeQL and **Datalog** share similarities as both are **declarative query languages** used for analyzing structured data, but they differ significantly in purpose, expressiveness, and underlying execution models. Here's a comparison:
 
 ### **Similarities:**
