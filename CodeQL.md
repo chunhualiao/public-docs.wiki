@@ -47,3 +47,135 @@ Citations:
 * [6] https://infosec-jobs.com/insights/codeql-explained/
 * [7] https://codeql.github.com/docs/codeql-overview/about-codeql/
 * [8] https://github.blog/developer-skills/github/codeql-zero-to-hero-part-1-the-fundamentals-of-static-analysis-for-vulnerability-research/
+
+
+### **CodeQL Toolchain: End-to-End Example**
+The **CodeQL toolchain** operates in several stages:  
+1. **Extracting a Code Database (QLDB)**
+2. **Querying the Database**
+3. **Interpreting the Results**
+
+I'll walk you through the **entire CodeQL process** with an example, showing **intermediate outputs** at each stage.
+
+---
+
+## **1. CodeQL Toolchain Overview**
+### **Step 1: Code Extraction (QLDB Generation)**
+- **Purpose:** Convert source code into a structured database.
+- **Tool:** `codeql database create`
+- **Intermediate Output:** A **QL database (QLDB)**, containing facts about the code (AST, control flow, data flow, etc.).
+
+### **Step 2: Query Execution**
+- **Purpose:** Run a CodeQL query on the extracted database.
+- **Tool:** `codeql query run`
+- **Intermediate Output:** Query results, typically in JSON or CSV format.
+
+### **Step 3: Results Interpretation**
+- **Purpose:** Analyze vulnerabilities, performance issues, or refactoring opportunities.
+- **Output:** Human-readable insights.
+
+---
+
+## **2. Step-by-Step Example**
+We'll analyze a simple **C program** to find function calls.
+
+### **Sample Code (`main.c`)**
+```c
+#include <stdio.h>
+
+void greet() {
+    printf("Hello, World!\n");
+}
+
+int main() {
+    greet();
+    return 0;
+}
+```
+
+---
+
+### **Step 1: Extract CodeQL Database**
+Run the following command to extract a **CodeQL database**:
+```sh
+codeql database create mydb --language=cpp --source-root .
+```
+- This extracts **ASTs, control flow graphs (CFGs), and data flow** into `mydb/`.
+- **Intermediate Output:** The extracted database contains:
+  - `relations/` → Tables of facts about function calls, variables, and AST nodes.
+  - `source/` → Indexed version of the source code.
+  - `log.txt` → Extraction logs.
+
+---
+
+### **Step 2: Writing a CodeQL Query**
+Create a file `find_function_calls.ql` to **find function calls** in the code.
+
+#### **CodeQL Query: `find_function_calls.ql`**
+```ql
+import cpp
+
+from FunctionCall call
+select call, call.getTarget()
+```
+
+- `import cpp` → Loads the CodeQL standard library for C/C++.
+- `FunctionCall call` → Declares `call` as a function call.
+- `call.getTarget()` → Retrieves the function being called.
+- `select call, call.getTarget()` → Outputs each function call and its target.
+
+---
+
+### **Step 3: Running the Query**
+Run the query on the extracted database:
+```sh
+codeql query run --database=mydb find_function_calls.ql --output=result.csv
+```
+- **Intermediate Output:** `result.csv` contains the query results.
+
+---
+
+### **Step 4: Inspecting the Results**
+After running the query, let's examine the **intermediate results**.
+
+#### **Intermediate Output (Function Calls Table)**
+| Function Call Location | Target Function |
+|------------------------|----------------|
+| `main.c:10` | `greet()` |
+
+- This means that `greet()` is called inside `main()` at **line 10**.
+
+---
+
+### **3. Visualizing the CodeQL Database**
+We can explore the **CodeQL database manually**:
+
+#### **Check Relations:**
+```sh
+codeql database interpret-results --database=mydb --format=csv
+```
+
+Example of **internal relations stored in the database**:
+| Function Name | File | Line |
+|--------------|------|------|
+| `greet`      | `main.c` | `4` |
+| `main`       | `main.c` | `8` |
+
+- CodeQL **internally models code as a database** with tables for **functions, calls, control flow edges, etc.**
+
+---
+
+### **4. Summary of Toolchain**
+| Step | Command | Intermediate Output |
+|------|---------|--------------------|
+| **1. Extract CodeQL Database** | `codeql database create` | `.qldb` with AST, CFG, DFG |
+| **2. Write Query** | `find_function_calls.ql` | Query File |
+| **3. Run Query** | `codeql query run` | Results in CSV |
+| **4. Inspect Results** | `codeql database interpret-results` | Tables of function calls |
+
+---
+
+### **Next Steps**
+Would you like to see:
+1. **A more advanced CodeQL query** (e.g., **finding security vulnerabilities** like **buffer overflows**)?
+2. **More database internals** (e.g., **control flow graphs, variable tracking**)?
