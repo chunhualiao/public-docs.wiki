@@ -13,7 +13,7 @@ Climate change stands out as a critical challenge, with 2024 being the hottest y
 
 **Geopolitical Conflicts: Immediate Instability**
 
-Geopolitical conflicts, particularly state-based armed conflicts, are the top immediate risk for 2025, reflecting heightened tensions in regions like Ukraine and the Middle East. These conflicts can disrupt global cooperation and lead to humanitarian crises, impacting worldwide stability.
+Geopolitical conflicts, particularly state-based armed conflicts, are the top immediate risk for 2025, reflecting heightened tensions in regions like Ukraine and the Middle East. These conflicts can disrupt global cooperation and lead to humanitarian crises, impacting worldwide stability. [[war]]
 
 **Inequality: A Deepening Divide**
 
