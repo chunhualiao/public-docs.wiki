@@ -6,3 +6,5 @@ Please conduct in-depth research on the root causes of the Russia-Ukraine war, i
 https://gist.github.com/chunhualiao/679652ed052c2fa197e21c073887fca3  , o1-pro Deep Research
 
 https://gist.github.com/chunhualiao/edc82518139cd4e2e288b54624727e9e  Grok 3
+
+https://gist.github.com/chunhualiao/dfefaf19f6df8963c2be6a0e6caa00b5  Claude 3.7
