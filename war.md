@@ -8,3 +8,5 @@ https://gist.github.com/chunhualiao/679652ed052c2fa197e21c073887fca3  , o1-pro D
 https://gist.github.com/chunhualiao/edc82518139cd4e2e288b54624727e9e  Grok 3
 
 https://gist.github.com/chunhualiao/dfefaf19f6df8963c2be6a0e6caa00b5  Claude 3.7
+
+https://gist.github.com/chunhualiao/34f61092c620524bd4334792bb57d7c0 Deep-Seek-R1
