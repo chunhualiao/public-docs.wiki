@@ -1,0 +1,1 @@
+Geopolitical conflicts, particularly state-based armed conflicts, are the top immediate risk for 2025, reflecting heightened tensions in regions like Ukraine and the Middle East. These conflicts can disrupt global cooperation and lead to humanitarian crises, impacting worldwide stability.
