@@ -5,6 +5,7 @@ Choices
 * Gemini Advanced: 1.5 Pro with Deep Research
 * Perplexity's deep research
 * Hugging Face's Open Deep Research
+* Genspark
 
 ## ChatGPT Pro: Deep Research
 
