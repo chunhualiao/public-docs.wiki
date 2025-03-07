@@ -4,8 +4,11 @@ Choices
 * OpenAI's deep research: $200/month
 * Gemini Advanced: 1.5 Pro with Deep Research
 * Perplexity's deep research
-* Hugging Face's Open Deep Research
 * Genspark
+
+open-source
+* https://github.com/HKUDS/Auto-Deep-Research
+* Hugging Face's Open Deep Research
 
 ## ChatGPT Pro: Deep Research
 
