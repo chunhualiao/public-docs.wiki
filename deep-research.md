@@ -11,6 +11,7 @@ Choices
 open-source
 * https://github.com/HKUDS/Auto-Deep-Research
 * Hugging Face's Open Deep Research
+* https://github.com/camel-ai/owl
 
 ## ChatGPT Pro: Deep Research
 
