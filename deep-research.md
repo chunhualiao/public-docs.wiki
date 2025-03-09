@@ -12,8 +12,10 @@ open-source
 * https://chatgpt.com/share/67cca3d7-22a4-800d-9f4d-005996796702 2025, March 8
 * https://github.com/HKUDS/Auto-Deep-Research
 * Hugging Face's Open Deep Research
-* https://github.com/camel-ai/owl
-
+* https://github.com/dzhng/deep-research
+* https://github.com/fdarkaou/open-deep-research
+* https://www.analyticsvidhya.com/blog/2025/02/build-your-own-deep-research-agent/
+* https://github.com/camel-ai/owl // latest
 ## ChatGPT Pro: Deep Research
 
 ChatGPT Pro subscribers can now use 120 Deep Research prompts per month[[1](https://www.tomsguide.com/ai/chatgpt/chatgpt-plus-just-got-a-huge-deep-research-upgrade-how-to-try-it-now)][[4](https://bgr.com/tech/heres-how-often-you-can-use-deep-research-with-chatgpt-plus/)]. This is an increase from the initial allocation of 100 queries per month when the feature was first introduced[[4](https://bgr.com/tech/heres-how-often-you-can-use-deep-research-with-chatgpt-plus/)]. The increase in the monthly limit for Pro users aims to provide more opportunities for in-depth analyses and detailed report generation[[1](https://www.tomsguide.com/ai/chatgpt/chatgpt-plus-just-got-a-huge-deep-research-upgrade-how-to-try-it-now)].
