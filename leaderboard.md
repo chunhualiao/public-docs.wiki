@@ -12,6 +12,10 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## graphics-related 
+
+https://grok.com/share/bGVnYWN5_b797002b-521a-4892-bb2a-1e7b48aa2111
+
 ## Open LLM Leaderboard
 
 Hosted by Hugging Face, this leaderboard uses the Eleuther AI-Language Model Evaluation Harness to benchmark models across six tasks, including AI2 Reasoning Challenge, HellaSwag, MMLU, TruthfulQA, Winogrande, and GSM8k[2]. It offers detailed numerical results and model specifics, making it a comprehensive resource for evaluating open-source LLMs[1].
