@@ -1,3 +1,11 @@
+https://github.com/open-webui/open-webui
+* support pdf uploads
+
+ollama-gui works, but does not support file uploads
+* also the installation process is compilicated. 
+
+
+
 Ollama's dependencies vary across its ecosystem components and installation methods. Based on the available technical documentation:
 
 **Core Dependencies:**
