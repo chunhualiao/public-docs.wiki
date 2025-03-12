@@ -16,3 +16,7 @@ value
 ## AI scientist
 
 [[AI scientist]]
+
+## AI entrepreneurs
+
+[[AI entrepreneur]]s
