@@ -1,6 +1,7 @@
-[[technology tree]]
+Leaderboards
+* 
 
-Welcome to the public-docs wiki!
+[[technology tree]]
 
 [[taxonomy]]
 
