@@ -20,3 +20,7 @@ value
 ## AI entrepreneurs
 
 [[AI entrepreneur]]s
+
+## AI politicians
+
+digital twins for voters: direct democracy
