@@ -1,4 +1,4 @@
-Leaderboards in AI
+[[Leaderboard]]s in AI
 * https://chat.lmsys.org/leaderboard
 * https://livebench.ai/
 * https://www.vellum.ai/llm-leaderboard
