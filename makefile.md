@@ -5,21 +5,14 @@
 run a ROSE-based translator only if rose-compiler works first.
 
 ```
-$(OUTPUT_DIR)/rose_%.C: $(INPUT_DIR)/%.C $(TRANSLATOR)
-        mkdir -p $(dir $@)
-        ERR_LOG=$(OUTPUT_DIR)/rose_$(notdir $<).err; \
-        rose-compiler -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -o /dev/null 2> $$ERR_LOG || \
-        { echo "Compilation with rose-compiler failed for $<, see $$ERR_LOG"; touch $@; exit 0; } \
-        && ./$(TRANSLATOR) -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -o $@ || \
-        { echo "Translator failed for $<, see $$ERR_LOG"; exit 1; }
-
-# fix the output file path for rose-compiler? 
+TIMEOUT=300s
 
 $(OUTPUT_DIR)/rose_%.C: $(INPUT_DIR)/%.C $(TRANSLATOR)
         mkdir -p $(dir $@)
-        ERR_LOG=$(OUTPUT_DIR)/rose_$(notdir $<).err; \
-        rose-compiler -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -o $@ 2> $$ERR_LOG || \
+        ERR_LOG1=$(OUTPUT_DIR)/rose_$(notdir $<).err1; \
+        ERR_LOG2=$(OUTPUT_DIR)/rose_$(notdir $<).err2; \
+        timeout $(TIMEOUT) rose-compiler -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -rose:output $@ 2> $$ERR_LOG1 || \
         { echo "Compilation with rose-compiler failed for $<, see $$ERR_LOG"; touch $@; exit 0; } \
-        && ./$(TRANSLATOR) -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -o $@ || \
+        && timeout $(TIMEOUT) ./$(TRANSLATOR) -c -I$(dir $(realpath $<)) -I$(ROSE_HOME)/include $< -rose:output $@ 2> $$ERR_LOG2 || \
         { echo "Translator failed for $<, see $$ERR_LOG"; exit 1; }
 ```
