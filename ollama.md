@@ -1,3 +1,5 @@
+[[Open WebUI]]
+
 https://github.com/open-webui/open-webui
 * support pdf uploads
 * open-webui serve
