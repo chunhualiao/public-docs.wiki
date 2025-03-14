@@ -1,3 +1,8 @@
+information retrieval
+* [[GAIA]] benchmark
+* https://github.com/bin123apple/InfantAgent
+
+
 Agent Laboratory: Using LLM Agents as Research Assistants
 
 Researchagent: Iterative research idea generation over scientific literature with large language models. arXiv preprint arXiv:2404.07738, 2024.
