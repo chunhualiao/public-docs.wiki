@@ -1,3 +1,5 @@
+[[funding]]
+
 The Heritage Foundation has launched a special round of the Innovation Prizes ahead of America’s 250th anniversary to recognize and provide substantive financial awards that, in total, amount to $250,000 to Non-Profits for projects focused on themes relating to the Semiquincentennial in 2026. We welcome projects that focus on the following⬇️
 
 1. Celebrating America’s 250th anniversary 
