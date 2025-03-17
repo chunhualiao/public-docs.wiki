@@ -1,3 +1,5 @@
+[[GraphML vs DOT Graphs]]
+
 ### What is GraphML?
 
 GraphML is an XML-based file format designed for representing graph structures. It is widely used for storing and exchanging graph data and metadata, such as nodes, edges, and attributes. GraphML supports directed, undirected, and mixed graphs, along with hierarchical graphs (graphs with nested subgraphs).
