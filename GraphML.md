@@ -24,7 +24,7 @@ GraphML is designed to be both human-readable and machine-readable, making it su
 GraphML is ideal for scenarios where you need to store, exchange, or analyze graph data. Here are some common use cases:
 
 #### 1. **Graph Visualization**
-   - GraphML is supported by many graph visualization tools, such as **Gephi**, **yEd**, and **Cytoscape**. If you need to visualize a graph and its attributes, GraphML is a great choice.
+   - GraphML is supported by many graph visualization tools, such as **Gephi**, **[[yEd]]**, and **Cytoscape**. If you need to visualize a graph and its attributes, GraphML is a great choice.
 
 #### 2. **Data Interchange**
    - GraphML is often used to exchange graph data between different tools and systems. For example, you can export a graph from one tool (e.g., NetworkX in Python) and import it into another tool (e.g., Gephi) using GraphML.
