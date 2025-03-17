@@ -1,3 +1,5 @@
+[[GraphML]]
+
 ### **yEd Graph Editor Overview**
 
 **yEd** is a powerful and versatile graph editor developed by **yWorks**, a German software company specializing in graph visualization and layout technologies. It is widely used for creating, editing, and visualizing diagrams, flowcharts, network graphs, and other graph-based structures.
