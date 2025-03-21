@@ -20,3 +20,7 @@ Codel: Emerging Full-Stack Automation Tool, Codel represents a newer entrant in 
 Claude Code, an agentic coding tool from Anthropic, operates directly within the terminal, understanding project context and taking real actions . It assists with coding tasks through natural language commands, enabling users to edit files, fix bugs, answer questions about code, execute tests, and manage version control operations . 
 * Designed for autonomous assistance with coding tasks within the terminal environment, Claude Code represents a new generation of terminal automation tools leveraging AI to understand code and perform complex development tasks autonomously . Its integration with version control systems and testing frameworks makes it a powerful tool for programming automation. However, its focus is primarily on coding-related activities within the terminal and relies on the Anthropic API.   
 
+
+## References
+
+https://g.co/gemini/share/bf558585ffcc
