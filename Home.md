@@ -16,6 +16,10 @@ value
 * articles, codes, presentations, 
 * Automation
 
+
+autonomous [[agent]]s
+
+
 ## AI Software Engineer
 
 [[AI software engineer]]
