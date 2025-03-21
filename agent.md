@@ -6,11 +6,12 @@
 * resource-intensive, requiring considerable computational power, and 
 * its autonomous behavior can sometimes lead to unpredictable actions .
 
-BabyAGI presents a more lightweight implementation of autonomous concepts, designed to dynamically generate, prioritize, and execute tasks based on a single overarching objective. Its strengths lie in its objective-driven approach, dynamic task management, and ease of integration with APIs like Pinecone for enhanced functionality . Nevertheless, BabyAGI may struggle with highly complex tasks and relies on external services, which could incur additional costs . Its focus on simplicity makes it a good starting point for understanding autonomous agents, but its capabilities might be limited for intricate problems.   
+[[BabyAGI]] presents a more lightweight implementation of autonomous concepts, designed to dynamically generate, prioritize, and execute tasks based on a single overarching objective. Its strengths lie in its objective-driven approach, dynamic task management, and ease of integration with APIs like Pinecone for enhanced functionality . Nevertheless, BabyAGI may struggle with highly complex tasks and relies on external services, which could incur additional costs . Its focus on simplicity makes it a good starting point for understanding autonomous agents, but its capabilities might be limited for intricate problems.   
 
-AgentGPT offers a unique approach by allowing users to deploy autonomous AI agents directly within a browser environment . These agents are assigned goals and iteratively attempt to achieve them, providing real-time feedback . A significant advantage is that it requires no installation and runs directly in the browser, offering customizable agent objectives and names . However, being browser-based imposes performance and capability constraints . The ease of access makes AgentGPT attractive for quick experimentation and simpler automation tasks, but its reliance on the browser environment might restrict its use for more demanding scenarios.   
+[[AgentGPT]] offers a unique approach by allowing users to deploy autonomous AI agents directly within a browser environment . These agents are assigned goals and iteratively attempt to achieve them, providing real-time feedback . A significant advantage is that it requires no installation and runs directly in the browser, offering customizable agent objectives and names . However, being browser-based imposes performance and capability constraints . The ease of access makes AgentGPT attractive for quick experimentation and simpler automation tasks, but its reliance on the browser environment might restrict its use for more demanding scenarios.   
 
- 
+[[SuperAGI]] Framework for building autonomous agents with a focus on extensibility. Provides a full platform with GUI, multi-model support, memory (vector DB) integration, and plugins​. Suitable for complex or long-running workflows.
+
 
 ## coding
 
