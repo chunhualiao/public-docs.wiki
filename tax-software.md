@@ -1,3 +1,17 @@
+
+
+| Tax Software           | Estimated Number of Tax Filings Per Year         | Data Source (Year) | Notes                                                                 |
+|------------------------|--------------------------------------------------|--------------------|-----------------------------------------------------------------------|
+| Intuit TurboTax        | >40 million                                      | (2019)             | Likely higher in 2024.                                                |
+| H&R Block              | 20 million+                                      | (2024)             |                                                                       |
+| FreeTaxUSA             | Millions (Cumulative >71 million)               |                    | Cumulative figure; market share suggests significant annual volume.   |
+| TaxAct                 | Several million (5.7 million in 2017)           | (2017)             | Likely maintained or grown since.                                     |
+| TaxSlayer              | >10 million                                      | (2022)             |                                                                       |
+| Cash App Taxes         | Millions (Cumulative >12 million)               |                    | Cumulative figure; rapid growth expected.                             |
+| Jackson Hewitt Online | ~2 million (Total)                               |                    | Total for all channels, online portion likely smaller.                |
+| Liberty Tax            | 1–2 million (Total)                              |                    | Total for all channels, online DIY portion likely smaller.            |
+
+
 FreeTaxUSA has a strong reputation for filing tax returns, particularly for those seeking an affordable option. The service is known for its free federal tax filing and low-cost state tax filing, making it an attractive choice for budget-conscious individuals[1][[2](https://www.pcmag.com/reviews/freetaxusa)].
 
 Key aspects of FreeTaxUSA's reputation include:
