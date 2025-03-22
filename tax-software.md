@@ -1,3 +1,14 @@
+| Tax Software           | Custom Rating (Stars) | Justification                                                                                                                                                                                                 |
+|------------------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Intuit TurboTax        | 4.5                    | Praised for excellent user experience, comprehensive features, and strong support, making it a top-tier option despite its higher cost.                                                                     |
+| H&R Block              | 4.0                    | Offers a user-friendly interface, extensive help options including tax professionals, and a trusted brand reputation, though some users report occasional interface quirks.                                 |
+| FreeTaxUSA             | 4.0                    | Provides outstanding value with free federal filing and low-cost state filing, coupled with ease of use and support for most major forms, making it a strong choice for budget-conscious filers.           |
+| TaxAct                 | 3.5                    | Strikes a good balance between features and affordability, offering a user-friendly platform, though help for complex situations, particularly for the self-employed, could be improved.                    |
+| TaxSlayer              | 3.0                    | An affordable option with comprehensive support for complex returns and self-employment, but user experience and customer support receive mixed reviews, and there are reports of unexpected fees.           |
+| Cash App Taxes         | 4.0                    | An exceptional free option for both federal and state filing, boasting a user-friendly interface and support for most major forms, though it has limitations in support depth and form availability.         |
+| Jackson Hewitt Online | 2.5                    | Offers a low price and comprehensive topic coverage, but suffers from significant drawbacks in user experience, a weak help system, and issues with basic functionalities like saving progress and importing prior-year data. |
+| Liberty Tax            | 2.0                    | Supports major forms and offers mobile access, but is considered expensive for its value, with a poor user experience, limited support content, and the inability to import common tax forms, making it less competitive overall. |
+
 
 
 | Tax Software           | Estimated Number of Tax Filings Per Year         | Data Source (Year) | Notes                                                                 |
