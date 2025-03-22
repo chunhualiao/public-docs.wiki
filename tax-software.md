@@ -1,0 +1,30 @@
+FreeTaxUSA has a strong reputation for filing tax returns, particularly for those seeking an affordable option. The service is known for its free federal tax filing and low-cost state tax filing, making it an attractive choice for budget-conscious individuals[1][[2](https://www.pcmag.com/reviews/freetaxusa)].
+
+Key aspects of FreeTaxUSA's reputation include:
+
+1. Affordability: FreeTaxUSA offers free federal e-filing and charges only $14.99 for state returns, making it significantly cheaper than many competitors[[2](https://www.pcmag.com/reviews/freetaxusa)][[7](https://www.cnbc.com/select/freetaxusa-review/)].
+
+2. Comprehensive coverage: The service supports all major IRS forms and schedules, including complex topics like self-employment, home deductions, investment sales, and rental income[[2](https://www.pcmag.com/reviews/freetaxusa)].
+
+3. User satisfaction: Many users report positive experiences, praising the software's ease of use, thoroughness, and time-saving qualities[[4](https://www.freetaxusa.com/reviews)][[5](https://www.freetaxusa.com/reviews?bvstate=pg%3A3%2Fct%3Ar)][[8](https://www.freetaxusa.com/reviews?bvstate=pg%3A13%2Fct%3Ar)].
+
+4. Professional recognition: FreeTaxUSA has received accolades from reputable sources, including an Editors' Choice award from PCMag for affordable tax preparation[[2](https://www.pcmag.com/reviews/freetaxusa)].
+
+5. Accuracy and maximization: The service includes features like a Refund Maximizer and accuracy checks to ensure users get the maximum refund possible[[2](https://www.pcmag.com/reviews/freetaxusa)][[6](https://www.cnet.com/personal-finance/taxes/freetaxusa-review/)].
+
+6. Security: As an authorized IRS e-file provider, FreeTaxUSA meets or exceeds IRS security requirements and uses encryption to protect sensitive information[[2](https://www.pcmag.com/reviews/freetaxusa)].
+
+While FreeTaxUSA may not offer as many advanced features or support options as some premium services, it is generally regarded as an excellent choice for those comfortable with a DIY approach to tax filing, especially for individuals with straightforward to moderately complex tax situations[[2](https://www.pcmag.com/reviews/freetaxusa)][[6](https://www.cnet.com/personal-finance/taxes/freetaxusa-review/)].
+
+Citations:
+[1] https://www.youtube.com/watch?v=1ojUm3Wr1Nk
+[2] https://www.pcmag.com/reviews/freetaxusa
+[3] https://www.reddit.com/r/tax/comments/1aeding/is_freetaxusa_still_the_bestreliable_place_to_get/
+[4] https://www.freetaxusa.com/reviews
+[5] https://www.freetaxusa.com/reviews?bvstate=pg%3A3%2Fct%3Ar
+[6] https://www.cnet.com/personal-finance/taxes/freetaxusa-review/
+[7] https://www.cnbc.com/select/freetaxusa-review/
+[8] https://www.freetaxusa.com/reviews?bvstate=pg%3A13%2Fct%3Ar
+
+---
+Answer from Perplexity: [pplx.ai/share](https://www.perplexity.ai/search/pplx.ai/share)
