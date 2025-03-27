@@ -1,3 +1,7 @@
+The output is
+* test_insertStatement: ../../../../../src/frontend/SageIII/sageInterface/sageInterface.C:14422: void SageInterface::insertStatement(SgStatement*, SgStatement*, bool, bool): Assertion `(false)&&(err_msg.c_str())' failed.
+* the err_msg does not show up at all! Useless!!
+
 The build error you encountered is caused by a misuse of the `BOOST_ASSERT_MSG` macro in this line:
 
 ```cpp
