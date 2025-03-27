@@ -1,3 +1,50 @@
+
+## no inner indentation
+
+
+Yes, **that version of the code will work just fine** — even though all the statements are at the same indentation level — because:
+
+### ✅ **No variable declarations** inside `case` labels
+
+In your example:
+```cpp
+switch(ch){
+  case '\n':
+  foundNewLine = true;
+  break;
+  case '\t':
+  foundHorizontalTab = true;
+  break;
+}
+```
+
+You're only **executing statements**, not **declaring new variables**. The compiler has no issue with this because:
+
+- **Control flow** (`switch` and `case`) does not violate any rules when simply executing statements like assignments or function calls.
+- There are **no jumps into the middle of variable initializations**, which is what causes errors when variables are declared.
+
+---
+
+### 🔍 Indentation vs. Syntax
+
+- **Indentation** is purely for human readability.
+- The compiler doesn’t care if everything is left-aligned, indented nicely, or in a single line — it only parses **tokens and braces**, not whitespace (outside of preprocessing).
+
+---
+
+### ✅ So this works because:
+- You're **not declaring any variables** inside the `case` blocks.
+- You're using **simple, executable statements**, which are allowed without additional scope `{}`.
+
+---
+
+If you later need to declare a variable inside one of those `case` blocks, then yes — you'll need to wrap that `case` block in braces `{}` as shown in the previous answer.
+
+
+
+
+## jum to case label
+
 The error you're seeing:
 
 ```
