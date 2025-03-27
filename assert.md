@@ -24,7 +24,10 @@ void customAssert(bool condition, const char* message,
 }
 ```
 
-3. **Use a third-party library** like Boost.Assert, which provides `BOOST_ASSERT_MSG(expr, msg)`.
+3. **Use a third-party library** like Boost.Assert, which provides `BOOST_ASSERT_MSG(expr, msg.c_str())`.
+
+[[BOOST_ASSERT_MSG]]
+
 
 4. **Use exceptions with descriptive messages** for recoverable errors:
 ```cpp
