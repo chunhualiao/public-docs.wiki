@@ -8,6 +8,8 @@ https://lmarena.ai/?leaderboard
 * [[Gemini-2.0]]
 * [[OpenAI o1]]
 
+https://trackingai.org/home  IQ tests of AI
+
 https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
