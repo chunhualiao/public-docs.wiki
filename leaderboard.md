@@ -1,4 +1,5 @@
 Several reputable leaderboards for large language models (LLMs) have emerged as industry standards, providing valuable insights into model performance across various dimensions. Here are some of the most notable LLM leaderboards:
+* https://huggingface.co/spaces/galileo-ai/agent-leaderboard
 
 https://openai.com/index/swe-lancer/
 
