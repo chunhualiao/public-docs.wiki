@@ -3,7 +3,10 @@ Several reputable leaderboards for large language models (LLMs) have emerged as 
 
 https://openai.com/index/swe-lancer/
 
+https://scale.com/leaderboard
+
 https://livebench.ai/#/
+
 
 https://lmarena.ai/?leaderboard
 * [[Gemini-2.0]]
