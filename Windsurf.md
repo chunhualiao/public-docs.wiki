@@ -1,3 +1,5 @@
+https://codeium.com/windsurf
+
 Using it to understand large codebases such as [[cline]]
 
 ## Concepts
