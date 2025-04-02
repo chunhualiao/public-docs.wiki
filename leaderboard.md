@@ -18,6 +18,15 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## Agentic coding capabilities
+
+As of April 2025, the landscape for ranking AI models on agentic coding capabilities includes at least two significant leaderboards: 
+* Galileo AI’s Agent Leaderboard focusing on tool use https://huggingface.co/spaces/galileo-ai/agent-leaderboard
+* Aider’s polyglot benchmark on autonomous editing: https://aider.chat/docs/leaderboards/
+
+Developers should leverage both, mindful of methodological differences and ongoing debates over metrics, to select models best suited for their needs.
+
+
 ## graphics-related 
 
 https://grok.com/share/bGVnYWN5_b797002b-521a-4892-bb2a-1e7b48aa2111
