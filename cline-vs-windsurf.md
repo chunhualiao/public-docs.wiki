@@ -1,3 +1,5 @@
+[[cline]]
+
 ### Key Points
 - Windsurf is likely a standalone AI-powered IDE, while VS Code with Cline seems to be VS Code enhanced by an AI extension.
 - Research suggests Windsurf offers built-in agentic AI features like deep codebase understanding, while Cline adds autonomous coding capabilities to VS Code.
