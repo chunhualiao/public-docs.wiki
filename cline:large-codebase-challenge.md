@@ -1,3 +1,5 @@
+[[cline]]
+
 # How Cline Handles Codebase Search and Opportunities for RAG Integration
 
 ## Current Approach
