@@ -4,6 +4,89 @@
 
 [[cline:latex]]
 
+## clinerules
+
+```
+# Source Code Development Guidelines
+
+## Project Structure
+- Source code files in src/ directory
+- Test files in tests/ directory
+- Documentation in docs/
+- Configuration files in project root
+- Build artifacts in build/ or dist/
+
+## Code Quality Standards
+- Follow language-specific style guides
+- Maintain consistent code formatting
+- Write comprehensive unit tests
+- Document public APIs and interfaces
+- Use meaningful variable/function names
+- Keep functions focused and concise
+- Handle errors appropriately
+
+## Development Practices
+- Write modular, reusable code
+- Follow SOLID principles
+- Use appropriate design patterns
+- Implement proper error handling
+- Add logging where necessary
+- Write clear commit messages
+- Keep dependencies up to date
+
+## Build and Testing
+- Ensure all tests pass before commits
+- Maintain CI/CD pipeline
+- Keep build times reasonable
+- Monitor code coverage
+- Address compiler warnings
+- Follow semantic versioning
+
+## Security Guidelines
+- Never commit sensitive data
+- Use environment variables for secrets
+- Follow security best practices
+- Validate user inputs
+- Handle data safely
+- Use secure dependencies
+
+## Performance Considerations
+- Optimize critical paths
+- Profile code when necessary
+- Handle resources efficiently
+- Consider scalability
+- Monitor memory usage
+
+## File Patterns to Watch
+- Source files (*.js, *.py, *.cpp, etc.)
+- Test files (*_test.*, *.test.*, test_*)
+- Configuration files (*.json, *.yaml, *.config)
+- Build files (Makefile, package.json, etc.)
+- Documentation (*.md, *.rst)
+
+## Documentation Requirements
+- README.md with setup instructions
+- API documentation
+- Architecture diagrams
+- Contribution guidelines
+- Changelog
+- License information
+
+## Version Control
+- Use meaningful branch names
+- Write descriptive commit messages
+- Keep PRs focused and manageable
+- Review code before merging
+- Maintain clean git history
+
+## Dependency Management
+- Keep dependencies updated
+- Use lock files
+- Document dependencies
+- Monitor for vulnerabilities
+- Minimize dependency footprint
+```
+
 ## Prompts
 
 The prompts in Cline are defined in several key locations:
