@@ -1,3 +1,5 @@
+[[cline]]
+
 This is a great question about managing related paper and code repositories. Let me explain the best practices for using Cline in this scenario:
 
 ## Approach 1: Separate Cline Sessions (Recommended)
