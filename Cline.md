@@ -4,6 +4,8 @@
 
 [[cline:latex]]
 
+[[cline:paper and code repos]]
+
 ## clinerules
 
 ```
