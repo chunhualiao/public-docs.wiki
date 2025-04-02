@@ -2,6 +2,8 @@
 
 ## overview
 
+[[cline:latex]]
+
 ## Prompts
 
 The prompts in Cline are defined in several key locations:
