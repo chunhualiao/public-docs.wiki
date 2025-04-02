@@ -19,6 +19,8 @@ Use separate Cline sessions for paper and code repositories because:
 - Switch between them as needed  
 - Each maintains its own state and history
 
+Added cross-references to the paper repository
+
 ---
 
 ## Approach 2: Single Cline Session
