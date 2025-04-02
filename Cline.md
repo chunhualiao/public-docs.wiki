@@ -1,5 +1,6 @@
 Questions
 * [[cline vs windsurf]]
+* [[windsurf vs allhands]]
 * [[cline:how does it modify source code]]
 * [[cline:internal workflow]]
 * [[cline:large codebase challenge]]
