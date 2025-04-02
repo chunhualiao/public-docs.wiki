@@ -1,8 +1,34 @@
-Applied to refactor my own code
-* 
 
 
-Best model so far
+## overview
+
+## Prompts
+
+The prompts in Cline are defined in several key locations:
+
+1. **Core System Prompts** (`/src/core/prompts/`):
+   - `system.ts`: Contains the main system prompt that defines Cline's core capabilities, personality, and tool usage instructions. This is the primary prompt that shapes Cline's behavior and abilities.
+   - `responses.ts`: Contains formatted responses and instructions for various scenarios like tool usage, error handling, and task management.
+
+2. **Documentation and Custom Instructions** (`/docs/prompting/`):
+   - Contains documentation about prompting and a library of custom instructions
+   - Allows for customization of Cline's behavior through user-defined instructions
+
+The system prompt (`system.ts`) is particularly important as it:
+- Defines Cline's identity as a skilled software engineer
+- Specifies the format and rules for tool usage
+- Details available tools and their parameters
+- Sets up the operating context (working directory, system capabilities)
+
+The responses file (`responses.ts`) handles:
+- Tool usage errors and denials
+- Task resumption and planning
+- File edit responses
+- Various instruction reminders and error messages
+
+
+
+## Best model so far
 * Gemini-2.0-pro-exp-02-05
 
 Avoid
