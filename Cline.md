@@ -7,11 +7,11 @@ Questions
 * [[cline:developer process]]
 
 ## overview
-[[cline:proposal]]
 
-[[cline:latex]]
-
-[[cline:paper and code repos]]
+[[cline:rules]]
+* [[cline:proposal]]
+* [[cline:latex]]
+* [[cline:paper and code repos]]
 
 ## clinerules
 
