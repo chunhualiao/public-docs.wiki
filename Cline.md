@@ -1,4 +1,5 @@
 Questions
+* [[cline and pdf]]
 * [[cline vs windsurf]]
 * [[windsurf vs allhands]]
 * [[cline:how does it modify source code]]
