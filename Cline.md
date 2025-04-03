@@ -7,6 +7,7 @@ Questions
 * [[cline:developer process]]
 
 ## overview
+[[cline:proposal]]
 
 [[cline:latex]]
 
