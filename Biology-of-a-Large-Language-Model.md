@@ -7,7 +7,7 @@ The linked paper introduces a novel method for reverse-engineering language mode
 
 ## Core Methodology
 1. **Local Replacement Models**:  
-   The researchers build simplified, interpretable proxy models that:
+   The researchers build simplified, [[interpretable proxy model]]s that:
    - Use **human-interpretable features** (e.g., concepts like “Texas” or “rhyme scheme”)
    - Inherit attention patterns from the original model
    - Include **error nodes** to quantify gaps in interpretability[1]
