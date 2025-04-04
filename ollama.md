@@ -1,3 +1,6 @@
+download manually
+* https://ollama.com/download/ollama-linux-amd64.tgz
+
 [[Open WebUI]]
 
 https://github.com/open-webui/open-webui
