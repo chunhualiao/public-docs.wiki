@@ -1,10 +1,10 @@
 download manually
-* https://ollama.com/download/ollama-linux-amd64.tgz
+* wget https://ollama.com/download/ollama-linux-amd64.tgz
 
 
 ```
 
- sud tar -xzf - -C /usr/bin
+ sudo tar -xzf ollama-linux-amd64.tgz -C /usr/bin
 
  ls -l /usr/bin/ollama
 
