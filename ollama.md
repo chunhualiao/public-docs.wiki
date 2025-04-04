@@ -1,6 +1,16 @@
 download manually
 * https://ollama.com/download/ollama-linux-amd64.tgz
 
+
+```
+
+ sud tar -xzf - -C /usr/bin
+
+ ls -l /usr/bin/ollama
+
+-rwxr-xr-x 1 root root 31811296 Apr  2 19:00 /usr/bin/ollama
+```
+
 [[Open WebUI]]
 
 https://github.com/open-webui/open-webui
