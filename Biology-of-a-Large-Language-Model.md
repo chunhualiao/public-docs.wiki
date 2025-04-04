@@ -23,7 +23,33 @@ The linked paper introduces a novel method for reverse-engineering language mode
    - Inhibiting/activating specific feature clusters
    - Measuring downstream effects on model behavior[1]
 
+
+The article clarifies that **attribution graphs** and **simplified proxy models** are distinct but interconnected components of their interpretability framework:
+
+1. **Simplified Proxy Models**  
+   These are purpose-built replacements for the original model ([1][4]):
+   - Use human-interpretable features (e.g., "Texas" or "rhyme scheme")
+   - Inherit attention patterns from Claude 3.5 Haiku
+   - Include error nodes to quantify interpretability gaps
+
+2. **Attribution Graphs**  
+   These are computational maps derived *from* the proxy models ([1][4]):
+   - Show causal relationships between features in the proxy model
+   - Pruned to 10% of original nodes while retaining 80% explanatory power
+   - Group related features into **supernodes** for readability
+
 ---
+
+**Key Differences**  
+
+| Aspect               | Proxy Models                          | Attribution Graphs                     |
+|----------------------|---------------------------------------|----------------------------------------|
+| **Purpose**          | Mimic original model's behavior       | Visualize causal pathways in proxy models |
+| **Structure**        | Functional neural networks            | Directed graphs with nodes/edges       |
+| **Validation**       | Match original model's outputs        | Tested via feature inhibition/activation |
+
+The proxy models act as interpretable substitutes for Claude 3.5 Haiku, while attribution graphs provide a mechanistic lens to understand *how* these proxies process information. Their combined use allows both behavioral fidelity and computational transparency.
+
 
 ## Key Case Studies
 **1. Multi-Step Reasoning**  
