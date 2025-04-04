@@ -1,14 +1,20 @@
-download manually
-* wget https://ollama.com/download/ollama-linux-amd64.tgz
-
+download manually, then install, restart, pull new models requiring newer version of ollama
 
 ```
+ wget https://ollama.com/download/ollama-linux-amd64.tgz
 
  sudo tar -xzf ollama-linux-amd64.tgz -C /usr/bin
 
  ls -l /usr/bin/ollama
 
 -rwxr-xr-x 1 root root 31811296 Apr  2 19:00 /usr/bin/ollama
+
+pkill ollama
+
+nohup ollama serve &
+
+ollama run gemma3:27b-it-q8_0
+
 ```
 
 [[Open WebUI]]
