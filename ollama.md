@@ -5,6 +5,9 @@ download manually, then install, restart, pull new models requiring newer versio
 
  sudo tar -xzf ollama-linux-amd64.tgz -C /usr/bin
 
+Or 
+  sudo tar -xzf ollama-linux-amd64.tgz -C /usr/local/bin
+
  ls -l /usr/bin/ollama
 
 -rwxr-xr-x 1 root root 31811296 Apr  2 19:00 /usr/bin/ollama
