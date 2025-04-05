@@ -47,7 +47,5 @@ several key solution strategies:
 * (d) human-AI collaborative workflows for iterative refinement, and 
 * (e) AI agents with tool use and planning capabilities.
 
-
-## prompts
-
-[[prompts to elicit innovative ideas]]
+prompt engineering
+* [[prompts to elicit innovative ideas]]
