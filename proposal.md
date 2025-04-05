@@ -4,6 +4,9 @@
 
 ## challenges
 
+Ensuring factual accuracy and proper grounding in domain knowledge is a fundamental challenge.
+
+
 matching funding agency or program managers' needs
 
 assembling the right team
