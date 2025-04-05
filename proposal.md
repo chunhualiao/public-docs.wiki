@@ -1,6 +1,6 @@
 [[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
 * see also [[proposal review]]
-
+* see also [[paper]]
 
 ## Challenges
 
