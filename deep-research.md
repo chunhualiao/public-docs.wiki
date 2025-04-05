@@ -9,6 +9,7 @@ Choices
 * Genspark
 
 open-source
+* https://github.com/assafelovic/gpt-researcher
 * https://chatgpt.com/share/67cca3d7-22a4-800d-9f4d-005996796702 2025, March 8
 * https://github.com/HKUDS/Auto-Deep-Research
 * Hugging Face's Open Deep Research
