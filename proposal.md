@@ -1,6 +1,22 @@
 [[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
 * see also [[proposal review]]
 
+
+## challenges
+
+matching funding agency or program managers' needs
+
+assembling the right team
+
+A compelling proposal needs to present an innovative idea that is not just a rehash of existing work. 
+
+
+Research proposals are highly domain-specific documents, often filled with technical jargon, formulas, and shorthand understood only by experts in that field. A generic language model might not generate the appropriate terminology or tone expected by reviewers in, say, a quantum physics proposal or an NIH biomedical grant. Domain adaptation is a challenge
+
+
+style and conventions: Each community has unwritten rules about how proposals should be phrased. For example, NIH R01 proposals often have a very structured style (Significance, Innovation, Approach sections) and a certain formal tone, whereas an AI that injects marketing language or unsupportable hype would be frowned upon. Ensuring the model respects these conventions is challenging. It requires either prompt engineering (providing exemplars of the style) or fine-tuning on a collection of well-written proposals in that style (which are often scarce due to confidentiality). If the model isn’t properly adapted, the generated text may stick out as “AI-ish” or simply not discipline-appropriate.
+
+
 ## AI tools
 
 HyperWrite's Proposal Generator – HyperWrite (a commercial AI writing platform) offers a specialized Grant Proposal Generator. 
