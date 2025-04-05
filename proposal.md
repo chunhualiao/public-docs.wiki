@@ -2,7 +2,7 @@
 * see also [[proposal review]]
 
 
-## challenges
+## Challenges
 
 Ensuring factual accuracy and proper grounding in domain knowledge is a fundamental challenge.
 
@@ -18,6 +18,8 @@ Research proposals are highly domain-specific documents, often filled with techn
 
 
 style and conventions: Each community has unwritten rules about how proposals should be phrased. For example, NIH R01 proposals often have a very structured style (Significance, Innovation, Approach sections) and a certain formal tone, whereas an AI that injects marketing language or unsupportable hype would be frowned upon. Ensuring the model respects these conventions is challenging. It requires either prompt engineering (providing exemplars of the style) or fine-tuning on a collection of well-written proposals in that style (which are often scarce due to confidentiality). If the model isn’t properly adapted, the generated text may stick out as “AI-ish” or simply not discipline-appropriate.
+
+Research proposals are typically long documents (e.g., 10-15 pages single-spaced for a federal grant) with many sections that must all cohere into a single narrative. There is a need for high-level document planning: the aims stated in the introduction must align with the experiments described later; the literature gaps identified must be addressed by the approach; the conclusion must tie back to the objectives, etc. Large language models, however, have limitations when generating long texts. Even with a large context window, generating a lengthy document in one go often leads to drift or incoherence – the model might forget details from earlier, introduce inconsistencies, or meander off-topic.
 
 
 ## AI tools
