@@ -4,3 +4,7 @@ HyperWrite's Proposal Generator – HyperWrite (a commercial AI writing platform
 
 Grantable – A dedicated AI grant writing software focused on automating proposal drafting for funding applications. Grantable is designed specifically for grants (academic and nonprofit) and acts as a writing environment with an AI assistant built in ([Grantable: The world's best grant writing tools](https://www.grantable.co/#:~:text=Grantable%20is%20AI%C2%A0designed%20for%20grants,give%20you%20control%20and%20automation)). Notably, Grantable lets users upload or curate a library of their own content (past proposals, boilerplate text, etc.) which the AI can draw upon
 
+There are numerous other tools in this space: 
+* FundWriter.ai which auto-fills proposal templates from fielded inputs, 
+* Grant.io (an AI platform for effective grant writing)
+* Granted AI which is “specifically trained for grant proposal writing”
