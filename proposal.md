@@ -41,7 +41,7 @@ There are numerous other tools in this space:
 ## Emerging Techniques
 
 several key solution strategies: 
-* (a) retrieval-augmented generation for grounding, 
+* (a) retrieval-augmented generation for grounding, [[RAG]]
 * (b) expert-in-the-loop and human feedback architectures, 
 * (c) prompt engineering and fine-tuning methods to guide models, 
 * (d) human-AI collaborative workflows for iterative refinement, and 
