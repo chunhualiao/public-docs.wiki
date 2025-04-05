@@ -19,6 +19,8 @@ Automated Score Predictors – Experimental systems have been researched that at
 
 ## Mock Panel Simulation 
 
+[[six thinking hats]]
+
 An intriguing concept is using multiple AI agents to simulate a review panel discussion on a proposal. Each agent could be prompted to take on a persona (e.g., Reviewer A who loves theory, Reviewer B who is a stickler for methodology) and then have them critique a proposal and even debate each other’s points. While largely experimental, such simulations could uncover different perspectives on the proposal’s strengths and weaknesses, akin to a real panel. This falls more under research than any commercial tool currently available.
 
 
