@@ -1,3 +1,4 @@
+[[proposal]]
 
 Here’s a curated set of prompts designed to elicit innovative ideas from large language models (LLMs) for research proposals, along with explanations of their effectiveness:
 
