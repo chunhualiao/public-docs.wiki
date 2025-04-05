@@ -8,3 +8,5 @@ There are numerous other tools in this space:
 * FundWriter.ai which auto-fills proposal templates from fielded inputs, 
 * Grant.io (an AI platform for effective grant writing)
 * Granted AI which is “specifically trained for grant proposal writing”
+* LogicBalls Research Proposal Generator. These vary in sophistication; some simply wrap a GPT-4 API with a prompt template, while others incorporate training on successful proposals. 
+* Texta.ai, a general AI writing assistant, is also advertised for grants, claiming to generate “ready-made documents with accurate information” to speed up writing
