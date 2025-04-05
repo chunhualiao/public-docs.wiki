@@ -1,0 +1,1 @@
+Another noteworthy tool is ResearchPal ([ResearchPal | Best AI Tool For Research](https://researchpal.co/#:~:text=ResearchPal%20,writing%20tone%20and%20integrate%20Zotero)), which integrates literature search with writing: it can read PDFs, suggest references, and even interface with reference managers like Zotero.
