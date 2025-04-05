@@ -12,6 +12,9 @@ Or
 
 -rwxr-xr-x 1 root root 31811296 Apr  2 19:00 /usr/bin/ollama
 
+there are other lib files must be installed
+* still best option is to revise official install.sh file to go through the process!!
+
 pkill ollama
 
 nohup ollama serve &
