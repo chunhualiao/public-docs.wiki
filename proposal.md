@@ -4,6 +4,8 @@
 
 ## Challenges
 
+lack public large-scale datasets of proposals because proposals are usually confidential.
+
 Ensuring factual accuracy and proper grounding in domain knowledge is a fundamental challenge.
 
 
