@@ -1,5 +1,7 @@
 [[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
 
+HyperWrite's Proposal Generator – HyperWrite (a commercial AI writing platform) offers a specialized Grant Proposal Generator. 
+
 Here’s a curated set of prompts designed to elicit innovative ideas from large language models (LLMs) for research proposals, along with explanations of their effectiveness:
 
 ---
