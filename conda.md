@@ -6,6 +6,13 @@ conda activate zero
 
 conda deactivate
 
+## Disable auto-activation of the base envionment
+
+conda config --set auto_activate_base false
+
+activate manually as needed
+* conda activate base
+
 ## Installation
 
 ```
