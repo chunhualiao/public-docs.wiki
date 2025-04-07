@@ -18,6 +18,10 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## Medical question answering
+
+https://huggingface.co/spaces/openlifescienceai/open_medical_llm_leaderboard
+
 ## Agentic coding capabilities
 
 As of April 2025, the landscape for ranking AI models on agentic coding capabilities includes at least two significant leaderboards: 
