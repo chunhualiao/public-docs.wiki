@@ -1,6 +1,14 @@
 https://github.com/open-webui/open-webui
 * support ollama
 * support pdf uploads
+
+
+python3.11 -m venv .venv
+
+source .venv/bin/activate
+
+pip install open-webui
+
 * open-webui serve  // works on MacOS
 
 ollama-gui works, but does not support file uploads
