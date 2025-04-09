@@ -1,6 +1,12 @@
+[[personal freedom index]]
+
 using agents to help!
 * Genspark
 * Manus 
+
+
+https://chunhualiao.hashnode.dev/things-i-want-to-do-sharing-some-ideas-for-new-products-services-and-research-directions
+
 
 ## number 1
 
