@@ -1,3 +1,6 @@
+* https://manus.im/
+* [genspark](https://www.genspark.ai/)
+
 ## Browser
 
 OpenAI : Operator
