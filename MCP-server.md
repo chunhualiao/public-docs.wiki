@@ -20,6 +20,11 @@ These servers can provide a range of capabilities to AI systems, including:
 
 ## Primary Directories for Finding MCP Servers
 
+MCP Server Directories
+* Official MCP Server Directory: Visit [claudemcp.com/servers](https://www.claudemcp.com/servers) to browse officially listed MCP servers.
+* GitHub Repositories: Many MCP servers are open-source and hosted on GitHub. Search for "mcp server" or specific capabilities like "mcp server web search".
+* Community Forums: Platforms like the MCP Discord channel or Anthropic's developer forums often have announcements about new servers.
+
 ### MCP.so Platform
 
 One of the most comprehensive resources for discovering MCP servers is mcp.so, a community-driven platform specifically designed to collect and organize third-party MCP servers[[2](https://mcp.so/)]. This central directory allows developers to:
