@@ -1,5 +1,7 @@
 Cine Extension
 * MCP servers list sort by stars
+  * Brave Search
+  * Markdownify: converting almost anything to Markdown
 
 # Finding MCP Servers for AI Application Development
 
