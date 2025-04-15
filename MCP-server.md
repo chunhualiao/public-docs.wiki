@@ -1,3 +1,6 @@
+Cine Extension
+* MCP servers list sort by stars
+
 # Finding MCP Servers for AI Application Development
 
 The Model Context Protocol (MCP) has rapidly emerged as a crucial building block for AI application development, creating standardized connections between AI models and data sources. Since its open-sourcing by Anthropic in November 2024, MCP has seen remarkable industry adoption across major IDEs and AI tools. For developers looking to enhance their AI applications with MCP servers, there are now several established repositories and directories where these servers can be discovered and accessed.
