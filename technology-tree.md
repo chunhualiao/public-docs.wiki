@@ -8,6 +8,8 @@ For a beginner with basic programming and machine learning skills, understanding
 
 
 [[supply chain management]]
+
+
 ---
 
 ### **1. Foundation in Programming**
