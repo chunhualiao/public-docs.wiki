@@ -6,6 +6,8 @@ For a beginner with basic programming and machine learning skills, understanding
 
 [[agent-based system]]
 
+
+[[supply chain management]]
 ---
 
 ### **1. Foundation in Programming**
