@@ -1,5 +1,3 @@
-# study guide outline
-
 # Supply Chain Management Study Guide Outline
 
 ## I. Introduction to Supply Chain Management
