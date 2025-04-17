@@ -1,3 +1,5 @@
+[[OpenAI o3]]
+
 https://www.reddit.com/r/singularity/comments/1k1df3c/what_openai_strikes_back_o3_is_pretty_much/#lightbox
 
 ![image](https://github.com/user-attachments/assets/0490b438-3709-4188-8f79-ac882c2741e7)
