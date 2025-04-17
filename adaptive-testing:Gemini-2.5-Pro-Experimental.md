@@ -1,3 +1,5 @@
+[[adaptive testing]]
+
 Okay, building an adaptive testing platform like EF SET for any subject using today's AI is an ambitious but increasingly feasible goal. Here's a breakdown of how you could approach its development, integrating insights from AI capabilities and adaptive testing principles:
 
 **1. Core Concept: Adaptive Testing with AI**
