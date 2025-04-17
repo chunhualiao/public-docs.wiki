@@ -1,5 +1,6 @@
 Here's a detailed comparison of OpenAI's **o3** and **o3-mini** models, highlighting their capabilities, pricing, and access specifications:
 
+```markdown
 Feature | o3 | o3-mini
 Release Date | April 16, 2025 | January 31, 2025
 Model Type | Flagship reasoning model with advanced capabilities in coding, math, science, and vision | Cost-efficient reasoning model optimized for STEM tasks; does not support vision
@@ -130,6 +131,7 @@ SWE-bench Verified (High Effort): 48.9% accuracy
 Safety Features | Incorporates deliberative alignment for enhanced safety and adherence to human-written safety specifications | Utilizes deliberative alignment; demonstrates significant improvements over previous models in safety and jailbreak evaluations
 Latency | Higher latency due to complex reasoning capabilities | Approximately 24% faster response time compared to o1-mini; average response time of 7.7 seconds with medium reasoning effort
 Use Cases | Ideal for tasks requiring deep reasoning, complex problem-solving, and multimodal understanding, including visual tasks | Best suited for STEM-related tasks such as math, coding, and science, where cost-efficiency and speed are prioritized over multimodal capabilities
+```
 
 **Notes:**
 
