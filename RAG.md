@@ -1,5 +1,5 @@
 LOCAL rag based semantic search systems
-* https://github.com/paperless-ngx/paperless-ngx [[paperless-ngx]], NO embedding database!!
+* https://github.com/paperless-ngx/paperless-ngx [[paperless-ngx]], NO embedding database!! it doesn't perform "semantic search" in the way you might expect from a modern AI search engine that understands natural language intent directly.
 * https://github.com/neuml/txtai  An embeddings database for semantic search and language model workflows, which can be run locally.
 * AIWhispr: A privacy-focused semantic search tool that operates entirely offline, suitable for sensitive documents.
 * Open Semantic Search: A comprehensive search engine that supports full-text and semantic search capabilities.
