@@ -1,3 +1,6 @@
+It does not support semantic search??
+* Does paperless-ngx support semantic search such as "find correspondences with insurance broker named Alex" ?
+
 INSTALL
 * on MacOS: brew install gnu-sed, then set sed to use gnu-sed, otherwise error later on
 * vi docker-compose.env , add two lines to enable recursive search of things within the consumer folder
