@@ -1,3 +1,7 @@
+LOCAL rag based semantic search systems
+* https://github.com/paperless-ngx/paperless-ngx [[paperless-ngx]]
+* https://github.com/neuml/txtai
+
 retrieval-augmented generation
 
 Retrieval-Augmented Generation (RAG) for Knowledge Grounding
