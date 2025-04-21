@@ -1,5 +1,6 @@
 It does not support semantic search??
 * Does paperless-ngx support semantic search such as "find correspondences with insurance broker named Alex" ?
+* no!  horrible!
 
 INSTALL
 * on MacOS: brew install gnu-sed, then set sed to use gnu-sed, otherwise error later on
