@@ -8,3 +8,11 @@ PAPERLESS_OCR_LANGUAGE=eng
 PAPERLESS_CONSUMER_RECURSIVE=true
 PAPERLESS_CONSUMER_SUBDIRS_AS_TAGS=true
 ```
+
+## stop and restart
+
+```
+docker compose down
+# Move your documents into the consume directory
+docker compose up -d
+```
