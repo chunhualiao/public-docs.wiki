@@ -9,6 +9,22 @@ PAPERLESS_CONSUMER_RECURSIVE=true
 PAPERLESS_CONSUMER_SUBDIRS_AS_TAGS=true
 ```
 
+
+## enable pooling
+
+By default, Paperless-ngx uses filesystem notifications to detect new files. However, on certain filesystems or network shares, these notifications might not function correctly. In such cases, enabling polling can help:
+
+Edit the .env File:
+Add or modify the following line:
+
+```
+PAPERLESS_CONSUMER_POLLING=60
+```
+
+## adding new files
+
+If you’ve added new files to the consume directory and they haven’t been processed, restarting the Paperless-ngx service can trigger a rescan:
+
 ## stop and restart
 
 ```
