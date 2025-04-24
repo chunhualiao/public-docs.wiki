@@ -13,6 +13,14 @@ CodeAct 2.1 is the latest version of the AI-powered software development agent w
 * each action can be a complex piece of code logic calling multiple tool api functions
 * few actions due to more capable actions
 
+## Key features
+
+Key Capabilities and Actions:
+* Code Execution: Can execute arbitrary Linux Bash commands and Python code within a secure, sandboxed environment (often using an interactive Python interpreter simulated via Bash).   
+* File Handling: Can create, read, and edit files within the workspace, essential for software development tasks. Later versions (like v2.1) specifically improved directory traversal capabilities.
+* Web Browse: While the core idea focuses on code, CodeActAgent architectures often integrate or work alongside Browse capabilities to gather information from the web.
+* Natural Language Interaction (Converse): Can communicate with the user in natural language to ask clarifying questions, confirm understanding, or report progress.   
+* Planning and Reasoning: Uses the underlying LLM's capabilities (often guided by techniques like Chain-of-Thought) to reason about the task, break it down into steps, and decide on the next action based on observations and history.
 
 
 ## Performance
