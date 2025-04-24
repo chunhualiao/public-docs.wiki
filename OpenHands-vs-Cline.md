@@ -1,3 +1,5 @@
+[[agent]]>
+
 Cline and OpenHands are both AI-powered coding tools, but they have some key differences:
 
 Similarities:
