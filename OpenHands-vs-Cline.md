@@ -15,18 +15,23 @@ Differences:
 
 Cline's popularity on OpenRouter likely stems from its flexibility in model selection and its seamless integration with VS Code, making it accessible to a wide range of developers[1][3][6].
 
-Okay, here is the comparison between OpenHands and VS Code + Dev Containers presented in a table format:
 
-| Feature             | OpenHands                                                                 | VS Code + Dev Containers                                                |
-|---------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------|
-| **Purpose** | Provides a sandboxed, observable environment for AI agents/automation to interact with a GUI and OS. | Creates consistent, isolated, and reproducible development environments. |
-| **Core Functionality**| Simulates desktop environment interaction (mouse, keyboard, screen), provides perception and action APIs for agents, logs interactions. | Defines and builds containerized development environments, integrates with VS Code for coding/debugging within the container. |
-| **Primary User** | Developers/researchers working on AI agents requiring GUI interaction, automation, testing in a controlled setting. | Software developers and teams focused on environment consistency and simplified project setup. |
-| **Focus** | The interaction layer between an intelligent agent and a standard computing environment (GUI automation). | The development environment itself (dependencies, tools, build configurations). |
-| **Environment Type**| Virtual or isolated environment mimicking a desktop session for agent execution. | Containerized environment (e.g., Docker) for code development and building. |
-| **Key Emphasis** | Observability and control of AI agent interactions with a graphical interface. | Consistency and reproducibility of the software development toolchain and dependencies. |
-| **Level of Interaction** | Simulating user interaction with a graphical desktop environment.            | Command line, integrated terminal, file system within a container.         |
-| **Relationship** | Can potentially be used to test or run AI agents developed in an environment set up by VS Code + Dev Containers, but they serve different primary purposes. | Provides the environment for human developers to write code, which *could* include code for developing AI agents that might then be tested in an environment like OpenHands. |
+| **Aspect**                     | **OpenHands**                                                                 | **VS Code + Cline**                                                                 |
+|--------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
+| **Architecture**               | Autonomous agent, checklist-driven, generates PRs automatically               | VS Code extension, human-in-the-loop, incremental task execution                   |
+| **Workflow**                   | End-to-end task completion, holistic code generation                         | Step-by-step execution, requires user approval for changes                         |
+| **Speed**                      | Faster, handles multiple steps in one prompt                                 | Slower due to user oversight, granular approach                                    |
+| **Task Scope**                 | Excels in complex, architecture-heavy tasks                                  | Best for smaller, incremental tasks with meticulous oversight                      |
+| **IDE Integration**            | Standalone, flexible across environments, less seamless in VS Code            | Tightly integrated with VS Code (diff views, timeline, terminal)                   |
+| **Natural Language**           | Supports natural language prompts                                            | Supports natural language prompts                                                 |
+| **File/Terminal Interaction**  | Reads/writes files, executes terminal commands, focuses on PRs                | Creates/edits files, runs terminal commands with approval, monitors linter outputs |
+| **Browser Automation**         | Supports basic web tasks (clicking, screenshots)                             | Advanced automation with Claude 3.5 Sonnet, supports runtime debugging             |
+| **Extensibility**              | Limited customization, focused on core features                              | Highly extensible via Model Context Protocol (MCP) for custom tools/APIs           |
+| **Context Handling**           | May crash at 200k tokens unless truncated                                    | Manages context well, truncates at 200k–225k tokens to prevent crashes             |
+| **Pricing**                    | Free (open-source), costs depend on AI provider, less token optimization      | Free (open-source), token-based, tracks usage, can cost ~$20/day                  |
+| **Open-Source**                | Yes, hosted under All-Hands-AI, rapid development                            | Yes, on GitHub, slower development, less open to external contributions            |
+| **Community**                  | Active, rapid feature addition, less rigorous testing                        | Growing, stable, but only 5% PRs accepted, leading to forks like Roo Code          |
+| **Use Case**                   | Large-scale tasks, PR generation, less granular control                      | Incremental tasks, transparency, granular control, VS Code-centric workflows       |
 
 
 Citations:
