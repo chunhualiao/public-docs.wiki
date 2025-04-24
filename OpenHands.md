@@ -42,7 +42,7 @@ We suggest including the following information:
 
 # OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022)
 
-OpenHands + CodeAct v2.1 (claude-3-5-sonnet-20241022) is a state-of-the-art open-source software development agent that has achieved remarkable results in solving real-world GitHub issues[1][6]. This latest version, powered by Anthropic's Claude-3.5 model, has demonstrated a 53% resolution rate on SWE-Bench and a 41.7% success rate on SWE-Bench Lite[1][6].
+OpenHands + [[CodeAct]] v2.1 (claude-3-5-sonnet-20241022) is a state-of-the-art open-source software development agent that has achieved remarkable results in solving real-world GitHub issues[1][6]. This latest version, powered by Anthropic's Claude-3.5 model, has demonstrated a 53% resolution rate on SWE-Bench and a 41.7% success rate on SWE-Bench Lite[1][6].
 
 ## Key Features
 
