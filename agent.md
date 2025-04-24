@@ -2,7 +2,7 @@ Agent = Perception + Decision-making (Planning) + Action/Tools + Memory +  Goal-
 
 * https://manus.im/
 * [genspark](https://www.genspark.ai/)
-* OpenAI Operator
+* OpenAI Operator , [[CodeAct]], [[OpenHands]]
 
 ## Browser
 
