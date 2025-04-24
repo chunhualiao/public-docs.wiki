@@ -15,6 +15,20 @@ Differences:
 
 Cline's popularity on OpenRouter likely stems from its flexibility in model selection and its seamless integration with VS Code, making it accessible to a wide range of developers[1][3][6].
 
+Okay, here is the comparison between OpenHands and VS Code + Dev Containers presented in a table format:
+
+| Feature             | OpenHands                                                                 | VS Code + Dev Containers                                                |
+|---------------------|---------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| **Purpose** | Provides a sandboxed, observable environment for AI agents/automation to interact with a GUI and OS. | Creates consistent, isolated, and reproducible development environments. |
+| **Core Functionality**| Simulates desktop environment interaction (mouse, keyboard, screen), provides perception and action APIs for agents, logs interactions. | Defines and builds containerized development environments, integrates with VS Code for coding/debugging within the container. |
+| **Primary User** | Developers/researchers working on AI agents requiring GUI interaction, automation, testing in a controlled setting. | Software developers and teams focused on environment consistency and simplified project setup. |
+| **Focus** | The interaction layer between an intelligent agent and a standard computing environment (GUI automation). | The development environment itself (dependencies, tools, build configurations). |
+| **Environment Type**| Virtual or isolated environment mimicking a desktop session for agent execution. | Containerized environment (e.g., Docker) for code development and building. |
+| **Key Emphasis** | Observability and control of AI agent interactions with a graphical interface. | Consistency and reproducibility of the software development toolchain and dependencies. |
+| **Level of Interaction** | Simulating user interaction with a graphical desktop environment.            | Command line, integrated terminal, file system within a container.         |
+| **Relationship** | Can potentially be used to test or run AI agents developed in an environment set up by VS Code + Dev Containers, but they serve different primary purposes. | Provides the environment for human developers to write code, which *could* include code for developing AI agents that might then be tested in an environment like OpenHands. |
+
+
 Citations:
 * [1] https://www.wisp.blog/blog/cline-vs-cursor-the-battle-of-ai-code-editors
 * [2] https://www.youtube.com/watch?v=H1_B20ZzI-k
