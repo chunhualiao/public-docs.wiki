@@ -1,3 +1,5 @@
+Agent = Perception + Decision-making (Planning) + Action/Tools + Memory +  Goal-Oriented + Autonomy + Learning/Adaptability
+
 * https://manus.im/
 * [genspark](https://www.genspark.ai/)
 * OpenAI Operator
