@@ -1,12 +1,19 @@
+## Motivation
+
 Previous LLM agents
 * each action is a single call to an external tool api
 
-CodeAct
+## CodeAct
+CodeAct 2.1 is the latest version of the AI-powered software development agent within the OpenHands framework. This update brings significant improvements and capabilities:
+
+(CodeAct Idea):
+* The CodeActAgent implements the "CodeAct" principle, which aims to simplify and improve the performance of LLM-based agents by consolidating their actions primarily into a unified code action space.
+* Instead of relying on numerous distinct tools or complex API calls, the agent often achieves its goals by generating and executing code (typically Bash commands or Python scripts) within its environment.
+
 * each action can be a complex piece of code logic calling multiple tool api functions
 * few actions due to more capable actions
 
 
-CodeAct 2.1 is the latest version of the AI-powered software development agent within the OpenHands framework. This update brings significant improvements and capabilities:
 
 ## Performance
 
