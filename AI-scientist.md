@@ -2,6 +2,38 @@ information retrieval
 * [[GAIA]] benchmark
 * https://github.com/bin123apple/InfantAgent
 
+### "AI Tools for Research: Recommendations from Nature"
+
+Five main categories, each with specific tools mentioned in the Nature article:
+
+1. **Literature Review Tools**:
+   - **Gemini Deep Research** - Conducts in-depth searches over 30 minutes with text, figures, and proper citations
+   - **OpenAI Deep Research** - Advanced active learning for comprehensive literature exploration
+   - **SciSpace** - "Chat with PDF" function for deep dives into specific papers
+   - Other tools mentioned: Claude, NotebookLM, PDF.ai
+
+2. **Hypothesis Generation**:
+   - **Research Rabbit** - Visualization tool that generates interconnected webs of research by topic, author, or methodology
+   - **Allen Institute Tools** - Upcoming hypothesis generation products combining ideas across papers into novel concepts
+   - **Elicit** - Research assistant for generating experiments based on hypotheses
+
+3. **Experimental Assistants**:
+   - **CRESt** - Copilot for Real-world Experimental Scientist - helps craft and run experiments with robotic integration
+   - **Scite** - AI research assistant for experiment planning and literature analysis
+   - **ChatGPT for Troubleshooting** - Helps brainstorm explanations and debug experimental issues
+
+4. **Code & Statistics Tools**:
+   - **GitHub Copilot** - AI pair programmer for coding data analysis and visualizations
+   - **Amazon CodeWhisperer** (Amazon Q Developer) - Code generation with security scanning capabilities
+   - **Cursor** - Editor that makes data analysis easier with visualization capabilities
+   - **CatalyzeX** - Locates and shares existing code from published papers
+
+5. **Scientific Writing Aids**:
+   - **Paperpal** - Checks academic manuscripts against journal submission guidelines
+   - **Thesify** - Multi-stop platform for students with focus on grant writing and paper formatting
+   - **SciSpace** - Templates for research proposals, literature reviews, and abstracts
+   - **Coral AI/Quillbot/Whisper** - Translation capabilities covering dozens of languages
+
 
 Agent Laboratory: Using LLM Agents as Research Assistants
 
