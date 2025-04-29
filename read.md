@@ -1,6 +1,7 @@
 things I read
 * arxiv papers
 * github repo
+  * https://deepwiki.com/rose-compiler/rose 
 * books
 
 ## arxiv paper ai solutions
