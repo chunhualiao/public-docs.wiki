@@ -2,35 +2,29 @@
 graph TD
     A[User] --> B(Provide GitHub Repo URL)
     B --> C{DeepWiki System}
-
     C --> D[Access & Parse Repository Content]
     D --> E{Source Code, Config Files, Documentation}
-
     E --> F[Code & Text Analysis<br>(Fine-tuned LLMs)]
     E --> G[Knowledge Extraction<br>& Relationship Mapping]
-
     F --> H[Build Internal Representation<br>(e.g., Knowledge Graph)]
     G --> H
-
     H --> I[Generate Structured Documentation]
     H --> J[Generate Architectural Diagrams<br>& Flowcharts]
     H --> K[Enable Conversational Interaction<br>(AI Assistant)]
-
     I --> L[Presented to User]
     J --> L
     K --> A
-
-    L --> A[User] % User views and interacts with outputs
-
+    L --> A
+    
     subgraph DeepWiki Internal Processing
-        D --&gt; E
-        E --&gt; F
-        E --&gt; G
-        F --&gt; H
-        G --&gt; H
-        H --&gt; I
-        H --&gt; J
-        H --&gt; K
+        D --> E
+        E --> F
+        E --> G
+        F --> H
+        G --> H
+        H --> I
+        H --> J
+        H --> K
     end
 ```
 
