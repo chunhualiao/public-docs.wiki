@@ -1,6 +1,7 @@
 things I read
-* arxiv papers
+* arxiv papers, https://www.alphaxiv.org/explore
 * github repo
+  * [[DeepWiki]]
   * https://deepwiki.com/rose-compiler/rose 
 * books
 
