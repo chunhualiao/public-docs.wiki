@@ -69,3 +69,17 @@ While the exact internal workings of Devin AI's proprietary "DeepResearch agent"
     * **Response Generation:** Formulating clear and context-aware answers based on the retrieved information. This can include providing code snippets, explaining concepts, or pointing to relevant sections of the generated documentation.
 
 In essence, DeepWiki combines sophisticated code-aware language models with knowledge extraction and representation techniques to create a structured and interactive view of a GitHub repository, making complex codebases more accessible and understandable. The "DeepResearch agent" likely orchestrates these various processes, enabling the tool to perform in-depth analysis and provide coherent outputs.
+
+Based on the performed searches, the online articles that provide the best available explanation of DeepWiki's technical details at this time are primarily those announcing its launch and capabilities, particularly those that touch upon its underlying mechanisms.
+
+The most informative articles identified are:
+
+1.  **"Devin AI Introduces DeepWiki: A New AI-Powered Interface to Understand GitHub Repositories" on MarkTechPost:** This article provides a good overview of DeepWiki's features and explicitly mentions some of the technical components. It states that DeepWiki is built using Devin's in-house **DeepResearch agent**, analyzes the **project structure, source code, configuration files, and documentation**, applies **language models fine-tuned for source code analysis**, and uses **knowledge extraction techniques that map relationships between files, functions, and libraries**. It also highlights that the conversational AI assistant is built on the DeepResearch agent.
+
+2.  **"Devin AI Launches DeepWiki: A Free AI-Powered Tool to Instantly Understand Any GitHub Repository" (also on MarkTechPost, different author):** This article largely reiterates the points from the first MarkTechPost piece but reinforces the mentioned technical aspects and provides some scale metrics (indexed over 30,000 repositories, analyzed over 4 billion lines of code).
+
+3.  **"DeepWiki: The AI Tool That Decodes GitHub Repositories in 5 Minutes" on daily.dev:** This article offers a simplified "How It Works" section, breaking it down into a three-stage analysis system: **Initial Scan** (identifies tech stack and dependencies), **Architecture Mapping** (creates visual representation), and **Documentation Generation** (produces readable explanations). It also mentions implementing advanced NLP techniques to understand code semantics.
+
+While these articles provide valuable keywords and a high-level understanding of DeepWiki's technical approach, they do not offer a deep dive into the specific algorithms used for knowledge extraction, the architecture of the fine-tuned language models, or the detailed internal workings of the "DeepResearch agent." This level of detail is often proprietary and not typically disclosed in launch announcements.
+
+Therefore, at present, these articles from MarkTechPost and daily.dev offer the best publicly available explanations of DeepWiki's technical details, focusing on the components and general techniques employed rather than a low-level architectural breakdown. To get more in-depth technical information, one would likely need access to official technical documentation from Cognition Labs (the creators of Devin AI) or potential future research papers they might publish.
