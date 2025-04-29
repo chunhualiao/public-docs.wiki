@@ -1,3 +1,5 @@
+[[Agent S:example]]
+
 # Agent S: Overview and Workflow
 
 Agent S is designed as an agentic framework to interact with computer GUIs (Graphical User Interfaces) to perform complex, multi-step tasks, similar to how a human uses a computer. Its core components and workflow are illustrated in Figure 3 (page 4) and described throughout Section 3.
