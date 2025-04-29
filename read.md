@@ -3,6 +3,27 @@ things I read
 * github repo
 * books
 
+## arxiv paper ai solutions
+
+Okay, here is a table summarizing and comparing the AI-based solutions for reading and understanding arXiv papers:
+
+| Solution Name             | Type                             | Key Capabilities for Reading/Understanding Papers                                                                 | Technology Basis        | Access/Availability             | Primary Goal                                     |
+|---------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------|-------------------------|---------------------------------|--------------------------------------------------|
+| **SummarizePaper.com** | Summarizer / AI Assistant        | AI-generated paper summaries (key points, layman's summaries); Conversational AI for asking questions about papers. | LLMs                    | Web tool                        | Quick understanding via summaries & Q&A          |
+| **AI Assistants/Chatbots (General)** | AI Assistant / Conversational AI | Answering questions about paper content; Clarifying complex concepts; Explaining specific sections.           | LLMs                    | Integrated into various platforms | Interactive exploration and clarification        |
+| **Semantic Scholar** | Integrated Research Platform     | AI-powered search; Semantic Reader (beta) for interactive reading; Extracts key information and summaries.       | AI, LLMs                | Web platform                    | Discovering, accessing, and understanding research |
+| **Paper Digest** | Integrated Research Platform     | Research Copilot (chat); AI Reader for PDFs; Daily digests with summaries; Extracts key data; Analyzes trends.   | AI, LLMs                | Web platform                    | Efficiently staying updated and understanding papers |
+| **Connected Papers** | Navigation / Visualization Tool    | Visualizes citation networks; Discovering prior and derivative works; Exploring paper relationships.            | Graph analysis, AI      | Web tool                        | Understanding paper context and related literature |
+| **Litmaps** | Navigation / Visualization Tool    | Interactive citation maps; Tracks evolution of ideas; Automated updates for new publications.                  | AI, Graph analysis      | Web tool                        | Visualizing research landscape & staying updated   |
+| **SciSpace (formerly Typeset)** | Reading & Annotation Tool        | AI explanations for complex concepts in real-time; Answering questions about PDF content; PDF annotation.     | AI, LLMs                | Web platform / Browser extension | Enhanced reading comprehension & interaction     |
+| **alphaXiv** | Transformation Tool              | Transforms academic papers into more accessible formats (e.g., blog posts); Explains concepts; Generates charts. | OCR, LLMs (e.g., Mistral, Claude) | Web tool (by changing URL)      | Making papers more accessible and understandable |
+| **arXiv Paper Summarizer (GitHub script)** | Summarization Script         | Summarizes single or batch arXiv papers from URLs or keywords.                                                    | LLMs (e.g., Gemini API) | Python script (requires setup)  | Automated summarization for research tracking    |
+| **(Various) LLMs for Code/Text** | Underlying Technology / Models   | Processing and understanding natural language text; Extracting information; Generating summaries and explanations. | Large Language Models   | Used within various tools; sometimes via API | Foundational text understanding                  |
+
+This table provides a comparative overview of different AI-based solutions available to assist users in reading and understanding research papers found on arXiv, highlighting their primary functions and how they contribute to making scientific literature more accessible.
+
+
+## github repo ai solutions
 
 Okay, here is a table summarizing and comparing the AI solutions for understanding GitHub repositories that were discussed:
 
