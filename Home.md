@@ -35,3 +35,6 @@ autonomous [[agent]]s
 ## AI politicians
 
 digital twins for voters: direct democracy
+
+## Generalist agents
+[[Agent S]]
