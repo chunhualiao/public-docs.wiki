@@ -6,6 +6,8 @@ test
 
 [[doxygen:multiple comments]]
 
+[[doxygen:config:all func bodies]]
+
 ## config
 
 doxygen -G Doxygen # initialize a config file 
