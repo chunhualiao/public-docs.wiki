@@ -2,42 +2,55 @@
 
 ```mermaid
 flowchart TD
-    Start([Start]) --> A
-    A[Repository Analysis & Data Ingestion] --> A1[Static Code Parsing (ASTs)]
-    A --> A2[Documentation Extraction (README/Comments)]
-    A --> A3[Dependency Mapping (Imports)]
-    A1 --> B[Knowledge Graph Construction]
-    A2 --> B
+    Start([Start])
+    A1[Static Code Parsing (ASTs)]
+    A2[Documentation Extraction (README/Comments)]
+    A3[Dependency Mapping (Imports)]
+    B[Knowledge Graph Construction]
+    B1[Multimodal Data Integration]
+    B2[Graph Neural Network Relationships]
+    B3[Cross-reference Code & Docs]
+    C[Documentation Generation]
+    C1[Summarization (Transformers)]
+    C2[Diagram Generation (Graphviz/D2.js)]
+    C3[Dependency Visualization]
+    D[AI Assistant Query Processing]
+    D1[Natural Language Understanding (CodeLlama)]
+    D2[Vector Similarity Search]
+    D3[Knowledge Graph Traversal]
+    E[Infrastructure Management]
+    E1[Parallel Execution (K8s/Celery)]
+    E2[Caching (Memcached)]
+    E3[Storage (Neo4j/Elasticsearch)]
+    F[DeepResearch Agent Analysis]
+    F1[Cross-Repo Pattern Comparison]
+    F2[Optimization Suggestions]
+    F3[Anti-pattern Detection]
+    End([End])
+
+    Start --> A1
+    A1 --> A2
+    A2 --> A3
     A3 --> B
-    B --> B1[Multimodal Data Integration]
-    B --> B2[Graph Neural Network Relationships]
-    B --> B3[Cross-reference Code & Docs]
-    B1 --> C[Documentation Generation]
-    B2 --> C
+    B --> B1
+    B1 --> B2
+    B2 --> B3
     B3 --> C
-    C --> C1[Summarization (Transformers)]
-    C --> C2[Diagram Generation (Graphviz/D2.js)]
-    C --> C3[Dependency Visualization]
-    C1 --> D[AI Assistant Query Processing]
-    C2 --> D
+    C --> C1
+    C1 --> C2
+    C2 --> C3
     C3 --> D
-    D --> D1[Natural Language Understanding (CodeLlama)]
-    D --> D2[Vector Similarity Search]
-    D --> D3[Knowledge Graph Traversal]
-    D1 --> E[Infrastructure Management]
-    D2 --> E
+    D --> D1
+    D1 --> D2
+    D2 --> D3
     D3 --> E
-    E --> E1[Parallel Execution (K8s/Celery)]
-    E --> E2[Caching (Memcached)]
-    E --> E3[Storage (Neo4j/Elasticsearch)]
-    E1 --> F[DeepResearch Agent Analysis]
-    E2 --> F
+    E --> E1
+    E1 --> E2
+    E2 --> E3
     E3 --> F
-    F --> F1[Cross-Repo Pattern Comparison]
-    F --> F2[Optimization Suggestions]
-    F --> F3[Anti-pattern Detection]
-    F1 --> End([End])
-    F2 --> End
+    F --> F1
+    F1 --> F2
+    F2 --> F3
     F3 --> End
 ```
 
