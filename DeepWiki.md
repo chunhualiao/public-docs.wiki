@@ -2,56 +2,95 @@
 
 ```mermaid
 flowchart TD
-    Start([Start])
-    A1[Static Code Parsing (ASTs)]
-    A2[Documentation Extraction (README/Comments)]
-    A3[Dependency Mapping (Imports)]
-    B[Knowledge Graph Construction]
-    B1[Multimodal Data Integration]
-    B2[Graph Neural Network Relationships]
-    B3[Cross-reference Code & Docs]
-    C[Documentation Generation]
-    C1[Summarization (Transformers)]
-    C2[Diagram Generation (Graphviz/D2.js)]
-    C3[Dependency Visualization]
-    D[AI Assistant Query Processing]
-    D1[Natural Language Understanding (CodeLlama)]
-    D2[Vector Similarity Search]
-    D3[Knowledge Graph Traversal]
-    E[Infrastructure Management]
-    E1[Parallel Execution (K8s/Celery)]
-    E2[Caching (Memcached)]
-    E3[Storage (Neo4j/Elasticsearch)]
-    F[DeepResearch Agent Analysis]
-    F1[Cross-Repo Pattern Comparison]
-    F2[Optimization Suggestions]
-    F3[Anti-pattern Detection]
-    End([End])
+    subgraph "1. Repository Analysis & Data Ingestion"
+        A1["Static Code Analysis\n(ASTs, Pattern Recognition)"]
+        A2["Documentation Processing\n(NLP for READMEs, Comments)"]
+        A3["Dependency Mapping\n(Package Managers, Import Statements)"]
+    end
 
-    Start --> A1
-    A1 --> A2
-    A2 --> A3
-    A3 --> B
-    B --> B1
+    subgraph "2. Knowledge Graph Construction"
+        B1["Multimodal Knowledge Base"]
+        B2["Graph Neural Networks\n(Cross-References)"]
+        B3["Code Semantics\n(Functions, Classes, Variables)"]
+        B4["Documentation Concepts"]
+        B5["File System Relationships"]
+    end
+
+    subgraph "3. Documentation Generation"
+        C1["Automatic Summarization\n(Transformer-based Models)"]
+        C2["Diagram Generation\n(Graphviz/D2.js)"]
+        C3["Architecture Diagrams"]
+        C4["Sequence Diagrams"]
+        C5["Dependency Visualizations"]
+    end
+
+    subgraph "4. AI Assistant Architecture"
+        D1["Query Understanding\n(Fine-tuned CodeLlama)"]
+        D2["Context Retrieval"]
+        D3["Vector Similarity Search"]
+        D4["Knowledge Graph Traversal"]
+        D5["Response Generation"]
+        D6["Constrained Decoding"]
+    end
+
+    subgraph "5. Infrastructure"
+        E1["Scalable Processing"]
+        E2["Distributed Task Queue\n(Celery/RQ)"]
+        E3["Kubernetes Cluster"]
+        E4["Storage"]
+        E5["Neo4j for Knowledge Graphs"]
+        E6["Elasticsearch for Code Search"]
+        E7["Memcached for Caching"]
+    end
+
+    subgraph "6. DeepResearch Agent"
+        F1["Code Pattern Comparison"]
+        F2["Optimization Identification"]
+        F3["Anti-pattern Detection"]
+        F4["Reinforcement Learning\nfrom Human Feedback"]
+    end
+
+    subgraph "Technical Stack"
+        G1["Frontend: React + D3.js"]
+        G2["Backend: Python/FastAPI + Rust"]
+        G3["AI Models: Fine-tuned LLaMA-3\n+ Custom Code Embeddings"]
+        G4["MLOps: Weights & Biases"]
+    end
+
+    %% Connect the major components
+    A1 & A2 & A3 --> B1
     B1 --> B2
-    B2 --> B3
-    B3 --> C
-    C --> C1
-    C1 --> C2
-    C2 --> C3
-    C3 --> D
-    D --> D1
+    B2 --- B3 & B4 & B5
+    B1 --> C1
+    B1 --> C2
+    C2 --> C3 & C4 & C5
+    B1 --> D1
     D1 --> D2
-    D2 --> D3
-    D3 --> E
-    E --> E1
-    E1 --> E2
-    E2 --> E3
-    E3 --> F
-    F --> F1
-    F1 --> F2
-    F2 --> F3
-    F3 --> End
+    D2 --> D3 & D4
+    D3 & D4 --> D5
+    D5 --> D6
+    
+    %% Infrastructure connections
+    E1 --- E2 & E3
+    E4 --- E5 & E6 & E7
+    
+    %% DeepResearch Agent
+    B1 --> F1
+    F1 --> F2 & F3
+    F2 & F3 --> F4
+    
+    %% Connect to the technical stack
+    G1 & G2 & G3 & G4 -.-> A1
+    
+    %% System scale note
+    H1["System indexes 30,000+ repositories\n4B+ LOC using $300K+ cloud compute"]
+    
+    %% Private repo handling
+    H2["Differential Privacy Techniques\nfor Private Repos"]
+    
+    %% Add these to the diagram
+    H1 -.-> E1
+    H2 -.-> A1
 ```
 
 
