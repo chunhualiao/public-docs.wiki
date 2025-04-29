@@ -4,13 +4,18 @@ graph TD
     B --> C{DeepWiki System}
     C --> D[Access & Parse Repository Content]
     D --> E{Source Code, Config Files, Documentation}
-    E --> F[Code & Text Analysis<br>(Fine-tuned LLMs)]
-    E --> G[Knowledge Extraction<br>& Relationship Mapping]
-    F --> H[Build Internal Representation<br>(e.g., Knowledge Graph)]
+    E --> F["Code & Text Analysis
+    (Fine-tuned LLMs)"]
+    E --> G["Knowledge Extraction
+    & Relationship Mapping"]
+    F --> H["Build Internal Representation
+    (e.g., Knowledge Graph)"]
     G --> H
     H --> I[Generate Structured Documentation]
-    H --> J[Generate Architectural Diagrams<br>& Flowcharts]
-    H --> K[Enable Conversational Interaction<br>(AI Assistant)]
+    H --> J["Generate Architectural Diagrams
+    & Flowcharts"]
+    H --> K["Enable Conversational Interaction
+    (AI Assistant)"]
     I --> L[Presented to User]
     J --> L
     K --> A
