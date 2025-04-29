@@ -94,3 +94,47 @@ They systematically removed or modified key components of the Agent S framework 
 ## Conclusion
 
 The ablation studies performed by the authors provide strong evidence that the major components of Agent S – the experience-augmented retrieval (Web, Narrative, Episodic), the Agent-Computer Interface, the Hierarchical Planning structure, and the specific memory construction/update mechanisms (Exploration, Continual Update, Self-Evaluation) – are indeed necessary and contribute positively to the framework's overall effectiveness and state-of-the-art performance. The complexity appears justified by the performance gains achieved through these integrated components.
+
+# Difference between Narrative Memory and Episodic Memory in Agent S
+
+Let's elaborate on the difference between Narrative Memory and Episodic Memory within the Agent S framework, as described in the paper (primarily in Sections 3.1.1, 3.1.2, 3.1.3, and visualized in Figure 3):
+
+Think of it as two different levels of remembering how to do things:
+
+## Narrative Memory (`Mn`)
+
+- **Purpose**: Used by the Manager for high-level planning. It helps decompose a complex user task into a sequence of manageable subtasks.
+- **Content**: Stores summaries of entire past tasks. These summaries are abstractive, capturing the overall strategy or flow of completing a full task (like "how to create a presentation summarizing sales data") but removing specific low-level actions (like exact click coordinates or element IDs). It includes both successful and failed past task experiences.
+- **Granularity**: Coarse-grained. Focuses on the whole task journey.
+- **Retrieval**: Queried using the initial user task (`Tu`) and observation (`O0`) to find similar overall tasks encountered previously.
+- **Update**: Updated by the Self-Evaluator at the end of the entire task with a summarized textual description of the overall strategy used for that complete task.
+- **Analogy**: Like remembering the main chapters or phases required to write a research paper (e.g., Literature Review → Methodology → Experiments → Write-up), without remembering the exact sentence you typed first in the methodology section.
+
+## Episodic Memory (`Me`)
+
+- **Purpose**: Used by the Worker for low-level execution. It helps determine the specific, step-by-step actions needed to complete a current subtask.
+- **Content**: Stores detailed experiences from specific past subtasks. These include the complete sequence of grounded actions (e.g., `agent.click(element_id=42)`, `agent.type(text='Hello')`) used to successfully complete a subtask previously. It only stores summaries from successful subtask completions (marked as DONE).
+- **Granularity**: Fine-grained. Focuses on the step-by-step execution within one subtask.
+- **Retrieval**: Queried using the current subtask (`si`) and its context (`Csi`) to find similar specific subtasks performed previously.
+- **Update**: Updated by the Self-Evaluator after each successful subtask completion with a summarized textual description of the strategy used for that specific subtask.
+- **Analogy**: Like remembering the exact sequence of commands or clicks you used to successfully run a specific experiment or generate a specific plot for the methodology section of your paper.
+
+---
+
+## In Summary
+
+| Feature | Narrative Memory (`Mn`) | Episodic Memory (`Me`) |
+|:--------|:-------------------------|:-----------------------|
+| **User** | Manager | Worker |
+| **Purpose** | High-level Task Planning (Subtask decomposition) | Low-level Subtask Execution (Action generation) |
+| **Scope** | Entire Task | Single Subtask |
+| **Content** | Abstractive summaries of full tasks | Detailed step-by-step successful subtasks |
+| **Detail Level** | Actions removed, overall strategy kept | Specific grounding actions included |
+| **Retrieval Key** | Overall Task Query (`Q`) | Subtask Query (`Tu, si, Csi`) |
+| **Update Time** | End of Entire Task | End of each Successful Subtask |
+
+---
+
+This two-level memory system allows Agent S to leverage past experiences effectively:  
+- **Narrative Memory** helps structure the overall approach to a complex problem.  
+- **Episodic Memory** provides the concrete, detailed steps needed to execute each part of that approach.
