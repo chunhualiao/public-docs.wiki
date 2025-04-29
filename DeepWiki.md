@@ -1,5 +1,74 @@
 # Perplexity
 
+```mermaid
+flowchart TD
+    Start([Start])
+    A[Repository Analysis & Data Ingestion]
+    A1[Static Code Parsing (ASTs)]
+    A2[Documentation Extraction (README/Comments)]
+    A3[Dependency Mapping (Imports)]
+    B[Knowledge Graph Construction]
+    B1[Multimodal Data Integration]
+    B2[Graph Neural Network Relationships]
+    B3[Cross-reference Code & Docs]
+    C[Documentation Generation]
+    C1[Summarization (Transformers)]
+    C2[Diagram Generation (Graphviz/D2.js)]
+    C3[Dependency Visualization]
+    D[AI Assistant Query Processing]
+    D1[Natural Language Understanding (CodeLlama)]
+    D2[Vector Similarity Search]
+    D3[Knowledge Graph Traversal]
+    E[Infrastructure Management]
+    E1[Parallel Execution (K8s/Celery)]
+    E2[Caching (Memcached)]
+    E3[Storage (Neo4j/Elasticsearch)]
+    F[DeepResearch Agent Analysis]
+    F1[Cross-Repo Pattern Comparison]
+    F2[Optimization Suggestions]
+    F3[Anti-pattern Detection]
+    End([End])
+
+    Start --> A
+    A --> A1
+    A --> A2
+    A --> A3
+    A1 --> B
+    A2 --> B
+    A3 --> B
+    B --> B1
+    B --> B2
+    B --> B3
+    B1 --> C
+    B2 --> C
+    B3 --> C
+    C --> C1
+    C --> C2
+    C --> C3
+    C1 --> D
+    C2 --> D
+    C3 --> D
+    D --> D1
+    D --> D2
+    D --> D3
+    D1 --> E
+    D2 --> E
+    D3 --> E
+    E --> E1
+    E --> E2
+    E --> E3
+    E1 --> F
+    E2 --> F
+    E3 --> F
+    F --> F1
+    F --> F2
+    F --> F3
+    F1 --> End
+    F2 --> End
+    F3 --> End
+```
+
+
 DeepWiki by Cognition Labs (formerly Devin AI) is an AI-powered platform that transforms GitHub repositories into interactive, wiki-style documentation. Here's a technical breakdown of its internal workings:
 
 ### **1. Repository Analysis & Data Ingestion**
