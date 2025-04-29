@@ -138,3 +138,71 @@ Think of it as two different levels of remembering how to do things:
 This two-level memory system allows Agent S to leverage past experiences effectively:  
 - **Narrative Memory** helps structure the overall approach to a complex problem.  
 - **Episodic Memory** provides the concrete, detailed steps needed to execute each part of that approach.
+
+# How Agent S Manages Context Window Limitations
+
+The paper doesn't explicitly detail prompt engineering specifics or how they precisely truncate/manage inputs to fit context windows, but the design of Agent S incorporates several strategies to implicitly and explicitly deal with context window limitations:
+
+## Hierarchical Decomposition
+
+- **Key idea**: Break a long, complex task into smaller, sequential subtasks (Manager → Workers), so the agent doesn't need to keep the entire history and plan in context at every step.
+- **Manager**:
+  - Plans subtasks based on the initial task, observation, and retrieved high-level memories/web knowledge.
+  - Requires relatively high but focused context for planning.
+- **Worker**:
+  - Needs context only for:
+    - Current subtask (`si`)
+    - Associated context (`Csi`)
+    - Current screen observation (`Ot`)
+    - Retrieved relevant episodic memories (`Esi`)
+    - Reflection
+  - **Does not** need the full plan or unrelated subtask history, **drastically reducing** the required context size for action generation.
+
+## Retrieval-Augmented Generation (RAG)
+
+- **Selective Retrieval**:
+  - Manager retrieves relevant narrative summaries and web search results.
+  - Worker retrieves relevant past episodic (subtask) experiences.
+- **Benefit**:
+  - Only pertinent information is fed into the context window.
+  - Avoids stuffing the entire memory into the prompt.
+
+## Summarization of Experiences
+
+- **Self-Evaluator**:
+  - Summarizes both full tasks (for Narrative Memory) and successful subtasks (for Episodic Memory) instead of storing raw, lengthy trajectories (Section 3.1.3).
+- **Benefits**:
+  - Summaries are more concise than full action logs.
+  - Summaries consume less space in the context window.
+  - Ablation study (Section 4.3, Figure 7) showed summaries are **more effective** than full trajectories, supporting their role in managing information density.
+
+## Focused Observation Representation (ACI)
+
+- **Agent-Computer Interface (ACI)** (Section 3.3):
+  - Provides observations via:
+    - A screenshot
+    - An augmented Accessibility Tree
+- **Accessibility Tree**:
+  - Provides structured information (elements, IDs, coordinates).
+  - Allows compact and direct interaction representation.
+  - Using element IDs (e.g., `click(41)`) is **very token-efficient** compared to describing images.
+
+## Single Action Steps
+
+- **Constraint**:
+  - The ACI requires the agent to output **only one primitive action per time step** (Section 3.3).
+- **Impact**:
+  - Output from the LLM is small and structured.
+  - Reduces pressure on the context window from the generation side.
+
+---
+
+# Summary
+
+In essence, Agent S manages context limitations not by having an infinitely large window, but by:
+
+- Structuring the problem **hierarchically** (Manager/Workers).
+- **Selective retrieval** of only the most relevant summarized information.
+- Using **efficient representations** for observations and actions.
+
+This ensures that the information processed by the LLM at each decision point (planning or action generation) is focused and fits within the model's operational context limits.
