@@ -1,3 +1,89 @@
+# Perplexity
+
+DeepWiki by Cognition Labs (formerly Devin AI) is an AI-powered platform that transforms GitHub repositories into interactive, wiki-style documentation. Here's a technical breakdown of its internal workings:
+
+### **1. Repository Analysis & Data Ingestion**
+- **Static Code Analysis**: Uses abstract syntax trees (ASTs) and pattern recognition to parse code structure, dependencies, and call hierarchies[5][6].
+- **Documentation Processing**: Natural Language Processing (NLP) extracts key information from READMEs, comments, and configuration files[1][6].
+- **Dependency Mapping**: Builds a dependency graph using package managers (npm/pip/etc.) and import/require statements[2][5].
+
+### **2. Knowledge Graph Construction**
+- Creates a multimodal knowledge base combining:
+  - Code semantics (functions, classes, variables)
+  - Documentation concepts
+  - File system relationships[6]
+- Uses graph neural networks to establish cross-references between code entities and documentation elements[5][6].
+
+### **3. Documentation Generation**
+- **Automatic Summarization**: Transformer-based models generate human-readable descriptions of:
+  - Repository purpose
+  - Module functionality
+  - Architectural patterns[1][5]
+- **Diagram Generation**:
+  - Architecture diagrams using Graphviz/D2.js
+  - Sequence diagrams through code path analysis[1][5]
+  - Dependency visualizations from the knowledge graph[2][6]
+
+### **4. AI Assistant Architecture**
+- **Query Understanding**: Fine-tuned CodeLlama model processes natural language queries[5][6].
+- **Context Retrieval**:
+  - Vector similarity search against code embeddings
+  - Knowledge graph traversal for contextual relationships[5][6].
+- **Response Generation**:
+  - Combines retrieved code snippets with documentation context
+  - Uses constrained decoding to ensure factual accuracy[1][6].
+
+### **5. Infrastructure**
+- **Scalable Processing**:
+  - Distributed task queue (Celery/RQ)
+  - Kubernetes cluster for parallel repo analysis[5]
+- **Storage**:
+  - Neo4j for knowledge graphs
+  - Elasticsearch for code search[5][6]
+- **Caching**: Memcached for frequent query patterns and common repositories[5].
+
+### **6. DeepResearch Agent**
+- Proprietary system that:
+  - Compares code patterns across indexed repositories
+  - Identifies potential optimizations
+  - Detects anti-patterns through learned heuristics[2][5]
+- Uses reinforcement learning from human feedback to improve analysis[6].
+
+### **Technical Stack**
+```plaintext
+Frontend: React + D3.js (interactive diagrams)
+Backend: Python/FastAPI + Rust (performance-critical paths)
+AI Models: Fine-tuned LLaMA-3 + custom code embeddings
+MLOps: Weights & Biases for model monitoring
+```
+
+The system currently indexes over 30,000 repositories (4B+ LOC) using $300K+ worth of cloud compute[5]. For private repos, it employs differential privacy techniques to prevent data leakage[1][5].
+
+Sources
+* [1] DeepWiki: An AI Guide to GitHub Codebase Mastery https://dev.to/fallon_jimmy/deepwiki-an-ai-guide-to-github-codebase-mastery-3p5m
+* [2] A New AI-Powered Interface to Understand… | Sharif Zafar - LinkedIn https://www.linkedin.com/posts/sharifzafar_devin-ai-introduces-deepwiki-a-new-ai-powered-activity-7322513512096759808-bslM
+* [3] Devin Docs: Introducing Devin https://docs.devin.ai/get-started/devin-intro
+* [4] Introducing Devin, the first AI software engineer - Cognition https://cognition.ai/blog/introducing-devin
+* [5] DeepWiki: Your AI-Powered Guide to GitHub Repositories - Apidog https://apidog.com/blog/deepwiki/
+* [6] DeepWiki: Best AI Documentation Generator for Any Github Repo https://huggingface.co/blog/lynn-mikami/deepwiki
+* [7] Devin AI Launches DeepWiki: A Free AI-Powered Tool to Instantly ... https://dev.marktechpost.com/post/devin-ai-launches-deepwiki-a-free-ai-powered-tool-to-instantly-understand-any-github-repository
+* [8] How to use DeepWiki For FREE!   - DEV Community https://dev.to/fallon_jimmy/how-to-use-deepwiki-for-free-ffn
+* [9] On a technical level, DeepWiki applies language models fine-tuned for source code analysis, combined with knowledge extraction techniques that map relationships between files, functions, and libraries.22 hours ago http://www.marktechpost.com/wp-content/uploads/2025/04/ChatGPT-Image-Apr-27-2025-11_20_37-PM.png?sa=X&ved=2ahUKEwjA5MKgu_yMAxXE4ckDHR-oL5sQ_B16BAgKEAI
+* [10] DeepWiki represents a practical step toward more accessible, AI-enhanced software development workflows. It avoids overpromising automation and instead focuses on making the exploration and onboarding processes around complex codebases more efficient and structured.22 hours ago http://www.marktechpost.com/wp-content/uploads/2025/04/ChatGPT-Image-Apr-27-2025-11_20_37-PM.png?sa=X&ved=2ahUKEwiHtvSgu_yMAxWAVqQEHZ86BvcQ_B16BAgBEAI
+* [11] Devin AI Introduces DeepWiki: A New AI-Powered Interface to ... https://www.marktechpost.com/2025/04/27/devin-ai-introduces-deepwiki-a-new-ai-powered-interface-to-understand-github-repositories/
+* [12] Will Devin AI Take Your Job? - YouTube https://www.youtube.com/watch?v=eZJx65ATvs0
+* [13] DeepWiki functions as an AI layer over GitHub repositories. When a user inputs a repository URL, the platform analyzes the project structure, source code, configuration files, and any available documentation (such as README files).22 hours ago http://www.marktechpost.com/wp-content/uploads/2025/04/ChatGPT-Image-Apr-27-2025-11_20_37-PM.png?sa=X&ved=2ahUKEwjIxsKgu_yMAxV_fKQEHTMuI0wQ_B16BAgGEAI
+* [14] Cognition (@cognition_labs) / X https://x.com/cognition_labs?lang=en
+* [15] DeepWiki: AI-Powered Encyclopedia of GitHub Code Repositories ... https://www.aibase.com/news/17547
+* [16] Tutorial Library - Devin Docs https://docs.devin.ai/learn-about-devin/workflows
+* [17] Devin AI https://devin.ai
+* [18] A New AI-Powered Interface to Understand GitHub Repositories https://app.daily.dev/posts/devin-ai-introduces-deepwiki-a-new-ai-powered-interface-to-understand-github-repositories-w19yhudur
+* [19] Here's What Developers Found After Testing Devin AI ... - Reddit https://www.reddit.com/r/programming/comments/1bg542r/heres_what_developers_found_after_testing_devin/
+* [20] Devin ai presents Deepwiki: a new interface fueled by AI to ... https://learnopoly.com/devin-ai-presents-deepwiki-a-new-interface-fueled-by-ai-to-understand-the-github-standards/
+
+
+# Gemini 2.5 Flash
+
 ```mermaid
 graph TD
     A[User] --> B(Provide GitHub Repo URL)
