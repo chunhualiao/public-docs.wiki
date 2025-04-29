@@ -2,13 +2,13 @@
 
 ```mermaid
 flowchart TD
-    subgraph "1. Repository Analysis & Data Ingestion"
+    subgraph "1 - Repository Analysis & Data Ingestion"
         A1["Static Code Analysis\n(ASTs, Pattern Recognition)"]
         A2["Documentation Processing\n(NLP for READMEs, Comments)"]
         A3["Dependency Mapping\n(Package Managers, Import Statements)"]
     end
 
-    subgraph "2. Knowledge Graph Construction"
+    subgraph "2 - Knowledge Graph Construction"
         B1["Multimodal Knowledge Base"]
         B2["Graph Neural Networks\n(Cross-References)"]
         B3["Code Semantics\n(Functions, Classes, Variables)"]
@@ -16,7 +16,7 @@ flowchart TD
         B5["File System Relationships"]
     end
 
-    subgraph "3. Documentation Generation"
+    subgraph "3 - Documentation Generation"
         C1["Automatic Summarization\n(Transformer-based Models)"]
         C2["Diagram Generation\n(Graphviz/D2.js)"]
         C3["Architecture Diagrams"]
@@ -24,7 +24,7 @@ flowchart TD
         C5["Dependency Visualizations"]
     end
 
-    subgraph "4. AI Assistant Architecture"
+    subgraph "4 - AI Assistant Architecture"
         D1["Query Understanding\n(Fine-tuned CodeLlama)"]
         D2["Context Retrieval"]
         D3["Vector Similarity Search"]
@@ -33,7 +33,7 @@ flowchart TD
         D6["Constrained Decoding"]
     end
 
-    subgraph "5. Infrastructure"
+    subgraph "5 - Infrastructure"
         E1["Scalable Processing"]
         E2["Distributed Task Queue\n(Celery/RQ)"]
         E3["Kubernetes Cluster"]
@@ -43,7 +43,7 @@ flowchart TD
         E7["Memcached for Caching"]
     end
 
-    subgraph "6. DeepResearch Agent"
+    subgraph "6 - DeepResearch Agent"
         F1["Code Pattern Comparison"]
         F2["Optimization Identification"]
         F3["Anti-pattern Detection"]
