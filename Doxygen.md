@@ -1,5 +1,7 @@
 test
 
+[[doxygen:xml]]
+
 [[doxygen:overloaded function]]
 
 [[doxygen:dox]]
