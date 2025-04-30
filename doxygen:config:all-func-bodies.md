@@ -1,5 +1,12 @@
 for my project, I want to use doxygen to process all my .C and .h header files to exact all functions and their body location information, and save results into xml files. How to configure Doxygen file to do that?
 
+
+This is to avoid name collision for case insenstive systems (MacOS)
+
+FULL_PATH_NAMES = YES  
+
+STRIP_FROM_PATH = /Users/liao/workspace/rose
+
 cat makefile 
 ```
 log.txt: #test1.cpp test1.dox
