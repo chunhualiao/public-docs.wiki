@@ -17,6 +17,8 @@ Importantly, DeepWiki instructs the AI to create vertically-oriented diagrams us
 
 The system even provides a template example of how the Mermaid diagram should be formatted: page.tsx:273-284
 
+## Outputs
+
 | DeepWiki Mermaid Diagram Type         | SysML Diagram Type             | Description                                                                 |
 |---------------------------------------|--------------------------------|-----------------------------------------------------------------------------|
 | `graph TD` (top-down graph)           | Block Definition Diagram (BDD) | Used for component relationships and architecture in DeepWiki; maps to SysML's BDD which shows system structure and hierarchies |
@@ -28,3 +30,9 @@ The system even provides a template example of how the Mermaid diagram should be
 
 
 The mapping isn't one-to-one because SysML has more specialized diagram types than Mermaid, but the core concepts align. DeepWiki uses Mermaid's more general-purpose diagram types to represent similar concepts as SysML's specialized diagrams.
+
+## Inputs
+
+DeepWiki-open does scan all folders and files in a repository, but it employs several strategies to make this process efficient and manageable. 
+
+The system prioritizes code files, excludes common large directories, filters out extremely large files, and implements caching to avoid unnecessary rescanning. For very large repositories, the documentation suggests starting with smaller repositories first.
