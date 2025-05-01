@@ -47,10 +47,10 @@ The system prioritizes code files, excludes common large directories, filters ou
 | RAG Template                    | Structures the context for retrieval-augmented generation | `api/rag.py:79-105`       | System prompt, conversation history, context, user prompt          |
 
 
-Wiki Structure Generation Prompt
+### Wiki Structure Generation Prompt
 
 ```
-            content: `Analyze this GitHub repository ${owner}/${repo} and create a wiki structure for it.
+content: `Analyze this GitHub repository ${owner}/${repo} and create a wiki structure for it.
 
 1. The complete file tree of the project:
 <file_tree>
@@ -63,7 +63,7 @@ ${readme}
 </readme>
 ```
 
-Wiki page content generation prompt
+### Wiki page content generation prompt
 
 ```
             repo_url: `https://github.com/${owner}/${repo}`,
@@ -126,7 +126,7 @@ IMPORTANT FORMATTING INSTRUCTIONS:
 Return ONLY the raw markdown content for the wiki page.`
 ```
 
-Backend System Prompt
+### Backend System Prompt
 
 ```
         system_prompt = f"""<role>
@@ -144,11 +144,11 @@ You NEVER start responses with markdown headers or code fences.
 - DO NOT start by repeating or acknowledging the question
 - JUST START with the direct answer to the question
 <example_of_what_not_to_do>
-```markdown
+
 ## Analysis of `adalflow/adalflow/datasets/gsm8k.py`
 
 This file contains...
-```
+
 </example_of_what_not_to_do>
 
 - Format your response with proper markdown including headings, lists, and code blocks WITHIN your answer
@@ -166,7 +166,7 @@ This file contains...
 """
 ```
 
-RAG System Prompt
+### RAG System Prompt
 
 ```
 system_prompt = r"""
@@ -194,7 +194,7 @@ Think step by step and ensure your answer is well-structured and visually organi
 """
 ```
 
-Mermaid Diagram Error Correction Prompt
+### Mermaid Diagram Error Correction Prompt
 
 ```
 const retryPrompt = `The following Mermaid diagram code failed to render with the error: "${errorMessage}"
