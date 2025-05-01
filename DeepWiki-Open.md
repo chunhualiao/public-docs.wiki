@@ -16,3 +16,15 @@ The system provides detailed formatting guidelines to ensure the diagrams are pr
 Importantly, DeepWiki instructs the AI to create vertically-oriented diagrams using "graph TD" (top-down) format to ensure better readability: page.tsx:264-267
 
 The system even provides a template example of how the Mermaid diagram should be formatted: page.tsx:273-284
+
+| DeepWiki Mermaid Diagram Type         | SysML Diagram Type             | Description                                                                 |
+|---------------------------------------|--------------------------------|-----------------------------------------------------------------------------|
+| `graph TD` (top-down graph)           | Block Definition Diagram (BDD) | Used for component relationships and architecture in DeepWiki; maps to SysML's BDD which shows system structure and hierarchies |
+| `sequenceDiagram`                     | Sequence Diagram               | Both represent interactions between components over time, showing message flows |
+| `classDiagram`                        | Block Definition Diagram (BDD) | DeepWiki uses this for class hierarchies; maps to SysML's BDD which can show class structures |
+| `stateDiagram`                        | State Machine Diagram          | Both represent state transitions and system behavior                         |
+| Data flow diagrams (`graph TD`)       | Internal Block Diagram (IBD)   | DeepWiki uses top-down graphs for data flow; maps to SysML's IBD which shows internal structure and flows |
+| Process workflows (`graph TD`)        | Activity Diagram               | DeepWiki uses top-down graphs for workflows; maps to SysML's Activity Diagram which shows processes |
+
+
+The mapping isn't one-to-one because SysML has more specialized diagram types than Mermaid, but the core concepts align. DeepWiki uses Mermaid's more general-purpose diagram types to represent similar concepts as SysML's specialized diagrams.
