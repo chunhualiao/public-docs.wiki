@@ -31,7 +31,7 @@ The system even provides a template example of how the Mermaid diagram should be
 
 The mapping isn't one-to-one because SysML has more specialized diagram types than Mermaid, but the core concepts align. DeepWiki uses Mermaid's more general-purpose diagram types to represent similar concepts as SysML's specialized diagrams.
 
-## Inputs
+## Inputs and Prompts
 
 DeepWiki-open does scan all folders and files in a repository, but it employs several strategies to make this process efficient and manageable. 
 
@@ -45,3 +45,83 @@ The system prioritizes code files, excludes common large directories, filters ou
 | RAG System Prompt               | Guides the RAG system for context-aware responses     | `api/rag.py:53-76`           | Language detection, markdown formatting rules                      |
 | Mermaid Diagram Error Correction| Fixes broken Mermaid diagrams                         | `src/app/page.tsx:90-97`     | Error message, original chart, correction instructions             |
 | RAG Template                    | Structures the context for retrieval-augmented generation | `api/rag.py:79-105`       | System prompt, conversation history, context, user prompt          |
+
+
+Wiki Structure Generation Prompt
+
+```
+            content: `Analyze this GitHub repository ${owner}/${repo} and create a wiki structure for it.
+
+1. The complete file tree of the project:
+<file_tree>
+${fileTree}
+</file_tree>
+
+2. The README file of the project:
+<readme>
+${readme}
+</readme>
+```
+
+Wiki page content generation prompt
+
+```
+            repo_url: `https://github.com/${owner}/${repo}`,
+            messages: [{
+              role: 'user',
+              content: `Generate comprehensive wiki page content for "${page.title}" in the repository ${owner}/${repo}.
+
+This page should focus on the following files:
+${filePaths.map(path => `- ${path}`).join('\n')}
+
+The wiki page should:
+1. Provide a detailed explanation of the purpose and functionality
+2. Include code examples with explanations where appropriate
+3. Explain how this component/feature fits into the overall architecture
+4. Include any setup or usage instructions if applicable
+5. Be formatted in Markdown for easy reading
+6. IMPORTANT: Use Mermaid diagrams where appropriate to visualize:
+   - Component relationships
+   - Data flow
+   - Architecture
+   - Processes or workflows
+   - Class hierarchies
+   - State transitions
+MERMAID DIAGRAM INSTRUCTIONS:
+- Include at least one mermaid diagram if relevant to this topic
+- IMPORTANT!!: Please orient and draw the diagram as vertically as possible. You must avoid long horizontal lists of nodes and sections!
+- Use "graph TD" (top-down) for most diagrams to ensure vertical orientation
+- Use proper formatting to avoid syntax errors:
+  - Always have a space after "graph TD"
+  - Use double dashes for arrows: A --> B (not A-B)
+  - For node labels with spaces, use brackets: A[Node Label]
+  - Keep diagrams simple and focused - don't try to show everything in one diagram
+
+- Use the following format for mermaid diagrams:
+\`\`\`mermaid
+graph TD
+  A[Start] --> B[Process]
+  B --> C[End Result]
+  
+  %% You can use subgraphs to group related nodes
+  subgraph Component
+    B --> D[Helper Function]
+    D --> B
+  end
+\`\`\`
+
+- Common diagram types to consider:
+  - graph TD (top-down graph) - PREFERRED for most cases
+  - sequenceDiagram (sequence diagram)
+  - classDiagram (class diagram)
+  - stateDiagram (state diagram)
+
+IMPORTANT FORMATTING INSTRUCTIONS:
+- Return ONLY the markdown content itself
+- DO NOT include \`\`\`markdown at the beginning or \`\`\` at the end
+- DO NOT wrap content in any code blocks or other delimiters
+- Start directly with the content (typically a heading)
+- Just provide the raw markdown content with no preamble or conclusion
+
+Return ONLY the raw markdown content for the wiki page.`
+```
