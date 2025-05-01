@@ -193,3 +193,16 @@ IMPORTANT FORMATTING RULES:
 Think step by step and ensure your answer is well-structured and visually organized.
 """
 ```
+
+Mermaid Diagram Error Correction Prompt
+
+```
+const retryPrompt = `The following Mermaid diagram code failed to render with the error: "${errorMessage}"
+
+Original Mermaid Code:
+\`\`\`mermaid
+${originalChart}
+\`\`\`
+
+Please regenerate the diagram from scratch and return ONLY the corrected Mermaid code block itself, starting with \`\`\`mermaid and ending with \`\`\`. Do not include any other text, explanation, or markdown formatting outside the code block. Fix the error: "${errorMessage}". Avoid horizontal layouts if possible, prefer "graph TD".`;
+```
