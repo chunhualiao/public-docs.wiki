@@ -36,3 +36,12 @@ The mapping isn't one-to-one because SysML has more specialized diagram types th
 DeepWiki-open does scan all folders and files in a repository, but it employs several strategies to make this process efficient and manageable. 
 
 The system prioritizes code files, excludes common large directories, filters out extremely large files, and implements caching to avoid unnecessary rescanning. For very large repositories, the documentation suggests starting with smaller repositories first.
+
+| Prompt Type                      | Purpose                                               | Location                      | Key Components                                                     |
+|----------------------------------|-------------------------------------------------------|-------------------------------|--------------------------------------------------------------------|
+| Wiki Structure Generation        | Determines the overall wiki structure based on repository analysis | `src/app/page.tsx:386-442`   | Repository file tree, README content, XML output format            |
+| Page Content Generation          | Creates detailed content for each wiki page           | `src/app/page.tsx:244-299`   | File paths, markdown formatting, diagram instructions              |
+| System Prompt (Backend)         | Sets the tone and guidelines for AI responses         | `api/api.py:140-176`         | Role definition, formatting guidelines, style instructions         |
+| RAG System Prompt               | Guides the RAG system for context-aware responses     | `api/rag.py:53-76`           | Language detection, markdown formatting rules                      |
+| Mermaid Diagram Error Correction| Fixes broken Mermaid diagrams                         | `src/app/page.tsx:90-97`     | Error message, original chart, correction instructions             |
+| RAG Template                    | Structures the context for retrieval-augmented generation | `api/rag.py:79-105`       | System prompt, conversation history, context, user prompt          |
