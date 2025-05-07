@@ -1,0 +1,101 @@
+```
+import time
+import requests
+import argparse
+import json
+from tqdm import tqdm
+
+def measure_tps(model, prompt, n_runs=5, stream=True):
+    """
+    Measure tokens per second for an Ollama model
+    
+    Args:
+        model: Name of the Ollama model to use
+        prompt: The prompt to send to the model
+        n_runs: Number of runs to average over
+        stream: Whether to use streaming mode
+    
+    Returns:
+        Average tokens per second
+    """
+    url = "http://localhost:11434/api/generate"
+    
+    headers = {
+        "Content-Type": "application/json"
+    }
+    
+    payload = {
+        "model": model,
+        "prompt": prompt,
+        "stream": stream
+    }
+    
+    results = []
+    
+    print(f"\nTesting model: {model}")
+    print(f"Prompt length: {len(prompt)} characters")
+    print(f"Running {n_runs} iterations...")
+    
+    for i in tqdm(range(n_runs), desc="Progress"):
+        start_time = time.time()
+        token_count = 0
+        
+        if stream:
+            response = requests.post(url, headers=headers, json=payload, stream=True)
+            
+            for line in response.iter_lines():
+                if line:
+                    data = json.loads(line)
+                    if "response" in data:
+                        token_count += 1
+                    if data.get("done", False):
+                        total_time = time.time() - start_time
+                        results.append((token_count, total_time))
+                        break
+        else:
+            response = requests.post(url, headers=headers, json=payload)
+            data = response.json()
+            total_time = time.time() - start_time
+            # Rough token estimate based on words (not 100% accurate)
+            token_count = len(data["response"].split()) * 1.3
+            results.append((token_count, total_time))
+    
+    # Calculate stats
+    tps_values = [tokens/duration for tokens, duration in results]
+    avg_tps = sum(tps_values) / len(tps_values)
+    avg_tokens = sum(tokens for tokens, _ in results) / len(results)
+    avg_time = sum(duration for _, duration in results) / len(results)
+    
+    print("\nResults:")
+    print(f"Average tokens generated: {avg_tokens:.1f}")
+    print(f"Average time: {avg_time:.2f} seconds")
+    print(f"Average tokens per second: {avg_tps:.2f}")
+    
+    return avg_tps
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description="Measure Ollama API performance in tokens per second")
+    parser.add_argument("--model", type=str, default="llama2", help="Model name to test")
+    parser.add_argument("--prompt", type=str, default="Explain quantum computing in simple terms", help="Prompt to use")
+    parser.add_argument("--runs", type=int, default=3, help="Number of runs to average over")
+    parser.add_argument("--no-stream", action="store_true", help="Disable streaming mode")
+    
+    args = parser.parse_args()
+    
+    measure_tps(
+        model=args.model,
+        prompt=args.prompt,
+        n_runs=args.runs,
+        stream=not args.no_stream
+    )
+```
+
+
+Basic usage with default parameters
+* python measure_ollama_tps.py
+
+Test a specific model with a custom prompt
+* python measure_ollama_tps.py --model "mistral" --prompt "Write a short story about a robot" --runs 5
+
+# Use non-streaming mode (less accurate token counting)
+* python measure_ollama_tps.py --no-stream
