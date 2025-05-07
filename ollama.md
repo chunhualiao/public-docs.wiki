@@ -1,6 +1,7 @@
 
 [[ollama:streaming mode]]
 
+[[tokens per second]]
 
 ## model files
 
