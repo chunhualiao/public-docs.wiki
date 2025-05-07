@@ -1,15 +1,15 @@
 ## model files
 
-To display the full file paths of models managed by Ollama, you can follow these steps:
+To display the full file paths of models managed by Ollama, you can follow these steps:
 
 1. **Locate the Models Directory:**
    Ollama stores its models in a default directory, which varies depending on your operating system:
 
-   - **Linux:** `/usr/share/ollama/.ollama/models`
-   - **macOS:** `~/.ollama/models`
-   - **Windows:** `C:\Users\%username%\.ollama\models`
+   - **Linux:** `/usr/share/ollama/.ollama/models`
+   - **macOS:** `~/.ollama/models`
+   - **Windows:** `C:\Users\%username%\.ollama\models`
 
-   If you've set the `OLLAMA_MODELS` environment variable to customize the storage location, models will be stored in the directory specified by this variable. citeturn0search5
+   If you've set the `OLLAMA_MODELS` environment variable to customize the storage location, models will be stored in the directory specified by this variable.
 
 2. **List Model Files:**
    Once you've identified the models directory, you can list the files within it to view the full paths of the stored models. For example, on a Linux or macOS system, you can use the `find` command:
@@ -17,14 +17,14 @@ To display the full file paths of models managed by Ollama, you can follow these
    ```bash
    find /usr/share/ollama/.ollama/models -type f
    ```
-
+
 
    This command will recursively list all files in the models directory, displaying their full paths.
 
 3. **Cross-Reference with `ollama list`:**
    The `ollama list` command provides a list of installed models by name. You can cross-reference this list with the files in the models directory to match model names with their corresponding file paths. Keep in mind that the filenames may include unique identifiers or hashes, so they might not exactly match the model names displayed by `ollama list`.
 
-By following these steps, you can identify the full file paths of the models managed by Ollama on your system. 
+By following these steps, you can identify the full file paths of the models managed by Ollama on your system. 
 
 
 ## Installation
@@ -45,6 +45,7 @@ Or
 
 there are other lib files must be installed
 * still best option is to revise official install.sh file to go through the process!!
+* I have a modified version under ~/Download/ollama-install.sh
 
 pkill ollama
 
