@@ -115,25 +115,13 @@ Ollama's dependencies vary across its ecosystem components and installation meth
 
 For GPU-accelerated workloads, Ollama requires proper configuration of environment variables like `OLLAMA_ORIGINS` for CORS and `OLLAMA_MODELS` for custom model storage paths [6]. The system leverages platform-specific package managers (Homebrew, Chocolatey, apt) for simplified installation across operating systems [2].
 
-Citations:
-[1] https://github.com/ollama/ollama/actions/runs/9434394084/job/25986648739
-[2] https://www.cohorte.co/blog/a-comprehensive-guide-to-ollama
-[3] https://docs.langchain4j.dev/integrations/language-models/ollama/
-[4] https://github.com/ollama/ollama-python/blob/main/pyproject.toml
-[5] https://github.com/ollama/ollama-js/blob/main/package.json
-[6] https://www.restack.io/p/ollama-answer-requirements-cat-ai
-[7] https://www.npmjs.com/package/ollama?activeTab=dependencies
-[8] https://github.com/ollama/ollama-python/actions/runs/8455634379/job/23163581569
-[9] https://quickcreator.io/quthor_blog/essential-ollama-hardware-requirements-for-top-performance/
-[10] https://github.com/ollama/ollama/actions/runs/9434394084/job/25986648739
-[11] https://www.reddit.com/r/ollama/comments/1i8qav7/a_list_of_all_the_top_open_source_chat_ui_for/
-[12] https://github.com/ollama/ollama/issues/2418
-[13] https://hostadvice.com/blog/ai/how-to-setup-and-use-ollama/
-[14] https://github.com/ollama/ollama/blob/main/docs/linux.md
-[15] https://www.reddit.com/r/ollama/comments/1d527xg/ollama_prerequisites/
-[16] https://dev.to/ajmal_hasan/setting-up-ollama-running-deepseek-r1-locally-for-a-powerful-rag-system-4pd4
-[17] https://stackoverflow.com/questions/78486506/ollama-running-with-github-actions/78539440
-[18] https://www.gpu-mart.com/blog/run-llms-with-ollama
-[19] https://www.hostinger.com/tutorials/how-to-install-ollama
-[20] https://github.com/ollama/ollama/blob/main/docs/windows.md
-[21] https://github.com/ollama/ollama/blob/main/docs/development.md
+## server config
+
+server config env="map[CUDA_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:4096 OLLAMA_DEBUG:false OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11434 OLLAMA_INTEL_GPU:false OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:/home/user1/.ollama/models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NUM_PARALLEL:0 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_SCHED_SPREAD:false ROCR_VISIBLE_DEVICES: http_proxy: https_proxy: no_proxy:]"
+
+source=images.go:463 msg="total blobs: 24"
+
+source=images.go:470 msg="total unused blobs removed: 0"
+
+source=routes.go:1300 msg="Listening on 127.0.0.1:11434 (version 0.6.8)"
+
