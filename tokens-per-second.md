@@ -1,4 +1,15 @@
 
+## Expectations
+
+M1 Max MacBook:
+* Llama-2 70B: ~7 TPS 
+* Deepseek-coder 33B: ~15 TPS 
+* 13B model (e.g., orac2:13b): ~35 TPS 
+
+Smaller, 1.5B models (e.g., deepseek-r1:1.5b): ~100 TPS on a 7600X CPU PC 
+
+High-end hardware: Users on more powerful hardware, like the H100 with optimized NVIDIA performance, have reported [1500+ TPS]
+
 ## an example
 
 ```
