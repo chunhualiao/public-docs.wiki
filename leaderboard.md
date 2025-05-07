@@ -19,6 +19,15 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## Generalist agents
+
+[OSWorld](https://os-world.github.io/)
+
+https://webarena.dev/
+
+https://microsoft.github.io/WindowsAgentArena/ WindowsAgentArena (Bonatti et al., 2024)
+
+
 ## Medical question answering
 
 https://huggingface.co/spaces/openlifescienceai/open_medical_llm_leaderboard
