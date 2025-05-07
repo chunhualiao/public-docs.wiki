@@ -1,5 +1,7 @@
 Learn by doing example projects [[RL:projects]]
 * [[reinforcement learning:report]]
+* Reinforcement learning with verifiable rewards RLVR
+  * [[Absolute Zero 2025]] 
 
 When designing a reinforcement learning (RL) training system, several essential components must be carefully considered to ensure effective learning and performance. Below is a breakdown of the key components:
 
