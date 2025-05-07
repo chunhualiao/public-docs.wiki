@@ -37,4 +37,11 @@ autonomous [[agent]]s
 digital twins for voters: direct democracy
 
 ## Generalist agents
+
+WebArena
+* What: A realistic benchmark that uses real websites (Wikipedia, GitHub, etc.) in a sandboxed environment.
+* Use: Tests whether AI agents can complete realistic information-seeking and manipulation tasks.
+* Why Important: Moves beyond toy tasks to real-world complexity.
+* Link: https://webarena.dev/
+
 [[Agent S]]
