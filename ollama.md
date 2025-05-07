@@ -1,3 +1,7 @@
+
+[[ollama:streaming mode]]
+
+
 ## model files
 
 To display the full file paths of models managed by Ollama, you can follow these steps:
