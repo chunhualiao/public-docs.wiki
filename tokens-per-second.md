@@ -24,6 +24,18 @@ Results:
 Average tokens generated: 1011.3
 Average time: 32.43 seconds
 Average tokens per second: 31.19
+
+
+Testing model: gemma3:27b-it-fp16
+Prompt length: 41 characters
+Running 3 iterations...
+Progress: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████| 3/3 [05:24<00:00, 108.26s/it]
+
+Results:
+Average tokens generated: 1055.0
+Average time: 108.26 seconds
+Average tokens per second: 10.07
+
 ```
 
 
