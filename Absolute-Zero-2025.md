@@ -94,7 +94,7 @@ Simultaneously, in a real run, the Proposer would also be generating Abduction a
 7.  **Task-Relative REINFORCE++ (TRR++):** Custom RL algorithm for stable and efficient learning in this multitask, multi-role setup.
 8.  **Dynamic Self-Improving Curriculum:** The tasks naturally become more complex as the model's capabilities grow.
 
-## first-princile thinking
+## Improving the design using First-principle thinking
 
 Okay, let's apply first-principle thinking to the Absolute Zero Reasoner (AZR) system design.
 
