@@ -1,3 +1,23 @@
+
+## an example
+
+```
+python measure_ollama_tps.py 
+
+Testing model: gemma3:27b
+Prompt length: 41 characters
+Running 3 iterations...
+Progress: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████| 3/3 [01:37<00:00, 32.43s/it]
+
+Results:
+Average tokens generated: 1011.3
+Average time: 32.43 seconds
+Average tokens per second: 31.19
+```
+
+
+## measuring tps
+
 ```
 import time
 import requests
