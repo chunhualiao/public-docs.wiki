@@ -1,3 +1,6 @@
+benchmark datasets (e.g., MTEB)
+
+
 Enter your LLM Embedding Model
 Choices are:
   - openai
