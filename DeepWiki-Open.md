@@ -17,6 +17,21 @@ Importantly, DeepWiki instructs the AI to create vertically-oriented diagrams us
 
 The system even provides a template example of how the Mermaid diagram should be formatted: page.tsx:273-284
 
+## AI models used
+
+DeepWiki can use multiple models, depending on the configuration:
+
+Embedding Model:
+* text-embedding-3-small (when using OpenAI)
+* nomic-embed-text (when using Ollama)
+
+Generator Models:
+* gemini-2.0-flash (Google Gemini)
+* Any model from OpenAI, Anthropic, Google, Meta, Mistral via OpenRouter
+* qwen3:1.7b (Ollama)
+
+So, at least 2 models are used, but when using OpenRouter, the number of possible models is much higher.
+
 ## Outputs
 
 | DeepWiki Mermaid Diagram Type         | SysML Diagram Type             | Description                                                                 |
