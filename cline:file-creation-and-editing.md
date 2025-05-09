@@ -1,6 +1,6 @@
 [[cline]]
 
-System prompt
+System prompt : https://github.com/cline/cline/blob/eed9ee98/src/core/prompts/system.ts
 * You have access to two tools for working with files: **write_to_file** and **replace_in_file**. Understanding their roles and selecting the right one for the job will help ensure efficient and accurate modifications.
 
 
