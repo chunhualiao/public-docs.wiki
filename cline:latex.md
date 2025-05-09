@@ -1,5 +1,15 @@
 [[cline]]
 
+## Specific Prompting
+
+When asking Cline to help with LaTeX papers, use specific prompting techniques: 
+
+For example:
+* "Create a LaTeX document structure for a research paper on [topic]"
+* "Help me format this equation in LaTeX: [equation]"
+* "Generate a BibTeX entry for this paper: [paper details]"
+
+
 ## Custom instructions
 
 The most effective way to tailor Cline for LaTeX papers is by adding custom instructions in the VS Code extension settings:
