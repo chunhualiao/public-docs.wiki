@@ -6,7 +6,7 @@ I think there should be a grading rubric of multiple metrics.
 build a graph of a set of related work
 * papers are connected via many different relations: what to show? 
 * When define a graph, need define the types of nodes and edges allowed and their semantics
-
+  * how to find all and important relations among papers in related work?
 ## Evaluating the Quality of a Related Work Section: A Rubric-Based Approach
 
 In any research paper or proposal, the *related work* section serves as a critical foundation. It shows that the authors are aware of the existing body of knowledge, have identified gaps, and are building on—or deviating meaningfully from—prior work. But how can one systematically evaluate the quality of this section?
