@@ -5,8 +5,21 @@ information retrieval
 Challenges
 * manage [[citation]]s: find related work papers, create/copy bibtext entries, then cite it in the text, BibTex Manager Extension of VS Code
 
+## Existing Autonomous AI Scientist Systems
 
-### "AI Tools for Research: Recommendations from Nature"
+Agent Laboratory: Using LLM Agents as Research Assistants
+
+Researchagent: Iterative research idea generation over scientific literature with large language models. arXiv preprint arXiv:2404.07738, 2024.
+* automatically generates research ideas, methods, and experiment designs, iteratively refining them through feedback from multiple reviewing agents that mirror peer discussions and leverage human-aligned evaluation criteria to improve the outputs.
+
+
+The ai scientist: Towards fully automated open-ended scientific discovery. arXiv preprint arXiv:2408.06292, 2024a.
+* The AI Scientist framework generates novel research ideas, writes code, conducts experiments, and creates a full scientific paper with an automated peer-review system to evaluate the work.
+
+SCIAgents: automating scientific discovery through multi-agent intelligent graph reasoning, Sep, 2024
+* Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
+
+## "AI Tools for Research: Recommendations from Nature"
 
 Five main categories, each with specific tools mentioned in the Nature article:
 
@@ -38,16 +51,3 @@ Five main categories, each with specific tools mentioned in the Nature article:
    - **SciSpace** - Templates for research proposals, literature reviews, and abstracts
    - **Coral AI/Quillbot/Whisper** - Translation capabilities covering dozens of languages
 
-
-Agent Laboratory: Using LLM Agents as Research Assistants
-
-Researchagent: Iterative research idea generation over scientific literature with large language models. arXiv preprint arXiv:2404.07738, 2024.
-* automatically generates research ideas, methods, and experiment designs, iteratively refining them through feedback from multiple reviewing agents that mirror peer discussions and leverage human-aligned evaluation criteria to improve the outputs.
-
-
-The ai scientist: Towards fully automated open-ended scientific discovery. arXiv preprint arXiv:2408.06292, 2024a.
-* The AI Scientist framework generates novel research ideas, writes code, conducts experiments, and creates a full scientific paper with an automated peer-review system to evaluate the work.
-
-SCIAgents: automating scientific discovery through multi-agent intelligent graph reasoning, Sep, 2024
-
-Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
