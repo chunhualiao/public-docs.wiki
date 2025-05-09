@@ -18,6 +18,9 @@ The ai scientist: Towards fully automated open-ended scientific discovery. arXiv
 * The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
   * https://github.com/SakanaAI/AI-Scientist-v2
 
+AI-Researcher: Fully-Automated Scientific Discovery with LLM Agents
+* github.com/HKUDS/AI-Researcher
+
 Agent Laboratory: Using LLM Agents as Research Assistants
 
 Researchagent: Iterative research idea generation over scientific literature with large language models. arXiv preprint arXiv:2404.07738, 2024.
