@@ -1,3 +1,6 @@
+See also [[citation]]
+* find and manage bibtex entries within VS Code: BibTeX Manager Extension
+
 ```
 @inproceedings{yan2016proposal,
   title={A proposal to OpenMP for addressing the CPU oversubscription challenge},
