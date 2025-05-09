@@ -6,6 +6,7 @@ Questions
 * [[cline:internal workflow]]
 * [[cline:large codebase challenge]]
 * [[cline:developer process]]
+* [[cline:file creation and editing]]
 
 ## overview
 
