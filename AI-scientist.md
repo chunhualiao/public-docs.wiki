@@ -2,8 +2,13 @@ information retrieval
 * [[GAIA]] benchmark
 * https://github.com/bin123apple/InfantAgent
 
-Challenges
-* manage [[citation]]s: find related work papers, create/copy bibtext entries, then cite it in the text, BibTex Manager Extension of VS Code
+## Challenges in each step
+
+* idea generation: 
+* conduct experiments
+* write the paper
+   * related work section
+   * manage [[citation]]s: find related work papers, create/copy bibtext entries, then cite it in the text, BibTex Manager Extension of VS Code
 
 ## Existing Autonomous AI Scientist Systems
 
