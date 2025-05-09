@@ -35,7 +35,7 @@ Five main categories, each with specific tools mentioned in the Nature article:
    - **OpenAI Deep Research** - Advanced active learning for comprehensive literature exploration
    - **SciSpace** - "Chat with PDF" function for deep dives into specific papers
    - Other tools mentioned: Claude, NotebookLM, PDF.ai
-
+   - check academic literature using either Semantic Scholar or [OpenAlex](https://openalex.org/) APIs
 2. **Hypothesis Generation**:
    - **Research Rabbit** - Visualization tool that generates interconnected webs of research by topic, author, or methodology
    - **Allen Institute Tools** - Upcoming hypothesis generation products combining ideas across papers into novel concepts
