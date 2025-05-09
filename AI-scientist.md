@@ -2,6 +2,10 @@ information retrieval
 * [[GAIA]] benchmark
 * https://github.com/bin123apple/InfantAgent
 
+Challenges
+* manage citations: find related work papers, create/copy bibtext entries, then cite it in the text
+
+
 ### "AI Tools for Research: Recommendations from Nature"
 
 Five main categories, each with specific tools mentioned in the Nature article:
