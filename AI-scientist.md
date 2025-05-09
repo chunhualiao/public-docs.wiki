@@ -7,6 +7,12 @@ Challenges
 
 ## Existing Autonomous AI Scientist Systems
 
+The AI Scientists
+* The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
+  * https://github.com/SakanaAI/AI-Scientist
+* The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
+  * https://github.com/SakanaAI/AI-Scientist-v2
+
 Agent Laboratory: Using LLM Agents as Research Assistants
 
 Researchagent: Iterative research idea generation over scientific literature with large language models. arXiv preprint arXiv:2404.07738, 2024.
