@@ -3,7 +3,7 @@ information retrieval
 * https://github.com/bin123apple/InfantAgent
 
 Challenges
-* manage citations: find related work papers, create/copy bibtext entries, then cite it in the text
+* manage [[citation]]s: find related work papers, create/copy bibtext entries, then cite it in the text
 
 
 ### "AI Tools for Research: Recommendations from Nature"
