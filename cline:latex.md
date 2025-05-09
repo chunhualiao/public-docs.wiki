@@ -1,5 +1,17 @@
 [[cline]]
 
+## Custom instructions
+
+The most effective way to tailor Cline for LaTeX papers is by adding custom instructions in the VS Code extension settings:
+* Open VS Code
+* Click the Cline extension settings dial ⚙️
+* Find the "Custom Instructions" field
+* Add LaTeX-specific instructions README.md:6-14
+* Your custom instructions should include LaTeX best practices, document structure preferences, and citation styles. These instructions will influence all interactions with Cline when working on LaTeX documents.
+
+
+## project-specific rules
+
 
 The key differences in Cline's behavior between source code and LaTeX paper repositories are determined by the `.clinerules` file and custom instructions. Let me explain the main differences:
 
