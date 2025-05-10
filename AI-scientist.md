@@ -61,3 +61,5 @@ Five main categories, each with specific tools mentioned in the Nature article:
    - **SciSpace** - Templates for research proposals, literature reviews, and abstracts
    - **Coral AI/Quillbot/Whisper** - Translation capabilities covering dozens of languages
 
+AI tools are spotting errors in research papers: inside a growing movement, Nature, 2025
+* https://www.nature.com/articles/d41586-025-00648-5
