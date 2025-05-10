@@ -12,6 +12,8 @@ information retrieval
 
 ## Existing Autonomous AI Scientist Systems
 
+https://www.futurehouse.org/research-announcements/launching-futurehouse-platform-ai-agents
+
 The ai scientist: Towards fully automated open-ended scientific discovery. arXiv preprint arXiv:2408.06292, 2024a. The AI Scientist framework generates novel research ideas, writes code, conducts experiments, and creates a full scientific paper with an automated peer-review system to evaluate the work.
 * The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
   * https://github.com/SakanaAI/AI-Scientist  or https://deepwiki.com/SakanaAI/AI-Scientist
