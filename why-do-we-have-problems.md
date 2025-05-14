@@ -1,3 +1,5 @@
+[[critical thinking]]
+
 That's a profound and timeless question. Here are several lenses to understand **why we have so many problems**—ranging from the personal to the global, and from the psychological to the structural:
 
 ---
