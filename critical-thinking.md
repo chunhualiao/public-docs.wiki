@@ -1,3 +1,9 @@
+## topics
+
+[[problem]]
+
+## courses
+
 Determining the single "most acclaimed" online critical thinking course for adults in the USA is subjective and can depend on individual learning goals, whether for academic purposes, professional development, or personal enrichment. However, based on university reputation, course ratings, and popularity on major online learning platforms, several courses consistently stand out as highly regarded:
 
 **Top Acclaimed Online Critical Thinking Courses for Adults:**
