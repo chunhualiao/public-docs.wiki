@@ -20,3 +20,6 @@ The hello function crashes on the empty string. Write a test that reproduces thi
 ```
 
 ## Try to fix ROSE bugs
+
+Directly ask it to install ROSE using the official ubuntu installation instructions
+* NOW: wait for results
