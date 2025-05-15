@@ -92,7 +92,7 @@ After **15 mutation steps**, it found a solution using **48 multiplications**, b
 | **Automated evaluation**         | Programs are scored purely through machine-executable criteria, avoiding hallucinations. |
 | **[[Meta-prompting]]**               | AlphaEvolve evolves its own instructions to LLMs.                                        |
 | **Parallelized evaluation**      | Distributes computation for speed, using up to 100 compute-hours per program.            |
-| **Multi-objective optimization** | Balances performance, simplicity, robustness, and other metrics.                         |
+| **[[Multi-objective optimization]]** | Balances performance, simplicity, robustness, and other metrics.                         |
 
 ---
 
