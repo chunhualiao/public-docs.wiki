@@ -89,7 +89,7 @@ After **15 mutation steps**, it found a solution using **48 multiplications**, b
 | **Full-code evolution**          | Not just one function, but entire files including loss, optimizer, init, etc.            |
 | **LLM-guided diffs**             | Edits are context-aware and structured, ensuring coherent code changes.                  |
 | **Automated evaluation**         | Programs are scored purely through machine-executable criteria, avoiding hallucinations. |
-| **Meta-prompting**               | AlphaEvolve evolves its own instructions to LLMs.                                        |
+| **[[Meta-prompting]]**               | AlphaEvolve evolves its own instructions to LLMs.                                        |
 | **Parallelized evaluation**      | Distributes computation for speed, using up to 100 compute-hours per program.            |
 | **Multi-objective optimization** | Balances performance, simplicity, robustness, and other metrics.                         |
 
