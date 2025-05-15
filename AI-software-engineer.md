@@ -5,6 +5,8 @@ common challenges , remember issues related to [[CompilerGPT]]. also key steps i
 
 ## Benchmarks and leaderboards
 
+https://liveswebench.ai/
+
 [[SWE-bench]]
 
 https://www.swebench.com/
