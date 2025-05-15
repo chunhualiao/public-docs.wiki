@@ -64,7 +64,7 @@ In each evolutionary cycle:
 
 AlphaEvolve repeats the above process, guided by:
 
-* **Evolutionary principles**: balancing exploitation of good candidates and exploration of new ideas.
+* **Evolutionary principles**: balancing exploitation of good candidates and exploration of new ideas, using [[MAP-Elites]]
 * **Meta prompt evolution**: it can even evolve its own prompt strategies.
 * **Multiple metrics**: optimizing not just performance but also generalizability or interpretability.
 
