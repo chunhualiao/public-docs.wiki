@@ -18,7 +18,7 @@ To explain how **AlphaEvolve** works, let’s walk through a concrete example: *
 
 AlphaEvolve orchestrates a pipeline composed of:
 
-* A **program database** with past versions
+* A **[[program database]]** with past versions
 * A **prompt sampler** that builds detailed prompts for LLMs
 * An **ensemble of LLMs** (e.g., Gemini 2.0 Pro and Flash) that propose modifications
 * An **evaluator pool** that executes and scores the modified programs
