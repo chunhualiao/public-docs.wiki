@@ -86,7 +86,7 @@ After **15 mutation steps**, it found a solution using **48 multiplications**, b
 
 | Innovation                       | Description                                                                              |
 | -------------------------------- | ---------------------------------------------------------------------------------------- |
-| **Full-code evolution**          | Not just one function, but entire files including loss, optimizer, init, etc.            |
+| **Full-code evolution**          | Not just one function, but entire files including loss, optimizer, init, etc.  [MAP-Elites](https://github.com/chunhualiao/public-docs/wiki/MAP-Elites) |
 | **[[Program Database]]**         | Store info. about programs evaluated, guide future explorations                          |
 | **LLM-guided diffs**             | Edits are context-aware and structured, ensuring coherent code changes.                  |
 | **Automated evaluation**         | Programs are scored purely through machine-executable criteria, avoiding hallucinations. |
