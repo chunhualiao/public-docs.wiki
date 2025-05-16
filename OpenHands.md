@@ -9,8 +9,9 @@ https://deepwiki.com/All-Hands-AI/OpenHands
 
 ## Using Ubuntu as the runtime container
 
-docker run -it --rm --pull=always     -e SANDBOX_RUNTIME_CONTAINER_IMAGE=docker.all-hands.dev/all-hands-ai/runtime:0.33-ubuntu     -e LOG_ALL_EVENTS=true     -v /var/run/docker.sock:/var/run/docker.sock     -v ~/.openhands-state:/.openhands-state     -p 3000:3000     --add-host host.docker.internal:host-gateway     --name openhands-app     docker.all-hands.dev/all-hands-ai/openhands:0.38
+docker run -it --rm --pull=always     -e SANDBOX_RUNTIME_CONTAINER_IMAGE=docker.all-hands.dev/all-hands-ai/runtime:0.38-ubuntu     -e LOG_ALL_EVENTS=true     -v /var/run/docker.sock:/var/run/docker.sock     -v ~/.openhands-state:/.openhands-state     -p 3000:3000     --add-host host.docker.internal:host-gateway     --name openhands-app     docker.all-hands.dev/all-hands-ai/openhands:0.38
 
+Note that the version 0.38 of the runtime container must match the version of openhands
 
 
 # Overview
