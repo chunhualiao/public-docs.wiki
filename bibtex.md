@@ -3,6 +3,11 @@ OpenAI's deep research
 
 Question: given a .bib file, how to automatically check if all entries are valid? not halluciated ones?
 
+## prompt
+
+Please verify the following BibTeX entry for accuracy by checking it against authoritative sources (e.g., the publisher’s official website, DOI, Google Scholar, DBLP, or Semantic Scholar). Confirm whether the title, authors, journal/conference name, volume, number, pages, year, and DOI (if present) are correct. If there are any inaccuracies or missing fields, please provide the corrected BibTeX entry.
+
+
 See also [[citation]]
 * find and manage bibtex entries within VS Code: BibTeX Manager Extension
 
