@@ -1,4 +1,9 @@
 [[related work:ai generation]]
+* often having some rough idea/direction, and the approach to use
+* then deep research to survey the landscape
+* next : what to explore for a new paper or research direction?
+
+
 
 For a paper or proposal's related work section
 * how can one evaluate its quality?
