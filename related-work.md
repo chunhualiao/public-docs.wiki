@@ -1,3 +1,5 @@
+[[related work:ai generation]]
+
 For a paper or proposal's related work section
 * how can one evaluate its quality?
 
