@@ -1,5 +1,10 @@
 [[related work]]/[[bibtex]]
 
+status
+* OpenAI's deep research can find good sources
+* But converting the citations to correct bibtex entries need extra work
+   * Gemni can do some work: but the bibtex entries generated are too brief and incomplete and sometimes wrong. 
+
 ## Comparison table
 
 Here's a comparison table of the AI tools mentioned, focusing on features relevant to generating a "Related Work" section with citations and BibTeX entries in LaTeX. Please note that "Yes" often implies the feature is available to some extent, but the depth and quality can vary significantly between tools. "No" means it's generally not a primary or advertised feature.
