@@ -1,3 +1,8 @@
+OpenAI's deep research
+* download as markdown through ChatGPT Exporter
+
+Question: given a .bib file, how to automatically check if all entries are valid? not halluciated ones?
+
 See also [[citation]]
 * find and manage bibtex entries within VS Code: BibTeX Manager Extension
 
