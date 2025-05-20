@@ -1,5 +1,35 @@
 [[related work]]/[[bibtex]]
 
+## Comparison table
+
+Here's a comparison table of the AI tools mentioned, focusing on features relevant to generating a "Related Work" section with citations and BibTeX entries in LaTeX. Please note that "Yes" often implies the feature is available to some extent, but the depth and quality can vary significantly between tools. "No" means it's generally not a primary or advertised feature.
+
+| Feature / Tool         | Related Work Generation (AI Text) | Finds/Suggests Papers (Research) | Generates In-text Citations | Generates BibTeX Entries | LaTeX Export/Integration | Upload PDF/Sources for Context | Plagiarism Check | Free Tier/Trial Available |
+| :--------------------- | :-------------------------------- | :------------------------------- | :-------------------------- | :----------------------- | :----------------------- | :----------------------------- | :--------------- | :----------------------- |
+| **Jenni AI** | Yes (e.g., literature reviews)    | Yes                              | Yes                         | Yes                      | Yes (LaTeX & Word)       | Yes                            | Yes              | Yes                      |
+| **Paperpal** | Yes (AI Writing Assistant)        | Yes                              | Yes                         | Yes                      | Yes (Overleaf extension) | No (Focus on language/editing) | Yes              | Yes                      |
+| **Underleaf** | Yes (Academic Writing Suite)      | Yes (Citation Made Easy)         | Yes                         | Yes (arXiv generator)    | Yes (Overleaf Chrome Ext.) | No (Focus on LaTeX tools)      | No               | Yes                      |
+| **ThesisAI** | Yes (Drafts whole documents)      | Yes (Uploads up to 100 papers)   | Yes                         | Yes                      | Yes (Native LaTeX, Overleaf) | Yes                            | Claims Low Detectability* | Yes                      |
+| **Writefull** | Limited (focus on language)       | No                               | No                          | No                       | Yes (Overleaf integration) | No                             | No               | Yes                      |
+| **Paperguide** | Yes (AI Writer)                   | Yes (AI Search)                  | Yes                         | Yes                      | No (Focus on general export) | Yes                            | Yes              | No                       |
+| **HyperWrite** | Yes (Scholar AI)                  | Yes                              | Yes                         | Yes                      | No (Focus on general text) | No                             | Yes              | Yes                      |
+| **Yomu AI** | Yes (Document Assistant)          | Yes (Citation Assistant)         | Yes                         | Yes                      | No (Focus on general text) | No (Focus on general text)     | Yes              | No                       |
+| **Samwell AI** | Yes (Research Paper Assistance)   | Yes (Access academic libraries)  | Yes                         | Yes                      | No (Focus on general text) | Yes                            | Yes              | Yes                      |
+
+**Important Notes:**
+
+* **"Related Work Generation (AI Text)"**: This feature's depth varies. Some tools might generate full paragraphs, while others provide outlines or sentence completions. The quality and coherence will always require human review and editing.
+* **"Finds/Suggests Papers (Research)"**: This refers to the AI's ability to help you discover relevant literature, often by searching academic databases or its internal knowledge base.
+* **"Generates BibTeX Entries"**: While many tools can generate in-text citations, not all explicitly provide `.bib` file entries directly. Those that do are highly beneficial for LaTeX users.
+* **"LaTeX Export/Integration"**: This is key for your specific use case. Direct integration with Overleaf (like Paperpal and Underleaf) or native LaTeX export (like ThesisAI and Jenni AI) is a significant advantage.
+* **"Upload PDF/Sources for Context"**: This allows the AI to generate content and citations based on your specific body of research, rather than just general knowledge. This is crucial for a relevant "Related Work" section.
+* **"Plagiarism Check"**: While some tools include this, it's always recommended to use dedicated, robust plagiarism checkers before submission.
+* **"Claims Low Detectability*" (ThesisAI)**: This refers to the tool's claim that its generated text is less likely to be flagged by AI detection tools. This is a complex and evolving area, and caution is always advised regarding academic integrity.
+
+This table provides a general overview based on advertised features. For your specific needs, it's highly recommended to try the free tiers or demos of the most promising tools to see how well they perform for your type of research and writing workflow.
+
+## text version
+
 You're looking for an AI-based solution to automate the generation of "Related Work" sections in your LaTeX paper, complete with accurate citations and BibTeX entries. This is a highly sought-after capability in academic writing, and several tools are emerging to address this.
 
 Here's a breakdown of how you can approach finding and utilizing such solutions:
