@@ -1,4 +1,4 @@
-[[related work]]
+[[related work]]/[[bibtex]]
 
 You're looking for an AI-based solution to automate the generation of "Related Work" sections in your LaTeX paper, complete with accurate citations and BibTeX entries. This is a highly sought-after capability in academic writing, and several tools are emerging to address this.
 
