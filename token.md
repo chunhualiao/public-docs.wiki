@@ -1,3 +1,6 @@
+* sageInterface.h 3076 lines ~ 21k tokens  (7 tokens/line)
+* sageBuilder.h 1932 lines ~  14k tokens 
+
 To estimate the number of tokens in C++ header or source files for use with a large language model (LLM) like me, you need to consider how LLMs tokenize code, which differs from simple word or character counts. Tokenization splits input into meaningful units (tokens) like keywords, identifiers, operators, and whitespace. Here's how to approach estimating tokens in C++ files:
 
 ### Steps to Estimate Tokens
