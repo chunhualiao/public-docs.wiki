@@ -20,6 +20,8 @@ for each $i = 1, 2, ..., n$
 * Then it **normalizes** them by dividing by the sum, so they **add up to 1**.
 * This turns any list of numbers into something that looks like a **probability distribution**.
 
+![image](https://github.com/user-attachments/assets/58895d49-6dd9-489c-a3d7-193e4f1f05ab)
+
 ---
 
 ### 📌 Example
