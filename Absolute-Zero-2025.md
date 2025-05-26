@@ -2,6 +2,9 @@ https://github.com/LeapLabTHU/Absolute-Zero-Reasoner
 
 [[verl]]
 
+[[absolute zero 2025:building blocks]]
+
+
 ## How it works
 
 Okay, let's walk through a simplified, conceptual example of how the Absolute Zero Reasoner (AZR) approach might work from scratch, focusing on the core loop and innovations.
