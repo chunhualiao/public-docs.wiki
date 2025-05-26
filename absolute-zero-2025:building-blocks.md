@@ -1,9 +1,6 @@
 [[absolute zero 2025]]
 
-
-
-
-# Key Techniques and Building Blocks Dependency Graph for Absolute Zero Reasoner
+## Key Techniques and Building Blocks Dependency Graph for Absolute Zero Reasoner
 
 Based on my analysis of the repository, here are the key techniques and building blocks with their dependency relationships:
 
