@@ -1,3 +1,6 @@
+Why interesting and important?
+* a promising path to super-human intelligience
+
 Learn by doing example projects [[RL:projects]]
 * [[reinforcement learning:report]]
 * Reinforcement learning with verifiable rewards RLVR
