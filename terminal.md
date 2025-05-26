@@ -1,3 +1,5 @@
+terminal-bench
+
 Warp's **Agent Mode** is specifically designed to autonomously execute tasks and self-correct errors during the process. Here's how it works:
 
 1. **Autonomous Task Execution**  
