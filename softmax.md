@@ -48,9 +48,7 @@ These numbers sum to 1 and indicate relative confidence or preference—e.g., in
 * **Policy networks (in RL)**: The output of the network is passed through softmax to choose an action probabilistically.
 * **Temperature scaling**: In reinforcement learning or generation, softmax can be modified as:
 
-  $$
-  \text{softmax}(z_i / T)
-  $$
+$\text{softmax}(z_i / T)$
 
   where $T$ is a **temperature parameter** that controls exploration:
 
