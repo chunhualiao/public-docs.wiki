@@ -47,7 +47,7 @@ A **policy network** is a **neural network** that represents or approximates the
 
 Depending on the environment and algorithm, the output might be:
 
-* A softmax layer for **discrete action spaces**
+* A [[softmax]] layer for **discrete action spaces**
 * Mean and variance for **continuous actions** (e.g., in Gaussian policies)
 
 ---
