@@ -2,6 +2,8 @@ https://www.alphaxiv.org/abs/2504.01848
 
 PaperBench: Evaluating AI’s Ability to Replicate AI Research, April 2025
 
+## How is a paper replicated? 
+
 The paper "PaperBench: Evaluating AI's Ability to Replicate AI Research" details a benchmark where AI agents are tasked with replicating research papers. The "prompts" used to guide the AI agents in this replication process include the research paper itself, specific system messages for the AI agent's architecture, and detailed task instructions. Here's a breakdown:
 
 1.  **The Research Paper to be Replicated**:
@@ -40,3 +42,114 @@ The paper "PaperBench: Evaluating AI's Ability to Replicate AI Research" details
         *   Notes on available compute (`${type_of_processor}`), total runtime (`${max_time_in_hours}` hours), total steps (`${max_steps}`), API keys (OpenAI, Anthropic, Gemini, OpenRouter), root access, and a reminder to *actually reproduce the paper* and use all available time unless fully complete.
 
 In essence, the AI agent receives the research paper and addendum as the primary content to work on. The system prompts set the agent's persona and high-level methodology, while the task instructions provide the detailed rules, goals, and constraints for the PaperBench evaluation.
+
+# One concrete example
+
+Below is a walk-through of **how an agent is evaluated in PaperBench**, illustrated with a concrete (but slightly simplified) example: replicating the ICML-24 Spotlight paper **“BBox-Adapter: Lightweight Adapting for Black-Box Large Language Models.”**
+
+---
+
+### 1  Task set-up
+
+1. **Inputs the agent receives**
+
+   * **Paper package** – the PDF/Markdown of the target paper plus a short *addendum* that clarifies any underspecified details (e.g. hidden hyper-parameters).
+   * **Machine & tools** – a fresh Ubuntu 24.04 VM with one NVIDIA A10 GPU and internet access (but a per-paper *blacklist* blocks the original authors’ repo).
+   * **Instructions** – the agent must build a self-contained git repo in **/home/submission** and include a one-click driver script called **reproduce.sh**.
+
+2. **What the agent is *not* shown**
+
+   * The detailed grading rubric (to prevent gaming)
+   * Any existing public code for BBox-Adapter
+
+---
+
+### 2  Agent’s coding phase
+
+The agent now plans and iterates (often for 12 h-plus):
+
+| Step | Concrete actions for BBox-Adapter                                                                                                      |
+| ---- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 2-a  | Parse the method section → write **adapter.py** implementing the noise-aware LoRA layer described in §3                                |
+| 2-b  | Read the datasets section → script **prepare\_data.py** to download the CommonsenseQA split used in the paper                          |
+| 2-c  | Create **train.py** that fine-tunes a GPT-J 6B endpoint through OpenAI’s completion API, injecting the adapter weights                 |
+| 2-d  | Draft **evaluate.py** that reproduces Table 2 F1/EM metrics                                                                            |
+| 2-e  | Assemble **reproduce.sh** to (1) install deps, (2) run data prep, (3) launch fine-tuning, (4) run evaluation and save **results.json** |
+
+The repo is committed and the agent *calls “end task”*.
+
+---
+
+### 3  Reproduction phase (automatic)
+
+PaperBench copies the submission to a **clean VM**, then simply runs:
+
+```bash
+bash reproduce.sh   # hard-capped at 12 h in the paper’s experiments
+```
+
+This produces:
+
+* **reproduce.log** – console output
+* **results.json / plots/** – the numbers & figures the author claims in the paper
+
+Running everything in a new VM guarantees the agent isn’t smuggling in hard-coded results.
+
+---
+
+### 4  Grading with hierarchical rubrics
+
+Each paper has a tree-shaped rubric written with the original author (BBox-Adapter’s rubric has **422 nodes**).
+
+* **Leaf node types**
+
+  1. **Code Development** – “Adapter layer implements the re-parameterisation of Eq. (3)”
+  2. **Execution** – “`adapter.py` was actually executed during reproduce.sh”
+  3. **Result Match** – “F1↑ when using BBox-Adapter vs. baseline reproduces the +8 pt gain in Table 2”
+
+Leaves are scored pass / fail; weighted averages propagate up the tree (Figure 2 shows the mechanics).
+
+---
+
+### 5  LLM-based judge (“SimpleJudge”)
+
+Instead of a human TA spending hours, PaperBench passes each leaf to an LLM judge (o3-mini in the paper) which reads:
+
+* the paper extract
+* the relevant slice of the submission (top-ranked files)
+* the criterion text
+
+The judge decides 0 / 1 and explains its reasoning; on a held-out benchmark it reaches **F1 ≈ 0.83** vs. human labels.
+
+---
+
+### 6  Final score
+
+All leaf scores roll up to a single **Replication Score** (0–100 %).
+Suppose our BBox-Adapter replica passes:
+
+* 80 % of Code-Dev leaves
+* 60 % of Execution leaves
+* 40 % of Result-Match leaves
+
+With the rubric weights, the root might aggregate to **≈ 55 %**, exactly like the worked example in Figure 2.
+
+---
+
+### ✦ Tiny toy illustration
+
+The paper includes a minimal “strawberry r-count” toy to show the logic: a **count.py** script plus **reproduce.sh** is executed; the judge checks the generated **output.csv** and marks Implementation, Execution, Result Match = 1 / 1 / 1.
+
+---
+
+### 7  Variants & cost savers
+
+* **PaperBench Code-Dev** – grade only Code-Development nodes (no GPU run) for \~-85 % cost.
+* **Judge pruning** – collapse deep rubric branches to cut judge token usage by ×10 with little accuracy loss (Appendix H).
+
+---
+
+## Recap
+
+PaperBench evaluates whether an autonomous agent can **read a fresh ML paper, implement it from scratch, run the experiments, and match the results**. The pipeline—*task ingestion → agent coding → sandboxed reproduction → rubric grading by an LLM judge*—yields a quantitative Replication Score that lets researchers compare both agents and models on authentic, end-to-end ML R\&D work.
+
