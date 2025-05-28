@@ -1,5 +1,6 @@
-PaperBench: Evaluating AI’s Ability to Replicate AI Research, April 2025
+https://www.alphaxiv.org/abs/2504.01848
 
+PaperBench: Evaluating AI’s Ability to Replicate AI Research, April 2025
 
 The paper "PaperBench: Evaluating AI's Ability to Replicate AI Research" details a benchmark where AI agents are tasked with replicating research papers. The "prompts" used to guide the AI agents in this replication process include the research paper itself, specific system messages for the AI agent's architecture, and detailed task instructions. Here's a breakdown:
 
