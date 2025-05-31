@@ -16,3 +16,21 @@ npm install -g @anthropic-ai/claude-code
 
 ### Write code › screenshot result › iterate
 > Implement `[mock.png]`. Then screenshot it with Puppeteer and iterate till it looks like the mock.
+
+## Give Claude more context
+
+Auto-add common bash commands, files, and style conventions to every session:
+
+- `/<enterprise root>/CLAUDE.md`  
+  *Shared across all projects*
+
+- `~/.claude/CLAUDE.md`  
+  *Shared across all projects*
+
+- `project-root/`  
+  - `CLAUDE.md`  
+    *Checked in*  
+  - `CLAUDE.local.md`  
+    *Not checked in*
+
+(Shortcut: type `#`)
