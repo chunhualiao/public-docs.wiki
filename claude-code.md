@@ -1,3 +1,5 @@
+https://www.youtube.com/watch?v=6eBSHbLKuN0
+
 npm install -g @anthropic-ai/claude-code
 
 ## Common workflows
