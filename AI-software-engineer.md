@@ -1,3 +1,4 @@
+[[claude code]]
 
 ![image](https://github.com/user-attachments/assets/c096b0c1-2d02-48d1-a9bd-9a310516d86a)
 
