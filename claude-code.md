@@ -2,6 +2,21 @@ https://www.youtube.com/watch?v=6eBSHbLKuN0
 
 npm install -g @anthropic-ai/claude-code
 
+
+```
+Tips for getting started:
+
+ 1. Run /init to create a CLAUDE.md file with instructions for Claude
+ 2. Use Claude to help with file analysis, editing, bash commands and git
+ 3. Be as specific as you would with another engineer for the best results
+ 4. ✔ Run /terminal-setup to set up terminal integration
+
+ ※ Tip: Start with small features or bug fixes, tell Claude to propose a plan, and verify its suggested 
+ edits
+
+```
+
+
 ## Common workflows
 
 ### Explore › plan › confirm › code › commit
