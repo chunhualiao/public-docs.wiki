@@ -1,5 +1,10 @@
 [[GraphML]]
 
+## Layout
+
+The graphs are openned with default layout, that may not be idea
+* for call graphs: menu Layout -> Tree -> Directed
+
 ### **yEd Graph Editor Overview**
 
 **yEd** is a powerful and versatile graph editor developed by **yWorks**, a German software company specializing in graph visualization and layout technologies. It is widely used for creating, editing, and visualizing diagrams, flowcharts, network graphs, and other graph-based structures.
