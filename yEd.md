@@ -3,7 +3,9 @@
 ## Layout
 
 The graphs are openned with default layout, that may not be idea
-* for call graphs: menu Layout -> Tree -> Directed
+* for call graphs: 
+   * menu Layout -> Tree -> Directed
+   * layout -> Hierarchical
 
 ### **yEd Graph Editor Overview**
 
