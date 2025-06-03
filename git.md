@@ -1,5 +1,5 @@
 
-
+[[remove remote branches identical to master]]
 
 ## checkout a branch tracking a tagged version
 
