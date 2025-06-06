@@ -1,3 +1,5 @@
+https://github.com/cline/cline/blob/main/docs/features/slash-commands/workflows.mdx
+
 Questions: https://deepwiki.com/cline/cline
 * [[cline and pdf]]
 * [[cline vs windsurf]]
