@@ -14,7 +14,7 @@ Questions: https://deepwiki.com/cline/cline
 * [[cline:proposal]]
 * [[cline:latex]], [[cline:rules:latex paper example 1]]
 * [[cline:paper and code repos]]
-
+* [[.clineignore]]  control which files and directories Cline should ignore when analyzing your codebase.
 ## clinerules
 
 ```
