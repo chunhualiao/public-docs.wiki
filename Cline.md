@@ -16,6 +16,7 @@ Questions: https://deepwiki.com/cline/cline
 * [[cline:paper and code repos]]
 * [[.clineignore]]  control which files and directories Cline should ignore when analyzing your codebase.
 * [[cline:workflow]]
+* [[cline:memory bank]]
 
 ## clinerules
 
