@@ -6,6 +6,12 @@ Agent = Perception + Decision-making (Planning) + Action/Tools + Memory +  Goal-
 
 https://www.anthropic.com/engineering/built-multi-agent-research-system
 
+## each agent
+
+needs an objective, an output format, guidance on the tools andsources to use, and clear task boundaries
+* access to memory
+* access to tools
+
 ## Browser
 
 OpenAI : Operator
