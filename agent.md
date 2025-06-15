@@ -5,8 +5,9 @@ Agent = Perception + Decision-making (Planning) + Action/Tools + Memory +  Goal-
 * OpenAI Operator , [[CodeAct]], [[OpenHands]]
 
 https://www.anthropic.com/engineering/built-multi-agent-research-system
+* related code release: https://github.com/anthropics/anthropic-cookbook/tree/main/patterns/agents
 
-## each agent
+## Each agent
 
 needs an objective, an output format, guidance on the tools andsources to use, and clear task boundaries
 * access to memory
