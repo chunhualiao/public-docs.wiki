@@ -12,6 +12,12 @@ needs an objective, an output format, guidance on the tools andsources to use, a
 * access to memory
 * access to tools
 
+## Tools
+
+We gave our agentsexplicit heuristics: for example, examine all available tools first, match toolusage to user intent, search the web for broad external exploration, or prefer specialized tools over generic ones.
+
+[[MCP]]
+
 ## Browser
 
 OpenAI : Operator
