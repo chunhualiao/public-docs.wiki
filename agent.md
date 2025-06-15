@@ -12,6 +12,13 @@ needs an objective, an output format, guidance on the tools andsources to use, a
 * access to memory
 * access to tools
 
+## Self Prompt Improvement
+
+the Claude 4 models can be excellent prompt engineers. When given a prompt and a failure mode, they are able to diagnose why the agent is failing and suggest improvements. 
+
+We even created a tool-testing agent—when given a flawed MCP tool, it attempts to use the tool and then rewrites the tool description to avoid failures. By testing the tool dozens of times, this agent found key nuances and bugs. This process for improving tool ergonomics resulted in a 40% decrease in task completion time for future agents using the new description, because theywere able to avoid most mistakes.
+
+
 ## Tools
 
 We gave our agentsexplicit heuristics: for example, examine all available tools first, match toolusage to user intent, search the web for broad external exploration, or prefer specialized tools over generic ones.
