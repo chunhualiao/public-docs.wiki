@@ -1,3 +1,8 @@
+[[knowledge tree]] too much to learn. We may use another approach: instead of requiring each person to proactively learning all things up front, we use AI to build a helicopter-advisor who can oversee the current situation of a person, and consider his/her past, future goals, to give timely and contextual aware advices for decision making or alerts, with rich background knowledge to back up such decisions or alerts. 
+
+Are there efforts of building such AI life advisor?
+
+
 Below is a **survey of real‐world attempts** to build the kind of “helicopter‑advisor” you describe—an always‑on, context‑aware AI that learns your history, tracks your goals, and intervenes with timely, evidence‑backed guidance.  I group the activity into five overlapping waves and highlight representative projects, research findings, and open challenges.
 
 ---
