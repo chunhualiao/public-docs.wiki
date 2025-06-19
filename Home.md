@@ -17,6 +17,8 @@ value
 * Automation
 
 
+[[life copilot]]
+
 autonomous [[agent]]s
 
 
