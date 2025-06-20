@@ -1,0 +1,1 @@
+quadruples include time (subject, relation, object, timestamp).
