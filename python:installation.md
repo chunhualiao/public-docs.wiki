@@ -4,7 +4,7 @@ The Python installation path `/Library/Frameworks/Python.framework/Versions/3.12
 
 Here's how the different installation paths differ:
 
-## `/Library/Frameworks/Python.framework/` (Your current installation)
+## `/Library/Frameworks/Python.framework/` 
 - **Source**: Official Python installer from python.org
 - **Type**: Framework installation (macOS-specific packaging)
 - **Location**: System-wide installation in `/Library/Frameworks/`
