@@ -1,3 +1,6 @@
+another one
+* npm stands for Node Package Manager. It’s the default package manager for Node.js, used to install, share, and manage JavaScript libraries and tools.
+
 | Feature / Tool        | `uvx`                             | `conda`                          | `pipx`                            | `nix`                              | `docker`                          |
 |-----------------------|-----------------------------------|----------------------------------|-----------------------------------|------------------------------------|----------------------------------|
 | **Main Use Case**     | Run open-source AI tools easily   | Manage Python/data science envs  | Run isolated Python CLI tools     | Reproducible system environments   | Isolated app containers          |
