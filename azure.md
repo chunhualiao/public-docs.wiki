@@ -1,0 +1,1 @@
+Standard B2s (2 vcpus, 4 GiB memory)
