@@ -29,7 +29,11 @@ Here are **top GPU cloud providers** that best support your setup:
 
 ---
 
-## 🥈 **RunPod.io (Secure Cloud mode)**
+## 🥈 **[[RunPod.io]] (Secure Cloud mode)**
+
+my verdict
+* bad: too stripped-down containers: no vim, no package management
+* cannot use vS code + Cline with ssh remote easily
 
 **Containerized but SSH-enabled when using “Secure Cloud” (not Community Cloud)**
 
