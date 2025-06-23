@@ -1,3 +1,5 @@
+https://huggingface.co/spaces/liaoch/mermaid-rendering
+
 sometimes I just want to render them myself
 
 ```
