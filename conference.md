@@ -33,6 +33,7 @@ ACL: The Association for Computational Linguistics is the premier international 
 | 19   | **16 Oct 📅 2024**        | AAMAS           | Autonomous Agents & MAS        | A            | Multi-agent systems, game theory, auctions      |
 | 20   | **15 Nov 📅 2024**        | CVPR            | Computer Vision & Pattern Rec. | A\*          | Highest-impact vision venue (h-index > 600)     |
 
+*Reputation labels follow the CORE 2024/Google-Scholar consensus: A* = flagship/elite, A = top-tier.
 
 ## Top 5 Academic Conferences in AI and Machine Learning
 
