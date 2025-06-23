@@ -15,9 +15,9 @@ ACL: The Association for Computational Linguistics is the premier international 
 
 | Conference | Submission Deadline | Notification Date | Conference Dates     |
 |------------|---------------------|-------------------|----------------------|
-| NeurIPS    | May 24, 2024        | Sep 5, 2024       | Dec 2–6, 2024        |
 | ICML       | Jan 27, 2024        | Apr 15, 2024      | Jul 7–12, 2024       |
 | IJCAI      | Feb 23, 2024        | Apr 25, 2024      | Jul 19–25, 2024      |
+| NeurIPS    | May 24, 2024        | Sep 5, 2024       | Dec 2–6, 2024        |
 | AAAI       | Aug 7, 2024         | Nov 4, 2024       | Feb 25–Mar 4, 2025   |
 | CVPR       | Nov 16, 2023        | Feb 15, 2024      | Jun 16–20, 2024      |
 
