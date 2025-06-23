@@ -8,6 +8,31 @@ ACL: The Association for Computational Linguistics is the premier international 
 * Computational Linguistics (CL)
 * Natural Language Processing (NLP) 
 
+## Top 20
+
+| Ord. | Usual Full-paper Deadline | Venue (Acronym) | Core Focus                     | Reputation\* | One-line summary                                |
+| ---- | ------------------------- | --------------- | ------------------------------ | ------------ | ----------------------------------------------- |
+| 1    | **23 Jan 2025**           | SIGIR           | Information Retrieval          | A\*          | Oldest IR venue; rigorous empirical benchmarks  |
+| 2    | **30 Jan 2025**           | ICML            | General Machine Learning       | A\*          | Flagship ML theory & practice                   |
+| 3    | **31 Jan 2025**           | RSS             | Robotics Science & Systems     | A            | Elite single-track robotics science             |
+| 4    | **10 Feb 2025**           | UAI             | Uncertainty in AI              | A            | Probabilistic models & causality                |
+| 5    | **10 Feb 2025**           | KDD             | Data Mining & Applied ML       | A\*          | Premier data-science/business analytics venue   |
+| 6    | **11 Feb 2025**           | IJCAI           | General AI                     | A\*          | Global AI society’s annual congress             |
+| 7    | **15 Feb 2025**           | ACL             | Natural-Language Processing    | A\*          | Largest NLP research gathering                  |
+| 8    | **01 Mar 2025**           | IROS            | Intelligent Robots & Systems   | A            | Systems-oriented robotics showcase              |
+| 9    | **07 Mar 2025**           | ICCV            | Computer Vision                | A\*          | Alternate-year CV flagship (with CVPR)          |
+| 10   | **≈ Late Apr 2025** (TBA) | CoRL            | Robot Learning                 | A            | ML ⇄ Robotics intersection; single-track        |
+| 11   | **15 May 2025**           | NeurIPS         | Neural Information Proc. Sys.  | A\*          | Largest ML/AI conference (\~13 k attendees)     |
+| 12   | **19 May 2025**           | EMNLP           | Empirical Methods in NLP       | A\*          | Applied NLP & LLM evaluation venue              |
+| 13   | **01 Aug 2025**           | AAAI            | General AI                     | A\*          | U.S. AI society flagship (since 1980)           |
+| 14   | **15 Sep 📅 2024**        | ICRA            | Robotics & Automation          | A            | IEEE’s core robotics engineering conf.          |
+| 15   | **16 Sep 📅 2024**        | COLING          | Computational Linguistics      | A            | Long-standing NLP theory & resources            |
+| 16   | **01 Oct 📅 2024**        | ICLR            | Representation Learning        | A\*          | OpenReview pioneer; cutting-edge deep-rep-learn |
+| 17   | **10 Oct 📅 2024**        | AISTATS         | AI & Statistics                | A            | Medium-size venue bridging stats & ML           |
+| 18   | **15 Oct 📅 2024**        | NAACL           | North-Am. NLP                  | A\*          | Regional ACL flagship for the Americas          |
+| 19   | **16 Oct 📅 2024**        | AAMAS           | Autonomous Agents & MAS        | A            | Multi-agent systems, game theory, auctions      |
+| 20   | **15 Nov 📅 2024**        | CVPR            | Computer Vision & Pattern Rec. | A\*          | Highest-impact vision venue (h-index > 600)     |
+
 
 ## Top 5 Academic Conferences in AI and Machine Learning
 
