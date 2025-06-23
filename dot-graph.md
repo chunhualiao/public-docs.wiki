@@ -1,7 +1,7 @@
 Here are some popular GUI applications for creating and visualizing DOT graphs:
 
 **Desktop Applications:**
-- **ZGRViewer** - Zoomable, large-graph viewer written in Java; smooth fisheye navigation
+- **[[ZGRViewer]]** - Zoomable, large-graph viewer written in Java; smooth fisheye navigation
 - **xdot** - A lightweight, interactive DOT graph viewer written in Python. It allows zooming, panning, and basic editing
 - **Gephi** - A powerful network analysis and visualization platform that can import DOT files and provides extensive layout and styling options
 - **Cytoscape** - Originally designed for biological networks but works well for general graph visualization with DOT import support
