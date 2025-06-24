@@ -1,3 +1,5 @@
+What are choices to develop interactive graphic interface to visualize large scale graphs using Python?  should one use web or python native GUI choices? why?
+
 For visualizing large-scale graphs in Python, you have several compelling options across both native GUI and web-based approaches. Here's a breakdown of the main choices:
 
 ## Web-Based Solutions (Recommended for Large Graphs)
