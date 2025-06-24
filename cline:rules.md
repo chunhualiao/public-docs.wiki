@@ -67,3 +67,58 @@ If your `.clinerules` references other projects:
 ---
 
 The `.clinerules` file essentially acts as a specialized instruction set that tailors Cline's capabilities to your specific project type and needs, ensuring that its assistance is contextually appropriate and aligned with your project's requirements.
+
+## How to check if they are used?
+
+
+You're asking how to verify that Cline actually loads and uses your `.clinerules` file. Based on the codebase, there are several ways to confirm this.
+
+## Direct Verification Methods
+
+### 1. Check the Rules Toggle UI
+The most straightforward way is through Cline's built-in rules management interface. [1](#1-0)  When you open this modal, it refreshes all rules and displays their current toggle states. If your `.clinerules` file is being detected, it will appear in the local rules list.
+
+### 2. Look for Console Output
+Cline logs errors when it fails to read rules files. [2](#1-1)  If you don't see error messages like "Failed to read .clinerules file", that's a good sign the file is being processed.
+
+### 3. Check the AI Context
+When rules are successfully loaded, they get formatted and included in the AI model's context. [3](#1-2)  The system adds a header like "# .clinerules" followed by your rule content to the AI's instructions.
+
+## How Rules Flow Through the System
+
+The loading process follows this path:
+
+1. **Context Loading**: During task execution, `loadContext` is called [4](#1-3) 
+
+2. **Rule Processing**: The `getLocalClineRules` function reads your file [5](#1-4) 
+
+3. **Toggle Check**: The system verifies the rule file is enabled in toggles [6](#1-5) 
+
+4. **Content Formatting**: If enabled, the content gets formatted for the AI [7](#1-6) 
+
+5. **AI Integration**: The formatted rules are added to the system prompt [8](#1-7) 
+
+## Practical Testing Steps
+
+1. **Open the Rules Modal**: Click the law icon in Cline's interface to open the rules management modal
+2. **Verify File Detection**: Your `.clinerules` file should appear in the "Local Rules" section
+3. **Check Toggle State**: Ensure the toggle next to your file is enabled (not grayed out)
+4. **Test Rule Behavior**: Ask Cline to do something that should trigger your specific rules and observe if it follows them
+
+## Troubleshooting
+
+If your rules aren't appearing:
+- Ensure the file is named exactly `.clinerules` (not `.clinerules.txt` or similar)
+- Verify it's in your project root directory
+- Check that the file isn't empty after trimming whitespace
+- Try refreshing the rules by reopening the rules modal
+
+The toggle system [9](#1-8)  automatically synchronizes with your file system, so any changes should be reflected when you refresh the interface.
+
+## Notes
+
+The rules system supports both file and directory formats for `.clinerules`, but most users should use a simple text file. The system also maintains separate toggles for global vs local rules, stored in VS Code's workspace state for persistence across sessions.
+
+Wiki pages you might want to explore:
+- [State Management and Persistence (cline/cline)](/wiki/cline/cline#2.4)
+- [Message Parsing and Tool Execution (cline/cline)](/wiki/cline/cline#3.4)
