@@ -1,3 +1,8 @@
+where to deploy your web apps?
+* hugging face spaces
+* youware
+* what else
+
 Gunicorn (Green Unicorn) is a **Python WSGI HTTP Server for UNIX**.
 
 In simpler terms, it's a piece of software that acts as an intermediary between your Python web application (like the Flask app we have) and the web server (like Nginx, or in our Docker case, directly serving HTTP requests).
