@@ -17,3 +17,7 @@ The Sugiyama algorithm consists of multiple steps:
 This layout is commonly used in tools like Graphviz (`dot` layout), ZGRViewer (which visualizes graphs in formats like GraphML or GML), and others where directional hierarchy is important.
 
 If you're getting good results in ZGRViewer, it's almost certainly using this type of layout under the hood.
+
+## Tuplip
+
+* Layout -> Hierarchical -> Sugiyama  (closest)
