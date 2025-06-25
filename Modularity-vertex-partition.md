@@ -1,3 +1,5 @@
+[[graph]]
+
 **Modularity Vertex Partition** is a concept commonly encountered in **network science** or **graph theory**, especially in the context of **community detection**. Here's a breakdown of what it is and where it's used:
 
 ---
