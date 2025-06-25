@@ -27,6 +27,6 @@ Here are some popular GUI applications for creating and visualizing DOT graphs:
 
 **Specialized Tools:**
 - **GraphInsight** - Commercial tool focused on large graph analysis
-- **Tulip** - Open-source graph visualization framework with DOT support
+- **Tulip** - Open-source graph visualization framework with DOT support, import dot file using GraphViz
 
 For most users, **xdot** is a great starting point since it's free, lightweight, and specifically designed for DOT files. **Gephi** is excellent if you need more advanced network analysis features.
