@@ -2,6 +2,8 @@
 
 ## ZGRViewer
 
+[[Sugiyama layout]]
+
 ZGRViewer typically uses **Sugiyama-style layered layout**, also known as **hierarchical layout** or **layered graph drawing**. This layout is especially well-suited for:
 
 * **Directed graphs**, such as ASTs and package dependency graphs.
