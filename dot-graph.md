@@ -13,7 +13,7 @@ Here are some popular GUI applications for creating and visualizing DOT graphs:
 - **Graphviz GUI wrappers** like **GVEdit** (comes with some Graphviz distributions) and **DotEditor**
 - KGraphViewer Polished KDE/Qt viewer: tabs, bird-eye view, auto-reload on file change
 - DotEditor WYSIWYG editor that also shows the raw DOT side-by-side
-
+- Tulip: Import from GraphViz 
 
 **Web-based Tools:**
 - **Viz.js online editors** - Browser-based DOT editors that render graphs in real-time
