@@ -8,6 +8,15 @@ Here's why:
 - **Dependence** = the state or condition of being dependent
 - **Dependency** = something that is depended upon (the actual thing being relied on)
 
+
+
+Phrase | Correctness | Reason
+-- | -- | --
+Package dependency graph | Correct | "Dependency" is the countable noun for the things being graphed. This is the standard, idiomatic term in software engineering.
+Package dependence graph | Incorrect/Awkward | "Dependence" is the abstract state of relying on something. It's not precise and sounds unnatural in this context.
+
+
+
 ## In Software Context
 In package management, we're specifically referring to:
 - The **dependencies** (the actual packages that are required)
