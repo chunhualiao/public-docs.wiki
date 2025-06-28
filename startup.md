@@ -1,3 +1,5 @@
+https://www.meetup.com/
+
 Hackathons
 * https://devpost.com/
 * https://hackathons.hackclub.com/list-of-hackathons-in-the-bay-area
