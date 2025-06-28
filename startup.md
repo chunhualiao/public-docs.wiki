@@ -1,6 +1,8 @@
 social networks
 * Berkeley Agentic AI Summit: https://rdi.berkeley.edu/events/agentic-ai-summit
-* Startup Grind Global (29-30 Apr, Redwood City) ([gogrow.dev](https://www.gogrow.dev/blog/major-tech-and-startup-events-in-the-us-and-canada-for-2025)) 
 * Plug & Play June Summit (Sunnyvale) ([plugandplaytechcenter.com](https://www.plugandplaytechcenter.com/events/silicon-valley-june-summit-2025?utm_source=chatgpt.com)) 
 * Step San Francisco AI & Tech Festival (20-21 Aug) ([sf.stepconference.com](https://sf.stepconference.com/))
 * Startup Grind Silicon Valley chapter event – usually a Thursday evening fireside in Palo Alto/RWC. ([startupgrind.com](https://www.startupgrind.com/silicon-valley-san-francisco-bay-area/))
+
+???
+* Startup Grind Global (29-30 Apr, Redwood City) ([gogrow.dev](https://www.gogrow.dev/blog/major-tech-and-startup-events-in-the-us-and-canada-for-2025)) 
