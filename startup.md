@@ -1,5 +1,8 @@
 Hackathons
+* https://devpost.com/
 * https://hackathons.hackclub.com/list-of-hackathons-in-the-bay-area
+
+https://www.leangap.org/  turns ambitious teenagers into startup founders.
 
 social networks
 * Berkeley Agentic AI Summit: https://rdi.berkeley.edu/events/agentic-ai-summit
