@@ -6,6 +6,9 @@ StartupSchool.org Finish Founder Profile；
 * Subscribe to YC Newsletter。
 
 
+ASES is differentiated by our focus on global entrepreneurship, our tight-knit alumni network, and our vibrant on-campus community. 
+* https://ases.stanford.edu/ ASES (Affiliated Stanford Entrepreneurial Students) was founded at Stanford University in 1989 with the goal of connecting student entrepreneurs all over the world.
+
 AI Startup School 2026
 
 
