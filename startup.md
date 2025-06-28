@@ -1,3 +1,6 @@
+Hackathons
+* https://hackathons.hackclub.com/list-of-hackathons-in-the-bay-area
+
 social networks
 * Berkeley Agentic AI Summit: https://rdi.berkeley.edu/events/agentic-ai-summit
 * Plug & Play June Summit (Sunnyvale) ([plugandplaytechcenter.com](https://www.plugandplaytechcenter.com/events/silicon-valley-june-summit-2025?utm_source=chatgpt.com)) 
