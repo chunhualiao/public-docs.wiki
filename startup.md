@@ -1,5 +1,13 @@
 https://www.meetup.com/
 
+StartupSchool.org Finish Founder Profile；
+* Subscribe to YC Newsletter。
+
+
+AI Startup School 2026
+
+
+
 Hackathons
 * https://devpost.com/
 * https://hackathons.hackclub.com/list-of-hackathons-in-the-bay-area
