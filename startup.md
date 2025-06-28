@@ -12,6 +12,8 @@ ASES is differentiated by our focus on global entrepreneurship, our tight-knit a
 AI Startup School 2026
 
 
+STVP: Stanford Technology Ventures Program
+* https://stvp.stanford.edu/events/
 
 Hackathons
 * https://devpost.com/
