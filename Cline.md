@@ -13,6 +13,7 @@ Questions: https://deepwiki.com/cline/cline
 ## overview
 
 [[cline:rules]]
+* [[cline:python project]]
 * [[cline:proposal]]
 * [[cline:latex]], [[cline:rules:latex paper example 1]]
 * [[cline:paper and code repos]]
