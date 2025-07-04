@@ -111,6 +111,9 @@ project-root/
 - Use structured logging for complex applications
 - Generate a html report with timestamp in filename
 - The html report should contain detailed info. enough to investigate or debug the program
+- JSON isn’t my favorite—it’s too rigid, lacks native comment support, and needs lots of escaping for special characters. 
+- Wherever possible, let’s switch our outputs to YAML instead. 
+- In generated HTML report, render the details in YAML format too, so we avoid those long, hard-to-read lines full of “\n” escapes.
 
 ## Dependency Management
 - Pin exact versions in requirements.txt for reproducible builds
