@@ -11,7 +11,6 @@
 - Document Python version requirements in README.md and setup.py
 
 ## Code Quality Standards
-- Follow PEP 8 style guidelines
 - Use type hints for all function signatures and class attributes
 - Maximum line length: 88 characters (Black formatter standard)
 - Use meaningful variable and function names
@@ -65,23 +64,14 @@ project-root/
 - Run full test suite: `python -m pytest tests/`
 - Ensure all existing tests still pass (regression testing)
 
-### 3. Code Quality Checks
-- Run linting tools before committing:
-  - `flake8` for style and error checking
-  - `black` for code formatting
-  - `isort` for import sorting
-  - `mypy` for type checking
-- Fix all linting issues before proceeding
-- Use pre-commit hooks to automate quality checks
-
-### 4. Documentation
+### Documentation
 - Update docstrings for modified functions/classes
 - Add inline comments explaining complex logic or business rules
 - Update README.md with new features in appropriate sections
 - Update CHANGELOG.md with version changes
 - Update API documentation if public interfaces change
 
-### 5. Version Control
+### Version Control
 - Create feature branches for new work: `git checkout -b feature/description`
 - Make atomic commits with descriptive messages following conventional commits:
   - `feat: add new feature description`
@@ -97,7 +87,7 @@ project-root/
 - Create custom exceptions for domain-specific errors
 - Always log errors with appropriate context
 - Use try-except blocks judiciously (don't catch and ignore)
-- Validate inputs at function boundaries
+- Validate inputs at function boundaries 
 
 ## Performance Considerations
 - Profile code before optimizing (use cProfile or line_profiler)
@@ -119,6 +109,8 @@ project-root/
 - Include contextual information in log messages
 - Configure logging in main entry points
 - Use structured logging for complex applications
+- Generate a html report with timestamp in filename
+- The html report should contain detailed info. enough to investigate or debug the program
 
 ## Dependency Management
 - Pin exact versions in requirements.txt for reproducible builds
