@@ -28,7 +28,7 @@ For any feature request or bug fix, use the following refactor-then-test-driven 
 - Separate concerns into appropriate modules with clear interfaces
 
 Try to follow the following Project Structure Standards during refactoring:
-```
+
 project-root/
 ├── src/package_name/          # Main package code
 │   ├── __init__.py
@@ -49,7 +49,7 @@ project-root/
 ├── .gitignore                # Git ignore rules
 ├── README.md                 # Project documentation
 └── CHANGELOG.md              # Version history
-```
+
 
 ### 2. Test-Driven Development
 - Create unit tests in `tests/` directory before implementing changes
