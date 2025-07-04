@@ -135,4 +135,9 @@ project-root/
 - Test on different operating systems if cross-platform support is needed
 - Automate dependency security scanning
 - Generate and publish code coverage reports
+
+## User experiences
+- create a makefile, and easy to memorize targets, used to trigger command lines in @/README.md   
+- Users can just type make target_x to avoid typing lots of words and options.
+
 ```
