@@ -1,3 +1,33 @@
+Below is the latest asset-mix Vanguard reports for each “through-retirement” Target-Date fund whose label spans 2030 – 2060.
+All figures are **percent of total assets** and come from each fund’s January 31 2025 Summary Prospectus, which shows the allocation “as of September 30 2024.”  Totals may not sum to exactly 100 because of rounding and cash-equivalents under 1 %.
+
+| Fund (Ticker)                  | U.S. Stocks | Intl. Stocks | U.S. Bonds | Intl. Bonds | Eq-total   | Bond-total |                               |
+| ------------------------------ | ----------- | ------------ | ---------- | ----------- | ---------- | ---------- | ----------------------------- |
+| Target Retirement 2030 (VTHRX) | 36.7 %      | 24.8 %       | 26.6 %     | 11.3 %      | **61.5 %** | **37.9 %** | ([personal1.vanguard.com][1]) |
+| Target Retirement 2035 (VTTHX) | 41.4        | 27.6         | 21.3       | 9.1         | **69.0**   | **30.4**   | ([personal.vanguard.com][2])  |
+| Target Retirement 2040 (VFORX) | 46.3        | 30.2         | 16.0       | 6.9         | **76.5**   | **22.9**   | ([personal.vanguard.com][3])  |
+| Target Retirement 2045 (VTIVX) | 50.3        | 33.2         | 10.9       | 4.8         | **83.5**   | **15.7**   | ([personal1.vanguard.com][4]) |
+| Target Retirement 2050 (VFIFX) | 53.5        | 36.2         | 6.6        | 3.0         | **89.7**   | **9.6**    | ([personal1.vanguard.com][5]) |
+| Target Retirement 2055 (VFFVX) | 53.5        | 36.1         | 6.7        | 3.0         | **89.6**   | **9.7**    | ([personal1.vanguard.com][6]) |
+| Target Retirement 2060 (VTTSX) | 53.4        | 36.2         | 6.6        | 3.0         | **89.6**   | **9.6**    | ([personal1.vanguard.com][7]) |
+
+### How to read the table
+
+* **Stocks vs. Bonds:** 2030 is already near the “landing zone,” so equities have dropped to \~60 %. Each five-year step further out adds \~7–8 percentage points to stocks until the glide path tops out just under 90 %.
+* **U.S. vs. International split:** Vanguard keeps a **60 / 40** split inside equities (and a roughly 70 / 30 split inside bonds). That’s why the U.S./international columns rise in lock-step.
+* **Flat plateau at 2050–2060:** Once you’re 30 + years from the target date, the funds all share the same 90 / 10 mix; only after 2045 will they start de-risking.
+
+> **Tip:** If you want a little more (or less) risk than the “standard” glide path, you can simply pick a fund five years later (or earlier) than your expected retirement year; that moves the equity weight by roughly one notch without sacrificing the automatic rebalancing convenience.
+
+[1]: https://personal1.vanguard.com/pub/Pdf/sp695.pdf "Vanguard Target Retirement 2030 Fund"
+[2]: https://personal.vanguard.com/pub/Pdf/sp305.pdf?2210177789= "Vanguard Target Retirement 2035 Fund"
+[3]: https://personal.vanguard.com/pub/Pdf/sp696.pdf?2210177848= "Vanguard Target Retirement 2040 Fund"
+[4]: https://personal1.vanguard.com/pub/Pdf/sp306.pdf "Vanguard Target Retirement 2045 Fund"
+[5]: https://personal1.vanguard.com/pub/Pdf/sp699.pdf?2210204624= "Vanguard Target Retirement 2050 Fund"
+[6]: https://personal1.vanguard.com/pub/Pdf/sp1487.pdf?2210204687= "Vanguard Target Retirement 2055 Fund"
+[7]: https://personal1.vanguard.com/pub/Pdf/sp1691.pdf?2210204617= "Vanguard Target Retirement 2060 Fund"
+
+
 ### How one “2040” fund can still work for many people
 
 | What’s really happening                                                                                                                                                                                                                                                                                               | Why it helps cover different risk profiles                                                                                                                                   |
