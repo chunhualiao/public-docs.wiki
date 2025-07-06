@@ -27,7 +27,7 @@ This is contrasted with *Constant Absolute Risk Aversion (CARA)*, where an inves
 
 ### The Mathematical Formula for CRRA Utility
 
-The most common mathematical representation of a CRRA utility function is the **power utility function**:
+The most common mathematical representation of a CRRA utility function is the **[[power utility function]]**:
 
 $$U(W) = \frac{W^{1-\gamma}}{1-\gamma}$$
 
