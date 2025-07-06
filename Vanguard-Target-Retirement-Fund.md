@@ -1,3 +1,5 @@
+[[Constant Relative Risk Aversion]]
+
 Below is the latest asset-mix Vanguard reports for each “through-retirement” Target-Date fund whose label spans 2030 – 2060.
 All figures are **percent of total assets** and come from each fund’s January 31 2025 Summary Prospectus, which shows the allocation “as of September 30 2024.”  Totals may not sum to exactly 100 because of rounding and cash-equivalents under 1 %.
 
