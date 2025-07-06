@@ -18,5 +18,6 @@ The coefficient $\gamma$ determines an investor's level of risk aversion:
 Vanguard, in its models, assumes a hypothetical average investor with a specific, proprietary $\gamma$ value that it believes best represents its target client base.
 <img width="1245" alt="Screenshot 2025-07-05 at 10 15 39 PM" src="https://github.com/user-attachments/assets/acb4c59f-d93a-4107-a62d-242e7e940868" />
 
+![image](https://github.com/user-attachments/assets/eae63779-b7f6-448c-b501-3a7194a3d63a)
 
 
