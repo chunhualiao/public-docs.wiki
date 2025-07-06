@@ -1,3 +1,5 @@
+[[power utility function]]
+
 Excellent question. You're now diving into the core economic theory that underpins Vanguard's entire approach to long-term, multi-asset investing.
 
 The **Constant Relative Risk Aversion (CRRA)** utility function is a foundational concept from economics that Vanguard uses in its **Vanguard Life-Cycle Investing Model (VLCM)** to determine the optimal asset allocation, or "glide path," for its Target-Date Funds.
