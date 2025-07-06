@@ -16,3 +16,7 @@ The coefficient $\gamma$ determines an investor's level of risk aversion:
 * A **higher $\gamma$ means higher risk aversion**. An investor with $\gamma=5$ is much more conservative than an investor with $\gamma=2$.
 
 Vanguard, in its models, assumes a hypothetical average investor with a specific, proprietary $\gamma$ value that it believes best represents its target client base.
+<img width="1245" alt="Screenshot 2025-07-05 at 10 15 39 PM" src="https://github.com/user-attachments/assets/acb4c59f-d93a-4107-a62d-242e7e940868" />
+
+
+
