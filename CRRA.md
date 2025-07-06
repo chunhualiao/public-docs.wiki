@@ -20,9 +20,9 @@
 
    Suppose an investor has a terminal wealth of \$100 000 and a risk-aversion coefficient \( \gamma = 2 \).
 
-   \[
+   $$
      U(100{,}000) = \frac{100{,}000^{\,1-2}}{1-2}
                   = \frac{100{,}000^{-1}}{-1}
                   = \frac{1}{100{,}000}
                   = 0.00001
-   \]
+   $$
