@@ -9,8 +9,10 @@ Where:
 * $\gamma$ (gamma) is the **coefficient of relative risk aversion**. This is the single most important parameter in the function.
 
 The coefficient $\gamma$ determines an investor's level of risk aversion:
-* If $\gamma = 0$, the investor is risk-neutral.
-* If $\gamma > 0$, the investor is risk-averse.
+* If gamma is negative: 1-gamma will be >1, it becomes a superlinear or exponential grow: more money, much more utility: this is not the reality
+* If $\gamma = 0$, the investor is risk-neutral: it is a straight 45-degree slope, each dollar generates the same utility, not the reality neither
+* If $\gamma > 0$ but <1,  1-gama will be a fraction ,  the utility line will be bending downwards, generating positive utility values.  the investor is risk-averse.
+* If gamma >1, 1-gama will be negative, the utility line will be bending downwards, generate negative values reaching 0. 
 * A **higher $\gamma$ means higher risk aversion**. An investor with $\gamma=5$ is much more conservative than an investor with $\gamma=2$.
 
 Vanguard, in its models, assumes a hypothetical average investor with a specific, proprietary $\gamma$ value that it believes best represents its target client base.
