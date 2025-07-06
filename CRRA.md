@@ -3,13 +3,13 @@
 
    **CRRA utility function**
 
-   \[
+   $$
      U(W) =
        \begin{cases}
          \dfrac{W^{1-\gamma}}{1-\gamma}, & \text{if } \gamma \neq 1\\[6pt]
          \ln W, & \text{if } \gamma = 1
        \end{cases}
-   \]
+   $$
 
    where  
 
