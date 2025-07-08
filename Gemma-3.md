@@ -6,6 +6,14 @@
 | 27B        | 27B        | 128K tokens    | Text+Image | 140+                | MATH: 89.0%, MMLU-Pro: 67.5%, LiveCodeBench: 29.7% | ~40GB to ~80GB |
 
 
+Performance:
+* The 27B IT model achieves a 1338 Elo score in LMSys Chatbot Arena, ranking 9th and outperforming larger models like LLaMA 3.1 405B (1269), DeepSeek-V3 (1318), and Qwen2.5-72B (1257). It’s comparable to Gemini 1.5 Pro on many benchmarks.
+* Excels in tasks like question answering, summarization, reasoning, and coding, with ~15% improvement over Gemma 2 in math and reasoning tasks.
+* Specific benchmarks: MATH (89.0%), LiveCodeBench (29.7%), MMLU-Pro (67.5%).
+
+
+## Fine-tuning 27 B modes
+
 Yes, there have been successful experiences in fine-tuning the Gemma 27B model across various domains. Here are some notable examples:
 
 ⸻
