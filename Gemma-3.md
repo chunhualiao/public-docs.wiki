@@ -1,3 +1,11 @@
+| Model Size | Parameters | Context Window | Multimodal | Languages Supported | Key Benchmarks (27B IT) | Memory (4-bit to 32-bit) |
+|------------|------------|----------------|------------|---------------------|-------------------------|--------------------------|
+| 1B         | 1B         | 32K tokens     | Text-only  | 140+                | -                       | ~2GB to ~4GB             |
+| 4B         | 4B         | 128K tokens    | Text+Image | 140+                | -                       | ~6GB to ~12GB            |
+| 12B        | 12B        | 128K tokens    | Text+Image | 140+                | -                       | ~18GB to ~36GB           |
+| 27B        | 27B        | 128K tokens    | Text+Image | 140+                | MATH: 89.0%, MMLU-Pro: 67.5%, LiveCodeBench: 29.7% | ~40GB to ~80GB |
+
+
 Yes, there have been successful experiences in fine-tuning the Gemma 27B model across various domains. Here are some notable examples:
 
 ⸻
