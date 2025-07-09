@@ -31,7 +31,7 @@ During the process of building GraphViz's `dot` program from source on a Mac (Ap
 
 1. **Install Required Dependencies:**
     ```sh
-    brew install pkg-config cairo pango libpng gd bison
+    brew install pkg-config cairo pango libpng gd bison catch2
     ```
 2. **Link Homebrew Bison:**
     ```sh
