@@ -1,5 +1,5 @@
 [[Graphviz:test suite]]
-
+* [[Graphviz:build]]
 ## GraphViz Layout Algorithms
 
 GraphViz provides several layout algorithms (also called layout engines or programs) besides the default "dot" algorithm. Each is designed for different types of graphs and visualization needs:
