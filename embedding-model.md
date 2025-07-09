@@ -7,7 +7,7 @@ Choices are:
   - azureopenai
   - Embeddings available only with OllamaEmbedding:
     - llama2
-    - mxbai-embed-large
+    - [[mxbai-embed-large]]
     - nomic-embed-text
     - all-minilm
     - stable-code
