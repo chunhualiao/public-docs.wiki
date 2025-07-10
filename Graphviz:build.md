@@ -1,4 +1,4 @@
-
+## default build
 ```
 cmake .. \
   -DCMAKE_C_COMPILER=/usr/bin/clang \
@@ -13,6 +13,25 @@ cmake .. \
   -Dwith_sfdp=ON \
   -Duse_win_pre_inst_libs=ON \
   -Dwith_cxx_tests=ON
+```
+
+## Turn on test suite
+
+```
+cmake .. \
+  -DENABLE_PLUGIN_SUPPORT=ON \
+  -DBISON_EXECUTABLE=/opt/homebrew/bin/bison \
+  -DWITH_ANN=OFF \
+  -DCMAKE_INSTALL_PREFIX=/path/to/local-install \
+  -Dwith_cxx_api=ON \
+  -Dwith_cxx_tests=ON \
+  -DCMAKE_CXX_STANDARD=20 \
+  -DCMAKE_C_COMPILER=/opt/homebrew/opt/llvm/bin/clang \
+  -DCMAKE_CXX_COMPILER=/opt/homebrew/opt/llvm/bin/clang++ \
+  -DRAPIDXML_INCLUDE_DIR=$(pwd)/rapidxml \
+  -DSVGPP_INCLUDE_DIR=$(pwd)/svgpp \
+  -DCMAKE_CXX_FLAGS="-stdlib=libc++"
+
 ```
 
 # Appendix: Building and Running GraphViz Dot on macOS
