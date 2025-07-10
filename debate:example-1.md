@@ -1,3 +1,5 @@
+ChatGPT o3 generated
+
 Below is a **model transcript** that illustrates what *world-class* human debaters and an elite adjudicator might deliver on the motion:
 
 > **“The next generation should still learn programming even though AI can now write code better than humans.”**
