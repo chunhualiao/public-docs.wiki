@@ -1,4 +1,4 @@
-[[dabate]]
+[[debate]]
 
 Of all the skills in a debater's arsenal, the ability to "clash" is the most crucial. It is the very heart of debate, the point where opposing arguments meet and engage. Without clash, a debate becomes a series of disconnected speeches, not a dynamic and persuasive conversation.
 
