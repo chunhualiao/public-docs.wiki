@@ -1,18 +1,13 @@
 ## default build
 ```
 cmake .. \
-  -DCMAKE_C_COMPILER=/usr/bin/clang \
-  -DCMAKE_C_FLAGS="-O2 -ftime-trace -mcpu=apple-m3" \
-  -DCMAKE_CXX_COMPILER=/usr/bin/c++ \
-  -DCMAKE_CXX_FLAGS="-O2 -ftime-trace -mcpu=apple-m3" \
+  -DENABLE_PLUGIN_SUPPORT=ON \
+  -DBISON_EXECUTABLE=/opt/homebrew/bin/bison \
+  -DWITH_ANN=OFF \
   -DCMAKE_INSTALL_PREFIX=$(pwd)/../local-install \
-  -DBUILD_SHARED_LIBS=ON \
-  -Dwith_digcola=ON \
-  -Dwith_ipsepcola=ON \
-  -Dwith_ortho=ON \
-  -Dwith_sfdp=ON \
-  -Duse_win_pre_inst_libs=ON \
-  -Dwith_cxx_tests=ON
+  -DCMAKE_C_COMPILER=/opt/homebrew/opt/llvm/bin/clang \
+  -DCMAKE_CXX_COMPILER=/opt/homebrew/opt/llvm/bin/clang++ \
+  -DCMAKE_CXX_FLAGS="-stdlib=libc++"
 ```
 
 ## Turn on test suite
