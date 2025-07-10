@@ -5,7 +5,7 @@ cmake .. \
   -DCMAKE_C_FLAGS="-O2 -ftime-trace -mcpu=apple-m3" \
   -DCMAKE_CXX_COMPILER=/usr/bin/c++ \
   -DCMAKE_CXX_FLAGS="-O2 -ftime-trace -mcpu=apple-m3" \
-  -DCMAKE_INSTALL_PREFIX=/Users/liao6/workspace/3.Rapids-CompilerGPT/graphviz/local-install \
+  -DCMAKE_INSTALL_PREFIX=$(pwd)/../local-install \
   -DBUILD_SHARED_LIBS=ON \
   -Dwith_digcola=ON \
   -Dwith_ipsepcola=ON \
