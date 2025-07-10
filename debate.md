@@ -3,6 +3,8 @@ http://20.3.246.40:3000/
 
 [[layered argument]]
 
+[[debate:clash]]
+
 [[debate:example 1]]
 
 To quickly get up to speed on debate, here’s a structured plan:
