@@ -8,6 +8,28 @@ In summary:
 
 If you need guidance on how to structure your test files or CMake setup for Catch2, let me know!
 
+## homebrew's Catch2
+
+If `Catch2_DIR` is set to `/opt/homebrew/lib/cmake/Catch2`, this means that Catch2 was installed via Homebrew and its CMake configuration files are located in that directory.
+
+**Where are the actual Catch2 headers?**
+- For Homebrew installations, the Catch2 headers are typically installed in `/opt/homebrew/include/catch2/`.
+- The CMake config directory (`/opt/homebrew/lib/cmake/Catch2`) is used by CMake to locate the package, but the headers you need to include in your code are in `/opt/homebrew/include/catch2/`.
+
+**How to use in your project:**
+- You should add `/opt/homebrew/include` to your include path (e.g., with `target_include_directories` in CMake).
+- In your source files, you can then use:
+  ```cpp
+  #include <catch2/catch.hpp>
+  ```
+
+**Summary:**  
+- CMake config: `/opt/homebrew/lib/cmake/Catch2`
+- Headers: `/opt/homebrew/include/catch2/`
+- Add `/opt/homebrew/include` to your include path to use Catch2 in your project.
+
+If you want to automatically add this path in your CMake setup, let me know and I can provide the exact CMake code.
+
 ## include in a cmake build process
 
 
