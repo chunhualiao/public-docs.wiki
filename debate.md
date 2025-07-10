@@ -1,6 +1,8 @@
 http://20.3.246.40:3000/
 * Should the US ban Chinese citizens from buying US lands due to national security concerns?
 
+[[layered argument]]
+
 [[debate:example 1]]
 
 To quickly get up to speed on debate, here’s a structured plan:
