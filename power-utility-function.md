@@ -40,5 +40,9 @@ Vanguard, in its models, assumes a hypothetical average investor with a specific
 
 ![image](https://github.com/user-attachments/assets/eae63779-b7f6-448c-b501-3a7194a3d63a)
 
-
 ![image](https://github.com/user-attachments/assets/ed6181c5-ff22-4ac3-993d-c9c18ee3b956)
+
+
+gamma is 1:
+
+<img width="2356" height="1132" alt="image" src="https://github.com/user-attachments/assets/50605559-73e1-4cfb-b100-916a32560499" />
