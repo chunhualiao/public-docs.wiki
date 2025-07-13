@@ -1,6 +1,30 @@
 [[Constant Relative Risk Aversion]]
 * [[power utility function]]
 
+
+## core algorithm
+
+consider each years-to-retirement : counting down 
+* consider different choices of equity weights
+   * simulate wealth path from this year to the retirement year : 8000 times
+   * in this simplified model the CRRA utility is applied only to the ending (terminal) wealth balance that exists at the moment of retirement, not to the intermediate yearly balances.
+   * compute the average terminal wealth balance's utility values of all paths
+* find equity weight leading to max average utility values for this year, based on 8000 simulation for each weight
+
+Inside every inner loop the equity mix stays fixed at w for the entire remaining Y-year horizon.
+Because you repeat that inner loop for every w, the algorithm ends up with one “best” weight w* for that specific starting point.
+
+```
+for Y in [40, 39, …, 0]:               # years-to-retirement
+    for w in [0%,10%,…,100%]:          # candidate equity weights
+        simulate N wealth paths  # 8000 simulation for example
+        compute expected utility EY[w]  # average of 8000 utility values
+    choose w* that maximises EY[w]
+    store w* as OPT[Y]
+```
+
+## real numbers
+
 Below is the latest asset-mix Vanguard reports for each “through-retirement” Target-Date fund whose label spans 2030 – 2060.
 All figures are **percent of total assets** and come from each fund’s January 31 2025 Summary Prospectus, which shows the allocation “as of September 30 2024.”  Totals may not sum to exactly 100 because of rounding and cash-equivalents under 1 %.
 
