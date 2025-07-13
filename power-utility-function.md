@@ -3,23 +3,23 @@
 The CRRA utility function is defined as:
 
 $$
-\begin{aligned}
-U(W) &= \frac{W^{1-\gamma}}{1-\gamma} \quad &\text{if } \gamma \neq 1 \\
-U(W) &= \log(W) \quad &\text{if } \gamma = 1
-\end{aligned}
+    \begin{aligned}
+    U(W) &= \frac{W^{1-\gamma}}{1-\gamma} \quad &\text{if } \gamma \neq 1 \\
+    U(W) &= \log(W) \quad &\text{if } \gamma = 1
+    \end{aligned}
 $$
 
 where:
-        W = terminal wealth
+    W = terminal wealth
         
-        gamma = coefficient of relative risk aversion
+    gamma = coefficient of relative risk aversion
 
 Example:
-        Let's say an investor has a terminal wealth of $100,000 and a risk aversion coefficient (gamma) of 2.
+    Let's say an investor has a terminal wealth of $100,000 and a risk aversion coefficient (gamma) of 2.
         
-        The utility would be calculated as:
+    The utility would be calculated as:
         
-        U(100000) = (100000^(1-2))/(1-2) = (100000^(-1))/(-1) = -1/100000 = -0.00001
+    U(100000) = (100000^(1-2))/(1-2) = (100000^(-1))/(-1) = -1/100000 = -0.00001
 
 
 
