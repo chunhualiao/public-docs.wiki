@@ -9,12 +9,12 @@ U(W) &= \log(W) \quad &\text{if } \gamma = 1
 \end{aligned}
 $$
 
-    where:
+where:
         W = terminal wealth
         
         gamma = coefficient of relative risk aversion
 
-    Example:
+Example:
         Let's say an investor has a terminal wealth of $100,000 and a risk aversion coefficient (gamma) of 2.
         
         The utility would be calculated as:
