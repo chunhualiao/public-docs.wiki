@@ -3,11 +3,11 @@
 The CRRA utility function is defined as:
 
 $$
-U(W) &= \frac{W^{1-\gamma}}{1-\gamma}
+U(W) = \frac{W^{1-\gamma}}{1-\gamma}
 $$
 And for the special case when gamma equals 1:
 $$
-U(W) &= \log(W) 
+U(W) = \log(W) 
 $$
 
 where:
