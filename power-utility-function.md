@@ -1,13 +1,13 @@
  **Computes Expected Utility:** Calculates the expected Constant Relative Risk Aversion (CRRA) utility of terminal wealth for each simulated path. This utility function quantifies investor satisfaction with wealth, accounting for risk aversion.
 
-    The CRRA utility function is defined as:
+The CRRA utility function is defined as:
 
-    $$
-    \begin{aligned}
-    U(W) &= \frac{W^{1-\gamma}}{1-\gamma} \quad &\text{if } \gamma \neq 1 \\
-    U(W) &= \log(W) \quad &\text{if } \gamma = 1
-    \end{aligned}
-    $$
+$$
+\begin{aligned}
+U(W) &= \frac{W^{1-\gamma}}{1-\gamma} \quad &\text{if } \gamma \neq 1 \\
+U(W) &= \log(W) \quad &\text{if } \gamma = 1
+\end{aligned}
+$$
 
     where:
         W = terminal wealth
