@@ -1,6 +1,7 @@
 [[Leaderboard]]s in AI
 * https://chat.lmsys.org/leaderboard
 * https://livebench.ai/
+* https://simple-bench.com/
 * https://www.vellum.ai/llm-leaderboard
 * https://artificialanalysis.ai/leaderboards/models
 * https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard
