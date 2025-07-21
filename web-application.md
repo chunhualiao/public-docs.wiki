@@ -1,3 +1,6 @@
+python -m http.server 8000
+
+
 where to deploy your web apps?
 * hugging face spaces
 * youware
