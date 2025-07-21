@@ -1,5 +1,27 @@
 TypeScript is a programming language developed by Microsoft that extends JavaScript by adding static types. It’s a superset of JavaScript, meaning all valid JavaScript code is also valid TypeScript code, but TypeScript introduces optional type annotations and other features to enhance code quality and maintainability, especially in large-scale applications.
 
+<html><head></head><body>
+Feature/Aspect | TypeScript | JavaScript
+-- | -- | --
+Definition | A superset of JavaScript with static typing. | A dynamic, interpreted scripting language.
+Typing | Static typing with optional type annotations. | Dynamic typing, no compile-time type checks.
+Syntax | JavaScript + type annotations, interfaces, etc. | Standard ECMAScript syntax.
+Example | let x: number = 10; | let x = 10;
+Compilation | Requires compilation to JavaScript via tsc. | No compilation needed; runs directly.
+Error Detection | Catches type errors at compile time. | Errors often detected only at runtime.
+Tooling | Rich IDE support (autocompletion, refactoring). | Basic tooling, less type-aware support.
+Features | Enums, interfaces, generics, access modifiers. | No enums or interfaces; uses prototypes.
+Learning Curve | Steeper due to static types and new features. | Easier for beginners; simpler syntax.
+Performance | Same as JavaScript (compiles to JS). | Native runtime performance.
+Use Cases | Large-scale apps, frameworks (React, Angular). | General-purpose, web, and server-side (Node.js).
+Interoperability | Fully compatible with JavaScript libraries. | Native language; no additional setup needed.
+Type Safety | Strong type safety with compile-time checks. | No type safety; relies on runtime checks.
+Community/Support | Growing, with strong Microsoft backing. | Massive, mature ecosystem; standard for web.
+File Extension | .ts or .tsx (for React). | .js or .jsx (for React).
+Runtime Environment | Compiles to JavaScript; runs anywhere JS does. | Runs directly in browsers, Node.js, etc.
+
+</body></html>
+
 ### Key Features of TypeScript
 1. **Static Typing**:
    - Developers can define types for variables, function parameters, and return values (e.g., `number`, `string`, `boolean`, or custom types).
