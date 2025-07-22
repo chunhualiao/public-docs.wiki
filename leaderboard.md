@@ -19,6 +19,12 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## Money Reward
+
+https://github.com/lechmazur/bazaar
+
+Each LLM is a buyer or seller with a secret price limit. In 30 rounds, they submit sealed bids/asks.
+
 ## Generalist agents
 
 [OSWorld](https://os-world.github.io/)
