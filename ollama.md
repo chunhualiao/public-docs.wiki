@@ -3,6 +3,9 @@
 
 [[tokens per second]]
 
+Competition?
+* https://github.com/vllm-project/vllm 
+
 ## model files
 
 To display the full file paths of models managed by Ollama, you can follow these steps:
