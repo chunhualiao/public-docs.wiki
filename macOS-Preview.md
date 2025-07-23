@@ -1,8 +1,19 @@
+## crop images
+
+To remove blank (transparent or white) margins from a PNG image on macOS, you can use several methods depending on your preference:
+
+Use Preview (Manual Crop)
+1. Open the PNG in Preview.
+2. Click and drag to select only the content area (excluding blank margins).
+3. From the menu, select: Tools → Crop.
+4. Save the file (File → Save or Export as PNG).
+
+🔸 Limitation: Manual; not ideal for batch or pixel-precise trimming.
 
 
 To edit a JPG file on macOS — like drawing a circle to highlight something — you can use the built-in Preview app. It’s quick and doesn’t require any extra software.
 
-🖌️ Steps to draw on a JPG (e.g. circle highlight):
+## 🖌️ Steps to draw on a JPG (e.g. circle highlight):
 * Double-click the .jpg file — it will open in Preview by default.
 
 Click the Markup toolbar button (looks like a little pen tip ✏️ or toolbox).
