@@ -2,6 +2,10 @@ information retrieval
 * [[GAIA]] benchmark
 * https://github.com/bin123apple/InfantAgent
 
+## workshops and conferences
+
+The first academic workshop explicitly aimed at accepting only AI-generated papers is **Agents4Science 2025**, organized by researchers at Stanford University. This conference solicits papers where AI is the primary author, with humans acting as advisors, and initial reviews are conducted by AI systems. It was announced to assess the potential and limitations of AI-generated scientific work, as current venues often do not allow such submissions.
+
 ## Challenges in each step
 
 * idea generation: 
