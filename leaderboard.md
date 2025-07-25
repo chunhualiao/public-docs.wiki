@@ -19,6 +19,10 @@ https://klu.ai/llm-leaderboard
 
 https://llm-stats.com
 
+## GUI
+
+https://gui-agent.github.io/grounding-leaderboard/  ScreenSpot-Pro Leaderboard
+
 ## Money Reward
 
 https://github.com/lechmazur/bazaar
