@@ -1,3 +1,5 @@
+[[open-source bounty]]
+
 You're absolutely right—despite it being 2025, properly funding small open‑source bounty projects still feels surprisingly hard.
 
 To answer your question: **yes, a platform that streamlines listing and funding open‑source bounties would fill a real gap**. Let's look at what's already out there and evaluate whether a new site would fulfill that missing piece.
