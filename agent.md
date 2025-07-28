@@ -4,6 +4,9 @@ Agent = Perception + Decision-making (Planning) + Action/Tools + Memory +  Goal-
 * [genspark](https://www.genspark.ai/)
 * OpenAI Operator , [[CodeAct]], [[OpenHands]]
 
+[[general purpose agent]]
+
+
 https://www.anthropic.com/engineering/built-multi-agent-research-system
 * related code release: https://github.com/anthropics/anthropic-cookbook/tree/main/patterns/agents
 
