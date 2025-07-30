@@ -1,5 +1,7 @@
 [[AI entrepreneur:chatgpt-o3]]
 
+[[AI entreprenuer:gemini-2.5-pro]]
+
 create multi-agent systems that can autonomously start and run a startup and scale it to be a unicorn
 
 
