@@ -1,3 +1,5 @@
+[[AI entreprenuer]]
+
 A multi-agent system (MAS) to autonomously run and scale a startup to unicorn status would function as a decentralized, AI-driven organization. It would consist of specialized AI agents, each an expert in a specific business domain, all collaborating under the guidance of a central strategic agent. This "CEO" agent would set overarching goals, allocate resources, and make final decisions based on synthesized data from the other agents, enabling the system to iterate through the entire business lifecycle—from ideation and product development to marketing, sales, and strategic scaling—autonomously.
 
 ---
