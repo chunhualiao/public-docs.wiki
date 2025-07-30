@@ -1,3 +1,5 @@
+Design a multi-agent system that can autonomously start and run a startup and scale it to be a unicorn.
+
 Below is a “starter kit” blueprint that shows **how you could organize a fleet of cooperating AI agents so that—given access to APIs, cloud resources, and a modest human governance board—they can discover a viable idea, launch a company, and keep scaling until the valuation plausibly crosses \$1 billion.** Everything is modular: you can start small, turn modules on or off, or swap in new agent implementations as models improve.
 
 ---
