@@ -1,6 +1,13 @@
 https://www.meetup.com/
 
-AI Startup School
+## Funding
+List
+* Y Combinator
+* [OpenAI](https://x.com/OpenAI) Startup Fund
+
+
+
+## AI Startup School
 
 StartupSchool.org Finish Founder Profile；
 * Subscribe to YC Newsletter。
@@ -15,13 +22,15 @@ AI Startup School 2026
 STVP: Stanford Technology Ventures Program
 * https://stvp.stanford.edu/events/
 
-Hackathons
+## Hackathons
+
 * https://devpost.com/
 * https://hackathons.hackclub.com/list-of-hackathons-in-the-bay-area
 
 https://www.leangap.org/  turns ambitious teenagers into startup founders.
 
-social networks
+## social networks
+
 * Berkeley Agentic AI Summit: https://rdi.berkeley.edu/events/agentic-ai-summit
 * Plug & Play June Summit (Sunnyvale) ([plugandplaytechcenter.com](https://www.plugandplaytechcenter.com/events/silicon-valley-june-summit-2025?utm_source=chatgpt.com)) 
 * Step San Francisco AI & Tech Festival (20-21 Aug) ([sf.stepconference.com](https://sf.stepconference.com/))
@@ -29,3 +38,4 @@ social networks
 
 ???
 * Startup Grind Global (29-30 Apr, Redwood City) ([gogrow.dev](https://www.gogrow.dev/blog/major-tech-and-startup-events-in-the-us-and-canada-for-2025)) 
+
