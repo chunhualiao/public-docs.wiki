@@ -1,3 +1,64 @@
+## styling
+
+
+The styling codes in the Mermaid diagram use CSS-like properties to customize the appearance of nodes. Here's what each styling property means:
+
+## Style Definition Syntax
+```
+classDef className fill:#hexcolor,stroke:#hexcolor,stroke-width:Npx
+```
+
+## Properties Explained:
+
+1. **`fill`** - The background/fill color of the node
+   - Example: `fill:#d1f0ff` sets a light blue background
+
+2. **`stroke`** - The border/outline color of the node
+   - Example: `stroke:#0077b6` sets a darker blue border
+
+3. **`stroke-width`** - The thickness of the border in pixels
+   - Example: `stroke-width:2px` creates a 2-pixel thick border
+
+## Color Scheme Breakdown:
+
+In your diagram, each category has a distinct color palette:
+
+- **Input** (light blue): `fill:#d1f0ff,stroke:#0077b6`
+  - Very light blue fill with medium blue border
+  
+- **Process** (light orange): `fill:#ffe8d6,stroke:#bc6c25`
+  - Pale peach fill with burnt orange border
+  
+- **File** (light green): `fill:#d8f3dc,stroke:#2d6a4f`
+  - Mint green fill with forest green border
+  
+- **Analysis** (light purple): `fill:#ffd6ff,stroke:#9d4edd`
+  - Lavender fill with purple border
+  
+- **Visualization** (light red): `fill:#ffadad,stroke:#e63946`
+  - Pink fill with red border
+  
+- **Web** (light green): `fill:#caffbf,stroke:#38b000`
+  - Pale lime fill with bright green border
+  
+- **Semantic** (light violet): `fill:#bdb2ff,stroke:#7b2cbf`
+  - Periwinkle fill with deep purple border
+  
+- **Output** (light yellow): `fill:#fdffb6,stroke:#fb8500`
+  - Pale yellow fill with orange border
+
+## Applying Styles:
+The `class` statements at the bottom assign these styles to specific nodes:
+```
+class Input,Compiler input
+```
+This applies the "input" style to both the "Input" and "Compiler" nodes, giving them the light blue appearance.
+
+This color-coding makes it easy to quickly identify different types of components in the complex pipeline at a glance!
+
+
+## rendering
+
 https://huggingface.co/spaces/liaoch/mermaid-rendering
 
 sometimes I just want to render them myself
