@@ -2,9 +2,21 @@
 
 Short answer first If your goal is to automate research-heavy proposal drafting directly to LaTeX, the strongest open‑source multi‑agent building blocks today are:
 
-* Orchestrators: LangGraph for reliable, stateful multi‑agent control flows; AG2 (formerly AutoGen) or Microsoft AutoGen for group‑chat and swarms; CrewAI for a lean, Python‑native team‑of‑agents workflow LangGraph[1](https://langchain-ai.github.io/langgraph/concepts/multi_agent/), AG2[2](https://github.com/ag2ai/ag2), AutoGen[3](https://github.com/microsoft/autogen), CrewAI[4](https://github.com/crewAIInc/crewAI).  
-* Research agents: GPT Researcher (multi‑agent, LangGraph‑based, long reports with citations), and LangChain’s Open Deep Research template; for PDF‑centric literature, add PaperQA2 (agentic RAG) GPT Researcher[5](https://github.com/assafelovic/gpt-researcher), Open Deep Research[6](https://github.com/langchain-ai/open_deep_research), PaperQA2[7](https://github.com/Future-House/paper-qa).  
-* Document ingestion and citations: Docling for robust PDF/DOCX parsing and ASR; GROBID for high‑accuracy reference parsing and BibTeX; Pandoc/Quarto for Markdown↔LaTeX; latexindent for auto‑formatting; Tectonic for CI‑friendly, self‑contained LaTeX compile Docling[8](https://github.com/docling-project/docling), GROBID docs[9](https://grobid.readthedocs.io/en/latest/Introduction/), Pandoc[10](https://github.com/jgm/pandoc), Quarto PDF[11](https://quarto.org/docs/output-formats/pdf-basics.html), latexindent[12](https://github.com/cmhughes/latexindent.pl), Tectonic[13](https://github.com/tectonic-typesetting/tectonic).
+* Orchestrators: LangGraph for reliable, stateful multi‑agent control flows; AG2 (formerly AutoGen) or Microsoft AutoGen for group‑chat and swarms; CrewAI for a lean, Python‑native team‑of‑agents workflow 
+  * LangGraph[1](https://langchain-ai.github.io/langgraph/concepts/multi_agent/), 
+  * AG2[2](https://github.com/ag2ai/ag2), AutoGen[3](https://github.com/microsoft/autogen), 
+  * CrewAI[4](https://github.com/crewAIInc/crewAI).  
+* Research agents: GPT Researcher (multi‑agent, LangGraph‑based, long reports with citations), and LangChain’s Open Deep Research template; for PDF‑centric literature, add PaperQA2 (agentic RAG) 
+  * GPT Researcher [5](https://github.com/assafelovic/gpt-researcher), 
+  * Open Deep Research[6](https://github.com/langchain-ai/open_deep_research), 
+  * PaperQA2[7](https://github.com/Future-House/paper-qa).  
+* Document ingestion and citations: Docling for robust PDF/DOCX parsing and ASR; GROBID for high‑accuracy reference parsing and BibTeX; Pandoc/Quarto for Markdown↔LaTeX; latexindent for auto‑formatting; Tectonic for CI‑friendly, self‑contained LaTeX compile 
+  * Docling[8](https://github.com/docling-project/docling), 
+  * GROBID docs[9](https://grobid.readthedocs.io/en/latest/Introduction/), 
+  * Pandoc[10](https://github.com/jgm/pandoc), 
+  * Quarto PDF[11](https://quarto.org/docs/output-formats/pdf-basics.html), 
+  * latexindent[12](https://github.com/cmhughes/latexindent.pl), 
+  * Tectonic[13](https://github.com/tectonic-typesetting/tectonic).
 
 What “automating LaTeX proposal writing” actually involves A practical system covers: (1) scoping and compliance extraction from the CFP; (2) literature and preliminary data synthesis with citations; (3) outline and work‑plan generation; (4) drafting with consistent templates; (5) figure/table and budget narrative stubs; (6) bibliography management; (7) LaTeX formatting/compilation; and (8) iterative review (critic/reviewer agents). Multi‑agent frameworks are ideal because they let specialized agents hand off tasks (planner → researchers → writer → reviewer → compiler) with explicit state, routing and tool use LangGraph[1](https://langchain-ai.github.io/langgraph/concepts/multi_agent/), AutoGen docs[14](https://microsoft.github.io/autogen/stable//user-guide/core-user-guide/core-concepts/agent-and-multi-agent-application.html).
 
