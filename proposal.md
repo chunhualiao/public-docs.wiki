@@ -1,4 +1,5 @@
 [[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
+* [[Automating LaTeX Proposal Writing with Open Source Multi Agent Frameworks]]
 * see also [[proposal review]]
 * see also [[paper]]
 
