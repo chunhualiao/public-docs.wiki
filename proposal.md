@@ -1,7 +1,11 @@
-[[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
-* [[Automating LaTeX Proposal Writing with Open Source Multi Agent Frameworks]]
+
 * see also [[proposal review]]
 * see also [[paper]]
+
+## automation
+Researchers spend tons of time on writing proposals in latex , what are best multi-agent open source solution to automate this process?
+* [[AI-Powered Automation of Research Proposal Writing and Review in STEM]]
+* [[Automating LaTeX Proposal Writing with Open Source Multi Agent Frameworks]]
 
 ## Challenges
 
