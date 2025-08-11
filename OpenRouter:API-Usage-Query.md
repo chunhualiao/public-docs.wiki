@@ -1,4 +1,4 @@
-[[OpenRounter]]
+[[OpenRouter]]
 
 Example output of Eisenhower Matrix project
 
