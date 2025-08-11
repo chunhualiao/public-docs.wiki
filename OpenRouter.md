@@ -4,3 +4,5 @@ How to use its API?
 
 Code example 1
 * https://gist.github.com/chunhualiao/fa241d37c52c78474c42dcf3cb1c2c70
+
+[[OpenRouter:API Usage Query]]
