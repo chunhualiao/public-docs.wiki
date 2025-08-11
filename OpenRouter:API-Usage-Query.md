@@ -1,6 +1,18 @@
 [[OpenRounter]]
 
+Example output of Eisenhower Matrix project
 
+```
+📊 API Usage:
+Tokens: 383 (Prompt: 321, Completion: 62)
+
+💰 API Key Balance:
+Credits Used: 0.000223344
+Credits Remaining: 19.999776656
+Credit Limit: 20
+Free Tier: No
+
+```
 # OpenRouter API Usage Guide
 
 This document explains how to query the OpenRouter API for key balance information and track usage costs in the Eisenhower Matrix application.
