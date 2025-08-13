@@ -1,3 +1,5 @@
+started as uber for developers, then bounty systems, then hiring matching platform
+
 two fixed roles
 * companies
 * developers
