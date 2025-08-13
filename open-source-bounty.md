@@ -1,3 +1,15 @@
+tied to my TODO idea 8
+* open bountry systems for new products and services (open source software)
+
+Requirements
+* anyone can start a wish with a dollar amount attached, with specs , deadlines, etc.
+  * others can joint by pool in more money
+* developers (individuals or teams) can work on the product and submit open source solutions
+* sponsors will vote and decide which submission get the award
+
+
+## test project
+
 I'm sponsoring a $500 open-source bounty to create a working MVP of an AI-powered interactive resume assistant.
 
 This project should allow users to:
