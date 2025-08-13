@@ -28,7 +28,7 @@ For your **\$500 AI-powered interactive resume assistant bounty**, given your cr
 
 ---
 
-## Why Polar is a good fit for your project
+## Why Polar is a good fit for your project // no longer avaiable for this service!!
 
 **Pros for your use case:**
 
