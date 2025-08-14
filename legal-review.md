@@ -1,3 +1,5 @@
+Harvey and CoCounsel ranked at/near the top across multiple tasks in Vals’ 2025 industry study with law-firm partners; worth a demo if you prefer an out-of-the-box workflow.
+
 Yes, there are several benchmarks and leaderboards designed to evaluate AI models (particularly large language models or LLMs) on tasks related to reviewing legal agreements, such as clause extraction, risk identification, summarization, metadata extraction, and correction of contract language. These benchmarks focus on legal reasoning, contract understanding, and domain-specific performance, often using datasets like annotated contracts. While there isn't a single universal leaderboard (unlike general AI benchmarks like MMLU), results are scattered across academic papers, company reports, and dedicated platforms. Key ones include:
 
 - **LegalBench**: A collaborative benchmark with 162 tasks covering legal reasoning, including interpretation, rule application, and issue-spotting, which are relevant to contract review (e.g., analyzing terms, identifying risks). It's hosted on GitHub and updated with model evaluations.
