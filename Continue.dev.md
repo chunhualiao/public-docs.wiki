@@ -3,8 +3,10 @@
 Impression
 * configuration using yaml is messy
 * autocompletion does not work
-* cannot run command in terminal even explicitly asked to do so: e.g. install a missing software
-  * show stopper: cannot install software or modify the system environment.
+
+run commands
+* yes. agent mode: cannot run command in terminal even explicitly asked to do so: e.g. install a missing software
+  *  explicitly asked ??cannot install software or modify the system environment.
 
 Continue.dev is approved for our use (so long as you follow the configuration guide):
  
