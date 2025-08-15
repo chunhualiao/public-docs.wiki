@@ -1,4 +1,4 @@
-Cline and Continue.dev are both open-source AI-powered coding assistants that integrate with Visual Studio Code (VS Code) to enhance developer productivity. They offer overlapping features like code completion, chat-based assistance, and IDE integration, but they differ in their approach, strengths, and use cases. Below is a detailed comparison based on their features, functionality, and ideal scenarios, drawing from available sources and critical analysis.
+Cline and [[Continue.dev]] are both open-source AI-powered coding assistants that integrate with Visual Studio Code (VS Code) to enhance developer productivity. They offer overlapping features like code completion, chat-based assistance, and IDE integration, but they differ in their approach, strengths, and use cases. Below is a detailed comparison based on their features, functionality, and ideal scenarios, drawing from available sources and critical analysis.
 
 ### Comparison of Cline vs. Continue.dev
 
