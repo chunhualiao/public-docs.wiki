@@ -2,7 +2,7 @@ https://github.com/cline/cline/blob/main/docs/features/slash-commands/workflows.
 
 Questions: https://deepwiki.com/cline/cline
 * [[cline and pdf]]
-* [[cline vs windsurf]]
+* [[cline vs windsurf]] , [[Cline vs. Continue.dev]]
 * [[windsurf vs allhands]]
 * [[cline:how does it modify source code]]
 * [[cline:internal workflow]]
