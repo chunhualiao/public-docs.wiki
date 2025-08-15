@@ -10,6 +10,8 @@ Questions: https://deepwiki.com/cline/cline
 * [[cline:developer process]]
 * [[cline:file creation and editing]]
 
+[[cline:ROSE api]]
+
 ## overview
 
 [[cline:rules]]
