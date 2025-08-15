@@ -1,6 +1,5 @@
 
 Feature | GPT-5 (Standard) | GPT-5 Thinking | GPT-5 Pro
-
 -- | -- | -- | --
 Purpose | General-purpose AI with automatic mode switching | Deep reasoning mode for complex tasks | Maximum performance for advanced reasoning
 Availability | All users (Free, Plus, Pro, Team) | Auto-activated or manual (Plus, Pro, Team) | Pro/Team subscribers only
