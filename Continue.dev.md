@@ -7,6 +7,7 @@ Impression
 run commands
 * yes. agent mode: cannot run command in terminal even explicitly asked to do so: e.g. install a missing software
   *  explicitly asked ??cannot install software or modify the system environment.
+* running in a hidden session: how to control environment?
 
 Continue.dev is approved for our use (so long as you follow the configuration guide):
  
