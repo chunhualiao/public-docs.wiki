@@ -1,5 +1,7 @@
 https://www.youtube.com/watch?v=6eBSHbLKuN0
 
+[[claude code:open source alternatives]]
+
 ## Install
 
 npm install -g @anthropic-ai/claude-code
