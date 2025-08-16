@@ -42,6 +42,10 @@ claude config list --global
 
 ## Common workflows
 
+
+claude --model gpt-4o-mini  # use a different model
+
+
 ### Explore › plan › confirm › code › commit
 > Figure out the root cause for issue #983, then propose a few fixes. Let me choose an approach before you code. ultrathink
 
