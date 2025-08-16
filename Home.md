@@ -1,4 +1,5 @@
 [[research interests]]
+* [[human digital twins]]
 
 [[Leaderboard]]s in AI
 * https://chat.lmsys.org/leaderboard
