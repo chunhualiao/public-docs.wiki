@@ -1,5 +1,7 @@
 https://www.youtube.com/watch?v=6eBSHbLKuN0
 
+## Install
+
 npm install -g @anthropic-ai/claude-code
 
 
@@ -16,6 +18,27 @@ Tips for getting started:
 
 ```
 
+## configuration
+
+```
+claude config list --global
+{
+  "autoUpdaterStatus": "not_configured",
+  "theme": "dark",
+  "verbose": false,
+  "preferredNotifChannel": "auto",
+  "editorMode": "normal",
+  "autoCompactEnabled": true,
+  "diffTool": "auto",
+  "env": {},
+  "tipsHistory": {
+    "new-user-warmup": 1
+  },
+  "parallelTasksCount": 1,
+  "todoFeatureEnabled": true,
+  "messageIdleNotifThresholdMs": 60000
+}
+```
 
 ## Common workflows
 
