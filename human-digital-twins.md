@@ -1,0 +1,14 @@
+The field dedicated to building AI-based digital duplicates of individuals—designed to mimic their thinking styles, political preferences, knowledge, personalities, and other attributes—is known as **human digital twins** (HDT). This emerging area extends the broader concept of digital twin technology, originally used for physical systems like machines or environments, to create virtual replicas of humans in the digital space. These replicas integrate data from sources such as sensors, interviews, behavioral logs, and surveys to model not just physical aspects but also cognitive, emotional, behavioral, and ethical dimensions, allowing the AI to simulate how the person might think, decide, or respond in various scenarios.
+
+### Key Characteristics of Human Digital Twins
+- **Replication Scope**: HDTs aim to capture a comprehensive profile, including personality traits, cognitive processes (e.g., reasoning and decision-making), emotional states, knowledge bases, and preferences (such as political views or ethical stances). For instance, they can predict responses to surveys, social interactions, or logic-based challenges with high accuracy, sometimes reaching 85% similarity to the original person based on training data like two-hour interviews.
+- **How It's Built**: Development typically involves AI techniques like large language models (LLMs), natural language processing (NLP), machine learning, and deep learning to process personal data. This data might come from wearable sensors, social media, medical records, or qualitative interviews, enabling the twin to evolve and interact in real-time.
+- **Applications**: Common uses include healthcare (e.g., personalized medicine or behavior prediction), industry (e.g., ergonomics or decision support), research (e.g., simulating user behaviors in UX studies), and even social scenarios (e.g., virtual companions or voter mimicry).
+
+### Related Terms and Overlaps
+While "human digital twins" is the most precise and increasingly standardized term for this holistic mimicry, related concepts include:
+- **Cognitive digital clones**: Focuses on digitizing decision-making and cognitive capabilities, often used interchangeably with HDT in industrial or ethical contexts.
+- **AI cloning or mental cloning**: Emphasizes replicating thought patterns, personalities, and behaviors, typically via generative AI, but it's more of an informal or startup-oriented label.
+- **Digital replicas or doppelgangers**: Broader terms that may include media-based mimics (e.g., voice or appearance via deepfakes) but extend to personality and thinking when powered by AI.
+
+HDT is interdisciplinary, drawing from AI, data science, human-computer interaction, ethics, psychology, and IoT/cloud computing. It's still in its early research phases, with growing interest in challenges like privacy, bias, and ethical permissibility.
