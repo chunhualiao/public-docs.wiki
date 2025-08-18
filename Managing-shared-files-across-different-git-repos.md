@@ -1,0 +1,147 @@
+Totally hear you—copy-pasting the same config into every repo gets old fast. Here are solid, battle-tested ways to keep a single source of truth and reuse it everywhere.
+
+# Recommended: submodule + in-repo symlink (portable & versioned)
+
+Keep your configs in one repo, add it as a submodule in each project, then symlink files from that submodule to where the tool expects them (e.g., repo root).
+
+**1) Create a shared config repo (once):**
+
+```bash
+# e.g., github.com/your-org/shared-configs
+mkdir shared-configs && cd $_
+git init -b main
+# add .clinerules, .editorconfig, etc.
+git add . && git commit -m "initial shared configs"
+git remote add origin git@github.com:your-org/shared-configs.git
+git push -u origin main
+```
+
+**2) In each project:**
+
+```bash
+# add submodule
+git submodule add -b main git@github.com:your-org/shared-configs.git vendor/shared-configs
+
+# symlink the file(s) to their expected locations
+ln -s vendor/shared-configs/.clinerules .clinerules        # macOS/Linux
+# Windows (PowerShell, Developer Mode or admin):
+# New-Item -ItemType SymbolicLink -Path .clinerules -Target vendor\shared-configs\.clinerules
+
+git add .gitmodules vendor/shared-configs .clinerules
+git commit -m "Use shared .clinerules via submodule"
+```
+
+**3) Cloning/using the repo:**
+
+```bash
+git clone --recurse-submodules <repo>
+# or after cloning:
+git submodule update --init --recursive
+```
+
+**4) Updating configs across repos:**
+
+* Update `shared-configs` once.
+* In each project:
+
+  ```bash
+  git submodule update --remote -- vendor/shared-configs
+  git commit -m "Bump shared configs"
+  ```
+* (Optional) tag releases in `shared-configs` and pin submodules to tagged commits for stability.
+
+**Why this is nice**
+
+* Single source of truth, but each repo pins an exact version (reproducible).
+* Symlink target lives *inside the repo* (the submodule path), so collaborators’ clones resolve it cleanly on any OS that supports symlinks.
+
+**Gotchas**
+
+* On Windows, ensure symlinks are enabled (Developer Mode) or fall back to the “copy on checkout” hook below.
+
+---
+
+# If symlinks aren’t an option: submodule + post-checkout copy
+
+Keep the submodule, but copy files into place automatically.
+
+`.git/hooks/post-checkout` (make it executable):
+
+```bash
+#!/usr/bin/env bash
+cp -f vendor/shared-configs/.clinerules .clinerules
+```
+
+You can mirror this in `post-merge` and `post-rewrite` hooks so changes propagate after pulls and rebase. Commit a sample hook (e.g., in `tools/hooks/`) and have a small bootstrap script that installs it into `.git/hooks/`.
+
+---
+
+# Alternative approaches (pick based on team/tooling)
+
+1. **Template repo (for new repos only)**
+
+* Mark a repo as a Template on GitHub; “Use this template” seeds new projects with your configs.
+* Pro: zero submodule friction.
+* Con: changes don’t propagate automatically to existing repos.
+
+2. **Curl/sync script (simple, no git plumbing)**
+
+* Keep canonical files in `shared-configs`.
+* In each repo, add:
+
+  ```bash
+  make update-configs
+  ```
+
+  with:
+
+  ```makefile
+  update-configs:
+  	curl -fsSLo .clinerules https://raw.githubusercontent.com/your-org/shared-configs/main/.clinerules
+  ```
+* Pair with a CI check that compares the local file to the canonical one and fails if drifted.
+
+3. **Git subtree**
+
+* Vendor the `shared-configs` repo into `vendor/shared-configs`:
+
+  ```bash
+  git subtree add --prefix vendor/shared-configs git@github.com:your-org/shared-configs.git main --squash
+  ```
+* Update with `git subtree pull ...`.
+* You’ll still need a symlink or copy step if the tool requires the file at repo root.
+
+4. **Dotfiles manager (great for personal use)**
+
+* Tools like **chezmoi**, **yadm**, or **GNU stow** can place symlinks into your working trees locally.
+* Pro: very convenient for your own machines.
+* Con: collaborators won’t get the files automatically.
+
+5. **Tool-level includes (best if supported)**
+
+* Some tools allow “include/extends” from a shared path (e.g., `$XDG_CONFIG_HOME`).
+* If `.clinerules` (or your tool) supports includes, point each repo’s tiny stub to the central file and version that stub.
+
+---
+
+## A tiny bootstrap you can drop into any repo
+
+```bash
+bash -c '
+set -euo pipefail
+TARGET=vendor/shared-configs
+REPO=git@github.com:your-org/shared-configs.git
+git submodule add -b main "$REPO" "$TARGET" 2>/dev/null || true
+rm -f .clinerules
+if command -v ln >/dev/null; then
+  ln -s "$TARGET/.clinerules" .clinerules
+else
+  # Windows fallback: copy if symlink is unavailable
+  cp -f "$TARGET/.clinerules" .clinerules
+fi
+git add .gitmodules "$TARGET" .clinerules
+git commit -m "wire up shared .clinerules" || true
+'
+```
+
+If you tell me your OS mix (macOS/Linux/Windows) and whether teammates are allergic to submodules, I can tailor this down to a single command and (optionally) a tiny CI check to prevent drift.
