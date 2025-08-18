@@ -1,3 +1,5 @@
+Problem: I often have some configuration files such as .clinerules I would like to reuse across different git repos. How to manage these configuration files efficiently? Having separated copies in different git repos is a pain.
+
 Totally hear you—copy-pasting the same config into every repo gets old fast. Here are solid, battle-tested ways to keep a single source of truth and reuse it everywhere.
 
 # Recommended: submodule + in-repo symlink (portable & versioned)
