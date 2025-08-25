@@ -4,7 +4,8 @@ a constant one
 * related to [[semantic search]] in some way
 * e.g. multi-agent frameworks, which one to pick for my problem?
 * https://www.perplexity.ai/search/what-are-popular-frameworks-no-2bv7VwC8QOuAce4tgVmKYw
-* many docs, emails, scattered: how to extract info. to answer questions about them (accomplishment, timeline of events, generating diagrams)
+* question answering based on docs and codes 
+  * many docs, emails, scattered: how to extract info. to answer questions about them (monthly or quarterly accomplishment, timeline of events for incidents, generating illustrative diagrams)
 
 work
 * what is the state of the art for a problem?  benchmarks, datasets, leaderboards
