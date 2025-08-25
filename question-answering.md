@@ -1,0 +1,2 @@
+question answering based on docs and codes 
+  * many docs, emails, scattered: how to extract info. to answer questions about them (monthly or quarterly accomplishment, timeline of events for incidents, generating illustrative diagrams)
