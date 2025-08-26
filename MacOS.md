@@ -23,6 +23,18 @@ You can fix it using the same method:
 
 https://www.perplexity.ai/search/c451cd26-9640-4368-a57f-8ef7ae835f9a#0
 
+In macOS Sonoma and newer, clicking the desktop background can hide or minimize all open windows to reveal the desktop. If you find this behavior disruptive, you can easily turn it off.
+
+Steps to Disable the Feature:
+* Click the Apple logo in the top-left corner of your screen.
+* Select System Settings.
+* In the sidebar, choose Desktop & Dock.
+* Scroll to the Desktop & Stage Manager section.
+* Find the option labeled Click wallpaper to reveal desktop (or similar wording).
+* Change the dropdown from Always to Only in Stage Manager.
+
+This will restore the previous behavior: clicking the desktop will no longer hide or minimize your open windows, unless you are actively using Stage Manager.
+
 copy to Finder -> Applications
 * try to open it once
 
