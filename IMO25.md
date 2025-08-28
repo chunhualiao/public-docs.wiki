@@ -115,3 +115,39 @@ python solver.py problem_statement.txt --log results.log --max_runs 10
 5. **Error Handling**: Graceful failure modes and retry mechanisms
 
 The system essentially creates a feedback loop where an AI solver and AI verifier work together to produce mathematically rigorous solutions to complex problems.
+
+## IMO Problem Solver Prompts Reference
+
+| Prompt Name | Purpose | When Used | Key Requirements | Why Needed |
+|-------------|---------|-----------|------------------|------------|
+| **`step1_prompt`** | Main solution generation | Initial solution & corrections | - Rigor is paramount<br/>- Complete solutions only<br/>- TeX formatting<br/>- Structured output (Summary + Detailed Solution) | Establishes the foundational requirements for mathematical rigor. Ensures solutions aren't just correct answers but properly justified proofs. |
+| **`self_improvement_prompt`** | Solution refinement | After initial solution generation | - Review and correct errors<br/>- Fill justification gaps<br/>- Follow system prompt structure | Gives the AI a chance to catch its own mistakes before external verification, improving solution quality. |
+| **`verification_system_prompt`** | Solution verification/grading | Every solution verification cycle | - Act as IMO expert grader<br/>- Find all issues<br/>- Classify errors vs gaps<br/>- Step-by-step verification | Creates an independent "judge" to rigorously evaluate solutions, preventing the solver from being overly lenient with itself. |
+| **`verification_reminder`** | Verification task context | Appended to verification requests | - Generate summary and verification log<br/>- Justify each step | Ensures the verification AI understands its specific task within the broader context. |
+| **`correction_prompt`** | Bug report integration | When verification fails | - Address specific issues from bug report<br/>- Add explanations to avoid misunderstandings<br/>- Maintain system prompt compliance | Provides targeted feedback for improvement, allowing the solver to address specific weaknesses rather than starting over. |
+| **`check_verification_prompt`** | Verification review | Post-verification assessment (commented out) | - Review findings for validity<br/>- Distinguish genuine flaws from concise arguments | Would help catch overly strict verification, but currently unused in the implementation. |
+| **Completeness Check** | Solution validation | After solution generation | - Determine if solution claims completeness<br/>- Simple yes/no response | Ensures the system only proceeds with solutions that claim to be complete, filtering out partial attempts. |
+| **Correctness Check** | Verification interpretation | After each verification | - Interpret verification results<br/>- Simple yes/no on solution correctness | Converts complex verification reports into binary decisions for the main logic loop. |
+
+## Prompt Flow Architecture
+
+### Primary Generation Flow
+1. **`step1_prompt`** → AI generates initial solution
+2. **`self_improvement_prompt`** → AI refines its own work
+3. **Solution enters verification cycle**
+
+### Verification & Correction Cycle
+1. **`verification_system_prompt` + `verification_reminder`** → Independent AI evaluates solution
+2. **Correctness Check** → Binary interpretation of verification
+3. **`correction_prompt`** (if needed) → Targeted improvement using bug report
+4. **Repeat until success criteria met**
+
+## Design Philosophy
+
+**Separation of Concerns**: The system uses different prompts for different AI "roles" (solver vs. grader) to avoid conflicts of interest.
+
+**Iterative Refinement**: Multiple prompts support a feedback loop where solutions are continuously improved based on rigorous evaluation.
+
+**Quality Gates**: Various check prompts ensure only high-quality, complete solutions proceed through the pipeline.
+
+**Structured Output**: Prompts enforce consistent formatting, making it easier to parse and process results programmatically.
