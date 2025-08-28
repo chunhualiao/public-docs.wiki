@@ -1,4 +1,5 @@
 [[iterative problem solving and verification using LLM]]
+* [[iterative legislative anlaysis]]
 
 https://github.com/lyang36/IMO25
 
