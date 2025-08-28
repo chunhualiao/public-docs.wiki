@@ -57,3 +57,14 @@ curl http://localhost:11434/api/chat -d '{
   "stream": false
 }'
 ```
+
+### combined together
+
+```
+"messages": [
+  {"role": "system", "content": "You are a geography expert who provides concise and accurate answers about world capitals."},
+  {"role": "user", "content": "What is the capital of Brazil?"},
+  {"role": "assistant", "content": "The capital of Brazil is Brasília."},
+  {"role": "user", "content": "And what about Japan?"}
+]
+```
