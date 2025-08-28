@@ -1,3 +1,5 @@
+[[iterative problem solving and verification using LLM]]
+
 https://github.com/lyang36/IMO25
 
 This code implements an automated IMO (International Mathematical Olympiad) problem solver using OpenAI's API. Here's a comprehensive explanation:
