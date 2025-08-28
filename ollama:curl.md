@@ -28,3 +28,32 @@ curl http://localhost:11434/api/chat -d '{
 ```
 
 {"model":"gemma3:27b","created_at":"2025-08-28T23:29:21.260150245Z","message":{"role":"assistant","content":"The capital of France is **Paris**. \n\nIt's also the country's most populous city! 🇫🇷\n\n\n\n"},"done_reason":"stop","done":true,"total_duration":1001581583,"load_duration":98220358,"prompt_eval_count":16,"prompt_eval_duration":56346831,"eval_count":27,"eval_duration":846236455}
+
+### Multiple rounds
+
+```
+"messages": [
+  {"role": "user", "content": "Hi, I have a question."},
+  {"role": "assistant", "content": "Ask away!"},
+  {"role": "user", "content": "What is the capital of France?"}
+]
+```
+
+### with system message
+
+```
+curl http://localhost:11434/api/chat -d '{
+  "model": "llama3.1",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a knowledgeable geography expert who provides concise and accurate answers about world capitals."
+    },
+    {
+      "role": "user",
+      "content": "What is the capital of Brazil?"
+    }
+  ],
+  "stream": false
+}'
+```
