@@ -2,6 +2,52 @@ https://github.com/lyang36/IMO25
 
 This code implements an automated IMO (International Mathematical Olympiad) problem solver using OpenAI's API. Here's a comprehensive explanation:
 
+```mermaid
+graph TD
+    A[Start: Read Problem File] --> B[Generate Initial Solution]
+    B --> C[Self-Improvement Step]
+    C --> D[Verify Solution]
+    D --> E{Verification Passes?}
+    
+    E -->|Yes| F[Increment Correct Count]
+    E -->|No| G[Increment Error Count<br/>Reset Correct Count]
+    
+    F --> H{Correct Count >= 5?}
+    G --> I{Error Count >= 10?}
+    
+    H -->|Yes| J[✅ SUCCESS: Return Solution]
+    H -->|No| K[Continue Verification Loop]
+    
+    I -->|Yes| L[❌ FAILURE: Return None]
+    I -->|No| M[Generate Corrected Solution<br/>Using Bug Report]
+    
+    K --> D
+    M --> D
+    
+    N{Max Iterations<br/>Reached?} --> O[❌ TIMEOUT FAILURE]
+    
+    style J fill:#90EE90
+    style L fill:#FFB6C1
+    style O fill:#FFB6C1
+    
+    subgraph "Verification Process"
+        V1[Extract Detailed Solution]
+        V2[Send to Verification Prompt]
+        V3[Get Verification Response]
+        V4[Check if Solution is Correct]
+        V5[Generate Bug Report if Needed]
+        
+        V1 --> V2 --> V3 --> V4 --> V5
+    end
+    
+    subgraph "API Interaction"
+        API1[Build Request Payload]
+        API2[Send HTTP Request]
+        API3[Extract Response Text]
+        
+        API1 --> API2 --> API3
+    end
+```
 ## Overview
 
 The script uses an iterative approach with AI to solve complex mathematical problems by generating solutions, verifying them, and refining them until a correct solution is found.
