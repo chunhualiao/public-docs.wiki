@@ -1,5 +1,6 @@
 
 [[ollama:streaming mode]]
+* [[ollama:curl]]
 
 [[tokens per second]]
 
