@@ -42,10 +42,19 @@ SCIAgents: automating scientific discovery through multi-agent intelligent graph
 * Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
 
 ### Deep Research, related work
+
+https://deepresearch-bench.github.io/
  
 GPT-Researcher — a mature multi-agent “deep research” tool that plans, crawls, aggregates sources, and outputs long research reports with citations (PDF/DOCX/Markdown). Apache-2.0; active releases and strong adoption. Useful as a drop-in “research + draft” microservice.  https://github.com/assafelovic/gpt-researcher
 
 STORM (Stanford OVAL) — a modular “knowledge curation” system that researches a topic on the web, auto-outlines, then writes a full-length, Wikipedia-style article with citations; actively maintained, MIT-licensed, with a Python package (knowledge-storm) and a demo. Excellent as a scaffold for Related Work / Background. https://github.com/stanford-oval/storm
+
+langchain-ai/open_deep_research
+* Description: Configurable deep research agent for generating reports across model providers and search tools; ranks high on Deep Research Bench.
+* Key Features: Supports multiple LLMs/search APIs; LangGraph Studio UI; evaluation on 100 PhD-level tasks; human-in-the-loop options; legacy multi-agent/parallel processing.
+* Automation Level: Automates research synthesis and report writing; iterative for depth.
+* Community & Metrics: Active issues/PRs (e.g., setup guides). (Stars: Emerging; Forks: Moderate; Last commit: Recent.)
+* Why Best: Flexible and benchmarked; integrates with LangChain ecosystem for custom workflows.
 
 ## "AI Tools for Research: Recommendations from Nature"
 
