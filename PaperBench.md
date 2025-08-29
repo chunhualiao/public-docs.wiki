@@ -1,3 +1,5 @@
+[[AI scientist]]
+
 https://www.alphaxiv.org/abs/2504.01848
 
 PaperBench: Evaluating AI’s Ability to Replicate AI Research, April 2025
