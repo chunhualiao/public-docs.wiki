@@ -31,7 +31,7 @@ The ai scientist: Towards fully automated open-ended scientific discovery. arXiv
 [[SakanaAI:AI Scientist]]
 
 AI-Researcher: Fully-Automated Scientific Discovery with LLM Agents
-* github.com/HKUDS/AI-Researcher
+* github.com/HKUDS/AI-Researcher  [[HKUDS:AI Researcher]]
 
 Agent Laboratory: Using LLM Agents as Research Assistants
 
