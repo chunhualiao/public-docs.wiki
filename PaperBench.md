@@ -2,6 +2,8 @@ https://www.alphaxiv.org/abs/2504.01848
 
 PaperBench: Evaluating AI’s Ability to Replicate AI Research, April 2025
 
+PaperBench is a benchmark released by OpenAI on April 2, 2025, designed to evaluate how well AI agents can replicate state-of-the-art AI research. The project challenges agents to reproduce 20 selected ICML 2024 papers from scratch, using only the paper text (no original code), and includes over 8,300 fine-grained tasks across areas like deep reinforcement learning and probabilistic methods. It's part of OpenAI's preparedness efforts to assess AI capabilities in autonomous research, with automated grading via LLMs (validated against human rubrics) and a focus on skills like planning, coding, debugging, and analysis. Results show top models like Claude 3.5 Sonnet achieving only about 21% success, while human PhDs score around 41% after 48 hours, highlighting gaps in execution despite strong planning. The benchmark's code and dataset are open-sourced on GitHub. It's been discussed in comparisons with other models (e.g., o1, Gemini 2.5 Pro) and benchmarks like SWE-Bench, with some noting its reliability due to low contamination risk.
+
 ## How is a paper replicated? 
 
 The paper "PaperBench: Evaluating AI's Ability to Replicate AI Research" details a benchmark where AI agents are tasked with replicating research papers. The "prompts" used to guide the AI agents in this replication process include the research paper itself, specific system messages for the AI agent's architecture, and detailed task instructions. Here's a breakdown:
