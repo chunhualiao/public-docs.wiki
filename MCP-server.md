@@ -3,6 +3,19 @@ Cine Extension via OpenRouter
   * Brave Search
   * Markdownify: converting almost anything to Markdown
 
+
+The [[DeepCode]] repository uses the following MCP (Model Context Protocol) servers and tools:
+- brave: Web Search Engine for real-time information retrieval via Brave Search API.
+- bocha-mcp: Alternative Search with independent API access.
+- filesystem: For local file and directory management, read/write operations.
+- fetch: For web content retrieval from URLs and web resources.
+- github-downloader: For cloning and downloading GitHub repositories for analysis.
+- file-downloader: For downloading and converting files (PDF, DOCX, etc.) to Markdown.
+- command-executor: For executing bash/shell commands for environment management.
+- code-implementation: Comprehensive code reproduction with execution and testing.
+- code-reference-indexer: Intelligent indexing and search of code repositories.
+- document-segmentation: Intelligent document segmentation for large papers and technical documents.
+
 # Finding MCP Servers for AI Application Development
 
 The Model Context Protocol (MCP) has rapidly emerged as a crucial building block for AI application development, creating standardized connections between AI models and data sources. Since its open-sourcing by Anthropic in November 2024, MCP has seen remarkable industry adoption across major IDEs and AI tools. For developers looking to enhance their AI applications with MCP servers, there are now several established repositories and directories where these servers can be discovered and accessed.
