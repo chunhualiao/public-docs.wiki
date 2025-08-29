@@ -72,6 +72,8 @@ langchain-ai/open_deep_research
 
 [[PaperBench]] of OpenAI
 
+[[Paper2Code]] of https://github.com/HKUDS/DeepCode
+
 ## "AI Tools for Research: Recommendations from Nature"
 
 Five main categories, each with specific tools mentioned in the Nature article:
