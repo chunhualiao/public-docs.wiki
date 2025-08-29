@@ -28,6 +28,8 @@ The ai scientist: Towards fully automated open-ended scientific discovery. arXiv
 * The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
   * https://github.com/SakanaAI/AI-Scientist-v2
 
+[[SakanaAI:AI Scientist]]
+
 AI-Researcher: Fully-Automated Scientific Discovery with LLM Agents
 * github.com/HKUDS/AI-Researcher
 
