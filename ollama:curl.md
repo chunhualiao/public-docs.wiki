@@ -1,5 +1,54 @@
 [[ollama]]
 
+## Latest and greatest 
+
+```
+#!/bin/bash
+# Simple LLM client test: send JSON input to Ollama and print the response text only, collapsing lines
+# Uses only the /api/chat endpoint (non-stream mode)
+# example: bash tests/llm-client-basic.sh samples/llm-client-basic.input
+
+set -e
+
+INPUT_FILE="$1"
+MODEL=$(jq -r .model "$INPUT_FILE")
+PROMPT=$(jq -r .prompt "$INPUT_FILE")
+
+# Use jq to safely construct the JSON payload, avoiding manual escaping
+JSON_PAYLOAD=$(jq -n --arg model "$MODEL" --arg prompt "$PROMPT" \
+  '{model: $model, messages: [{role: "user", content: $prompt}], stream: false}')
+
+CURL_CMD="curl -s -X POST http://localhost:11434/api/chat -H \"Content-Type: application/json\" -d '$JSON_PAYLOAD'"
+
+echo "==== LLMClient Basic Test ===="
+echo "Model: $MODEL"
+echo "Prompt:"
+echo "-----------------------------"
+echo "$PROMPT"
+echo "-----------------------------"
+echo "Curl command:"
+echo "$CURL_CMD"
+
+RAW_RESPONSE=$(eval "$CURL_CMD" 2>&1)
+EXIT_CODE=$?
+
+# Try to extract .message.content or .error from the JSON
+RESPONSE=$(echo "$RAW_RESPONSE" | jq -r '.message.content // .error // empty' 2>/dev/null)
+
+echo "Response:"
+echo "-----------------------------"
+if [ -n "$RESPONSE" ]; then
+  echo "$RESPONSE"
+else
+  echo "$RAW_RESPONSE"
+fi
+if [ $EXIT_CODE -ne 0 ]; then
+  echo "ERROR: curl command failed with exit code $EXIT_CODE"
+fi
+echo "============================="
+
+```
+
 ## Generate
 
 ```
