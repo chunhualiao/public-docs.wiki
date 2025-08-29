@@ -41,6 +41,18 @@ Researchagent: Iterative research idea generation over scientific literature wit
 SCIAgents: automating scientific discovery through multi-agent intelligent graph reasoning, Sep, 2024
 * Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
 
+
+### Literature search
+
+Paper QA: [alpharxiv.org](https://www.alphaxiv.org/)
+
+Future-House/paper-qa
+* Description: High-accuracy RAG tool for querying scientific documents/PDFs, generating grounded answers with in-text citations; focused on literature.
+* Key Features: Agentic workflows for iterative refinement; metadata fetching (citations, journals); full-text search; LLM re-ranking/contextual summarization; CLI (pqa); supports multimodal (images/tables); bundled settings (e.g., high_quality, wikicrow for Wikipedia emulation).
+* Automation Level: Automates evidence gathering, answer generation, and validation; aids literature reviews/drafting.
+* Community & Metrics: Open for contributions. (Stars: Moderate; Forks: Growing; Last commit: Recent.)
+Why Best: State-of-the-art for scientific RAG; reduces manual PDF handling; integrates with tools like Semantic Scholar.
+
 ### Deep Research, related work
 
 https://deepresearch-bench.github.io/
