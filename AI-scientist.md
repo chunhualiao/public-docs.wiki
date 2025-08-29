@@ -37,6 +37,12 @@ Researchagent: Iterative research idea generation over scientific literature wit
 SCIAgents: automating scientific discovery through multi-agent intelligent graph reasoning, Sep, 2024
 * Can llms generate novel research ideas? a large-scale human study with 100+ nlp researchers. arXiv preprint arXiv:2409.04109, 2024.
 
+### Deep Research, related work
+ 
+GPT-Researcher — a mature multi-agent “deep research” tool that plans, crawls, aggregates sources, and outputs long research reports with citations (PDF/DOCX/Markdown). Apache-2.0; active releases and strong adoption. Useful as a drop-in “research + draft” microservice.  https://github.com/assafelovic/gpt-researcher
+
+STORM (Stanford OVAL) — a modular “knowledge curation” system that researches a topic on the web, auto-outlines, then writes a full-length, Wikipedia-style article with citations; actively maintained, MIT-licensed, with a Python package (knowledge-storm) and a demo. Excellent as a scaffold for Related Work / Background. https://github.com/stanford-oval/storm
+
 ## "AI Tools for Research: Recommendations from Nature"
 
 Five main categories, each with specific tools mentioned in the Nature article:
