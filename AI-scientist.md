@@ -68,6 +68,10 @@ langchain-ai/open_deep_research
 * Community & Metrics: Active issues/PRs (e.g., setup guides). (Stars: Emerging; Forks: Moderate; Last commit: Recent.)
 * Why Best: Flexible and benchmarked; integrates with LangChain ecosystem for custom workflows.
 
+### Reproducing paper results
+
+[[PaperBench]] of OpenAI
+
 ## "AI Tools for Research: Recommendations from Nature"
 
 Five main categories, each with specific tools mentioned in the Nature article:
