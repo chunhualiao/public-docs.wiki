@@ -8,6 +8,8 @@ Question: what are best open source solutions to answer questions about a large 
 
 ## DeepWiki-Open
 
+[[DeepWiki-Open]]
+
 I'll create a diagram to explain how the question answering system works in DeepWiki's codebase <cite/>.
 
 ```mermaid
