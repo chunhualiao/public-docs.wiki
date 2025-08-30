@@ -1,5 +1,7 @@
 [[RAG]]
 
+[[DeepWiki-Open vs SOTA]]
+
 https://github.com/AsyncFuncAI/deepwiki-open
 * use DeepWiki to understand DeepWiki-Open https://deepwiki.com/AsyncFuncAI/deepwiki-open
   * https://deepwiki.com/search/how-does-deepwikiopen-generate_4f0ccbb6-729d-43d9-9ee5-0f86605b9745
