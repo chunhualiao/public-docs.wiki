@@ -1,5 +1,9 @@
 [[DeepWiki-Open]]
 
+[[DeepWiki-Open:diagram generation vs SOTA]]
+
+# Question Answering
+
 Looking at your question about whether DeepWiki's question answering design is state-of-the-art, I can analyze the current implementation and compare it to modern best practices <cite/>.
 
 ## Current DeepWiki Design Analysis
