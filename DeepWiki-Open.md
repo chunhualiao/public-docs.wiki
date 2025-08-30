@@ -8,6 +8,8 @@ https://github.com/AsyncFuncAI/deepwiki-open
 
 When generating content for a wiki page, DeepWiki includes specific instructions in its prompt to the AI model to create Mermaid diagrams: page.tsx:255-262
 
+## Diagrams
+
 These instructions explicitly ask the AI to include Mermaid diagrams to visualize:
 * Component relationships
 * Data flow
