@@ -4,6 +4,8 @@ The major innovations of the DeepSeek-R1 paper revolve around its advancements i
 
 * [[DeepSeek-R1:Code2Doc]]
 
+[[DeepSeek-R1:nature paper]]
+
 ---
 
 ### **1. Pure Reinforcement Learning (RL) for Reasoning**
