@@ -1,5 +1,8 @@
 The major innovations of the DeepSeek-R1 paper revolve around its advancements in reasoning capabilities for large language models (LLMs) and its contributions to the broader AI community. Here’s a summary of the key innovations:
 
+
+[[DeepSeek-R1:reproduction]]
+
 [[reasoning capabilities]]
 
 * [[DeepSeek-R1:Code2Doc]]
