@@ -4,6 +4,9 @@ information retrieval
 
 [[AI scientist:deep research]]
 
+Prompts
+* what are the best open source projects that can automatically conduct computer experiments and write a paper regarding parallelizing a graph layout algorithm using OpenMP?
+
 ## workshops and conferences
 
 The first academic workshop explicitly aimed at accepting only AI-generated papers is **Agents4Science 2025**, organized by researchers at Stanford University. This conference solicits papers where AI is the primary author, with humans acting as advisors, and initial reviews are conducted by AI systems. It was announced to assess the potential and limitations of AI-generated scientific work, as current venues often do not allow such submissions.
