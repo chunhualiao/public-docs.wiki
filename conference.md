@@ -1,3 +1,5 @@
+[[publication venue]]s
+
 cs ranks
 
 https://ccfddl.com/
