@@ -56,6 +56,7 @@ Graphviz, an acronym for Graph Visualization Software, is a powerful open-source
 This article delves into the intricacies of Graphviz's `dot` program, exploring its layout algorithm, implementation details, potential performance bottlenecks, and strategies for optimization.
 
 ### The `dot` Layout Algorithm: A Four-Phase Approach
+<img width="321" height="898" alt="Screenshot 2025-09-19 at 11 46 57 AM" src="https://github.com/user-attachments/assets/1c2723fb-d7ef-496b-82a6-8dba574d7f9d" />
 
 The `dot` layout algorithm is a sophisticated process that transforms a textual DOT graph description into a visually appealing two-dimensional diagram. This process, largely based on the work of Sugiyama, Tagawa, and Toda, can be broken down into four distinct phases:
 
