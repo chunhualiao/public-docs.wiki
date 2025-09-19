@@ -108,3 +108,13 @@ While the `dot` algorithm is highly effective for many graphs, it can encounter 
     * **Incremental Layout:** While not a core feature of the standard `dot` program, some systems that use Graphviz can implement incremental layout algorithms, where only the changed portions of a graph are re-laid out, saving significant computation time.
 
 In conclusion, Graphviz's `dot` program remains a cornerstone of graph visualization due to its powerful and well-reasoned layout algorithm. By understanding the principles behind its phased approach, the intricacies of its implementation, and the strategies for navigating its performance limitations, users can effectively harness its capabilities to create clear, informative, and aesthetically pleasing hierarchical visualizations of complex data.
+
+## Function-level profiling
+
+macOS sample command
+
+Call graph of the dot layout algorithm based on profiling results. Node colors indicate the percentage of total execution time spent in each
+function (darker blue = higher percentage). Dashed lines indicate memory allocation operations.
+
+<img width="337" height="935" alt="Screenshot 2025-09-19 at 11 41 16 AM" src="https://github.com/user-attachments/assets/dbde5475-dea3-4969-928b-53e3784e9131" />
+
