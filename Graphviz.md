@@ -66,6 +66,11 @@ The `dot` layout algorithm is a sophisticated process that transforms a textual 
 
 3.  **Node Ordering and Crossing Minimization:** With nodes assigned to their respective ranks, the next challenge is to arrange them within each rank to minimize the number of edge crossings. This is a notoriously difficult combinatorial problem (NP-complete). The `dot` program employs a heuristic approach to tackle this. It iteratively sweeps through the ranks, adjusting the order of nodes in one rank based on the positions of their neighbors in the adjacent rank. This process is repeated until a satisfactory ordering with minimal crossings is achieved.
 
+Detailed flow diagram of the crossing minimization process
+
+<img width="662" height="2182" alt="image" src="https://github.com/user-attachments/assets/057d6d63-c052-4e54-9087-41bf1c8be2a0" />
+
+
 4.  **Coordinate Assignment and Edge Routing:** In the final phase, the algorithm determines the precise x-coordinates for each node, aiming to keep edges short and straight. This is another optimization problem where the positions of nodes are adjusted to minimize a cost function related to edge lengths and angles. Once the final node positions are set, the paths for the edges are calculated. For straight edges, this is straightforward. However, for edges that are not straight lines (splines), the algorithm calculates a smooth curve that avoids overlapping with other nodes and edges, ensuring a clear and readable final output.
 
 ### Implementation Details: Under the Hood of `dot`
