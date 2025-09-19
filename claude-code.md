@@ -20,6 +20,14 @@ Tips for getting started:
 
 ```
 
+## configure with litellm server
+
+```
+export ANTHROPIC_BASE_URL="https://you-own-server"
+export ANTHROPIC_AUTH_TOKEN="sk-????"
+export ANTHROPIC_MODEL="claude-sonnet-3.7"
+```
+
 ## configuration
 
 ```
