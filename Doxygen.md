@@ -10,7 +10,7 @@ test
 
 [[doxygen:config:all func bodies]]
 
-## config
+## configure file: Doxyfile
 
 doxygen -G Doxygen # initialize a config file 
 
