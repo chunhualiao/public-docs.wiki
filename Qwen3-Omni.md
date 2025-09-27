@@ -1,3 +1,36 @@
+## New contributions
+
+Based on the technical report, Qwen3-Omni introduces several significant contributions that distinguish it from prior studies in the literature. The central theme is achieving a truly integrated multimodal system without the performance trade-offs that have plagued previous models.
+
+Here are the key new contributions presented in the paper:
+
+#### 1. Overcoming the Modality-Performance Trade-off
+
+This is the most significant contribution claimed by the authors. Prior multimodal models often faced a "modality trade-off," where improving performance in one modality (e.g., vision) would lead to a degradation in another (e.g., text). The report provides what it calls the "first evidence that fully integrated, end-to-end multimodal training can be achieved without degrading core language capability and other modalities" (page 16). Qwen3-Omni demonstrates that it can match the performance of same-sized, specialized unimodal models in text and vision while adding state-of-the-art audio capabilities.
+
+#### 2. State-of-the-Art Performance in Audio Modalities
+
+While many models have focused on text and vision, Qwen3-Omni makes a major leap in audio processing. The abstract states that it achieves open-source state-of-the-art (SOTA) on 32 audio and audio-visual benchmarks and overall SOTA on 22 of them. It specifically outperforms strong closed-source models like Gemini 2.5 Pro, Seed-ASR, and GPT-40-Transcribe on numerous audio tasks. This is largely attributed to its new **Audio Transformer (AuT) encoder**, which was trained from scratch on 20 million hours of supervised audio data (page 4).
+
+#### 3. Architectural and System-Level Innovations
+
+Compared to its predecessor (Qwen2.5-Omni) and other models, Qwen3-Omni introduces several key upgrades for better performance, scalability, and speed (page 2):
+
+*   **Mixture-of-Experts (MoE) Architecture:** Both the "Thinker" (reasoning) and "Talker" (speech generation) components use MoE designs, which allows for high concurrency and faster inference, making the large model more efficient to serve.
+*   **Improved Speech Generation Pipeline:** The model uses a multi-codebook system and a lightweight causal **ConvNet (Code2Wav)** instead of a more complex one. This enables very low-latency streaming, achieving an end-to-end first-packet latency of just 234 ms in a cold-start setting (page 1).
+*   **Unified Positional Encoding:** It uses a refined **Time-aligned Multimodal Rotary Position Embedding (TM-RoPE)** that directly aligns audio and video representations to absolute timestamps, allowing for more flexible and robust handling of streaming inputs of arbitrary duration (page 5).
+
+#### 4. Introduction of Novel, Specialized Models
+
+The research didn't just produce a single model but a suite of them, addressing specific needs in the research community:
+
+*   **A "Thinking" Model for Enhanced Reasoning:** The report introduces Qwen3-Omni-30B-A3B-Thinking, a variant specifically designed to "explicitly reason over inputs from any modality," showing improved performance on complex reasoning tasks across text, vision, and audiovisual inputs (page 1).
+*   **A Dedicated Audio Captioning Model:** The authors identify a lack of general-purpose audio captioning models in the research community. To fill this gap, they created **Qwen3-Omni-30B-A3B-Captioner**, which produces detailed and low-hallucination captions for any audio input (page 8).
+
+In summary, the primary contribution of the Qwen3-Omni report is the demonstration that a single, unified model can achieve excellence across text, image, audio, and video without compromise, supported by novel architectural designs, SOTA performance in audio, and the release of new models for advanced reasoning and audio captioning.
+
+## How to handle different modalities?
+
 Of course. Based on the "Qwen3-Omni Technical Report," the model handles different modalities through a unified architecture that processes inputs and generates outputs without performance degradation compared to specialized single-modal models.
 
 Here's a breakdown of its approach:
