@@ -15,7 +15,7 @@ The model uses specialized encoders to convert each type of input into a format 
 
 *   **Audio:** Audio inputs are first resampled to 16 kHz and converted into a 128-channel mel-spectrogram. This spectrogram is then processed by a dedicated **Audio Transformer (AuT)** encoder, which is a powerful model trained from scratch on 20 million hours of audio data.
 *   **Vision (Image and Video):** For visual inputs, the model employs the vision encoder from Qwen3-VL, which was initialized from SigLIP2-So400m. This allows it to handle both still images and video frames. To preserve information in videos, it samples frames at a dynamic rate.
-*   **Text:** Text inputs are processed using Qwen's tokenizer, which uses byte-level byte-pair encoding.
+*   **Text:** Text inputs are processed using Qwen's [[tokenizer]], which uses byte-level byte-pair encoding.
 
 ### Unifying Modalities with Positional Embedding
 
