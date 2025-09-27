@@ -1,3 +1,29 @@
+## Model size
+
+Based on the "Qwen3-Omni Technical Report," the model has a modular architecture, and the parameter count is distributed across its different components. The main version detailed in the paper is the **Qwen3-Omni-30B-A3B**.
+
+Table 1 on page 6 of the report provides a clear breakdown of the parameters for each module:
+
+*   **Thinker (MoE Transformer):** 30B-A3B (30 Billion parameters)
+*   **Talker (MoE Transformer):** 3B-A0.3B (3 Billion parameters)
+*   **Audio Encoder (AuT):** 650M (650 Million parameters)
+*   **Vision Encoder (SigLIP2-So400M):** 540M (540 Million parameters)
+*   **MTP (Dense Transformer):** 80M (80 Million parameters)
+*   **Code2wav (ConvNet):** 200M (200 Million parameters)
+
+The "30B" in the model's name primarily refers to the size of the **Thinker** module, which handles the core multimodal understanding and reasoning. The total number of parameters is the sum of all these components, but the 30 billion parameter Thinker is the largest and most central part of the system.
+
+That's an excellent question. While the paper doesn't explicitly define the "A3B" notation, it's a standard convention used to describe the architecture of **Mixture-of-Experts (MoE)** models.
+
+Here's what it means in the context of "30B-A3B":
+
+*   **30B:** This refers to the **total number of parameters** in the model, which is 30 billion. This is the sum of all parameters across all the different "expert" networks within the model.
+*   **A3B:** This stands for **3 Billion Active parameters**. In an MoE model, not all parameters are used for every calculation. Instead, a routing mechanism selects a small subset of "experts" to process each input token. The "A3B" indicates that the combined size of the experts used for any single token is approximately 3 billion parameters.
+
+In short, "30B-A3B" describes a Mixture-of-Experts model that has a vast knowledge capacity stored in 30 billion total parameters, but it remains computationally efficient during inference by only activating about 3 billion of those parameters at any given time.
+
+As shown in **Table 1 on page 6**, this MoE architecture is used for both the **Thinker** (30B-A3B) and the **Talker** (3B-A0.3B) modules of Qwen3-Omni.
+
 ## New contributions
 
 Based on the technical report, Qwen3-Omni introduces several significant contributions that distinguish it from prior studies in the literature. The central theme is achieving a truly integrated multimodal system without the performance trade-offs that have plagued previous models.
