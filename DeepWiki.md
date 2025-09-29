@@ -1,13 +1,17 @@
 [[read]]
 
-
-
 https://github.com/AsyncFuncAI/deepwiki-open
 * [[DeepWiki-Open]]
 * [[DeepWiki:deep research]]
 
 DeepWiki offers a research-driven mode that dives deeper into the codebase. This includes identifying potential issues, optimization opportunities, and even architectural critiques, functioning similarly to a senior code reviewer.
 * [[DeepWiki:diagram]]
+
+# Secret Sauce
+
+key alpha: system architecture diagrams
+* naive use of directory layouts: not good, since people put unrelated files into a folder 
+* better signal: commit history, people own subsystems, they commit changes that belong to the same subsystem! wow. Interesting!
 
 # Perplexity
 
