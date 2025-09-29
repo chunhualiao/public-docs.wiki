@@ -1,10 +1,13 @@
 [[read]]
 
+
+
 https://github.com/AsyncFuncAI/deepwiki-open
 * [[DeepWiki-Open]]
 * [[DeepWiki:deep research]]
 
 DeepWiki offers a research-driven mode that dives deeper into the codebase. This includes identifying potential issues, optimization opportunities, and even architectural critiques, functioning similarly to a senior code reviewer.
+* [[DeepWiki:diagram]]
 
 # Perplexity
 
