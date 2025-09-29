@@ -9,6 +9,8 @@ DeepWiki offers a research-driven mode that dives deeper into the codebase. This
 
 # Secret Sauce
 
+https://www.youtube.com/watch?v=cX4-e25xQhg
+
 key alpha: system architecture diagrams
 * naive use of directory layouts: not good, since people put unrelated files into a folder 
 * better signal: commit history, people own subsystems, they commit changes that belong to the same subsystem! wow. Interesting!
