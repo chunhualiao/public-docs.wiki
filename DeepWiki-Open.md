@@ -17,6 +17,7 @@ These instructions explicitly ask the AI to include Mermaid diagrams to visualiz
 * Processes or workflows
 * Class hierarchies
 * State transitions
+
 The system provides detailed formatting guidelines to ensure the diagrams are properly structured: page.tsx:263-271
 
 Importantly, DeepWiki instructs the AI to create vertically-oriented diagrams using "graph TD" (top-down) format to ensure better readability: page.tsx:264-267
