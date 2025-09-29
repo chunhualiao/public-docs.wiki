@@ -1,5 +1,10 @@
 [[DeepWiki-Open]]
 
+TODO
+* try it out
+* compare the quality vs. deepwiki.com for  analyzing deepWiki-Open or ROSE
+
+
 Yes, DeepWiki can be deployed and function without internet connectivity using local Ollama models. [1](#0-0) 
 
 ## Offline Deployment Options
