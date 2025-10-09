@@ -2,6 +2,10 @@ https://pdfresizer.com/crop
 
 https://www.sejda.com/html-to-pdf   list of ulrs to pdfs
 
+extract pdf
+* gs -sDEVICE=pdfwrite -dNOPAUSE -dBATCH -dFirstPage=3 -dLastPage=7 -sOutputFile=output.pdf input.pdf
+
+
 Here’s a rundown of **the best PDF text extraction solutions** as of 2025, depending on your needs:
 
 ---
