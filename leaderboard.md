@@ -8,6 +8,7 @@ https://scale.com/leaderboard
 
 https://livebench.ai/#/
 
+https://www.agent-arena.com/  
 
 https://lmarena.ai/?leaderboard
 * [[Gemini-2.0]]
