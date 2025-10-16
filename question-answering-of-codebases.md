@@ -6,6 +6,10 @@ Question: what are best open source solutions to answer questions about a large 
 * [[QA of codebases:Perplexity deep research]]
 * [[QA of codebases:GPT-4o]]
 
+## example questions
+
+[[20 questions about a git repo]]
+
 ## DeepWiki-Open
 
 [[DeepWiki-Open]]
