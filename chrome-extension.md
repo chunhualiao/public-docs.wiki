@@ -1,0 +1,1 @@
+how to load a zip using a developer mode?
