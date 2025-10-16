@@ -1,3 +1,5 @@
+
+```
 ## Q01: What problem does this project solve, and who is the intended audience?
 ## Q02: How do I install and run it locally (including prerequisites and dependencies)?
 ## Q03: What's the minimal "Hello World" or quick-start example?
@@ -18,3 +20,4 @@
 ## Q18: What is the testing strategy (unit/integration/e2e/property/fuzz), coverage levels, and how are flaky tests managed?
 ## Q19: What observability exists (logging levels, structured logs, metrics/traces), and how is debugging enabled in production?
 ## Q20: What is the security model (authN/authZ, input validation, sandboxing) and supply-chain hardening practices?
+```
