@@ -3,6 +3,7 @@ information retrieval
 * https://github.com/bin123apple/InfantAgent
 
 [[AI scientist:deep research]]
+* [[LLM-as-judge]]
 
 Prompts
 * what are the best open source projects that can automatically conduct computer experiments and write a paper regarding parallelizing a graph layout algorithm using OpenMP?
