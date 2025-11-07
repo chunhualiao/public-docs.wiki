@@ -1,3 +1,7 @@
+[[code search]]
+* https://www.sciencedirect.com/science/article/pii/S0164121223002510
+
+
 To integrate DeepWiki's QA interface (which provides AI-powered question-answering, wiki structure reading, and content retrieval for indexed GitHub repositories like rose-compiler/rose) into your Cline workflow in VS Code for generating ROSE API code, leverage the official DeepWiki MCP server. 
 
 This is a free, remote MCP-compatible service that gives programmatic access to DeepWiki's capabilities without requiring authentication for public repos like ROSE. Cline supports MCP servers natively, allowing it to call DeepWiki tools (e.g., `ask_question` for code examples) during code generation tasks.
