@@ -1,6 +1,6 @@
 [[code search]]
 * https://www.sciencedirect.com/science/article/pii/S0164121223002510
-
+* https://www.sciencedirect.com/science/article/pii/S0164121223003436
 
 To integrate DeepWiki's QA interface (which provides AI-powered question-answering, wiki structure reading, and content retrieval for indexed GitHub repositories like rose-compiler/rose) into your Cline workflow in VS Code for generating ROSE API code, leverage the official DeepWiki MCP server. 
 
