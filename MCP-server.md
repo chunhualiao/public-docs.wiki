@@ -4,6 +4,11 @@ Cine Extension via OpenRouter
   * Markdownify: converting almost anything to Markdown
 
 
+Docling: parse pdfs with images
+
+Playwright: access browser
+
+
 The [[DeepCode]] repository uses the following MCP (Model Context Protocol) servers and tools:
 - brave: Web Search Engine for real-time information retrieval via Brave Search API.
 - bocha-mcp: Alternative Search with independent API access.
