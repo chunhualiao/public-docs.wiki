@@ -11,7 +11,7 @@ Questions: https://deepwiki.com/cline/cline
 * [[cline:file creation and editing]]
 
 [[cline:ROSE api]]
-
+* [[Cline:MCP server]]
 ## overview
 
 [[cline:rules]]
