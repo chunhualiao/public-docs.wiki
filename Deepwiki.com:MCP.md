@@ -10,6 +10,10 @@ The base server URL is `https://mcp.deepwiki.com/`, with endpoints supporting SS
 Since this is a remote MCP server designed for integration with AI coding assistants (e.g., Cline in VS Code, Claude Desktop, Cursor, or Devin), testing typically involves configuring your client to connect to the server and then invoking its tools via prompts or API calls. No local installation is needed. Here's how to set it up and test:
 
 1. **Configure the MCP Server in Your Client**:
+
+
+Users > liao6 > Library › Application Support › Code > User > globalStorage › saoudrizwan.claude-dev › settings > f} cline_mcp_settings.json
+
    - **For Cline or Similar VS Code Extensions (e.g., Cursor)**: Open your configuration file (often `.cursor/mcp.json` or equivalent in Cline's settings). Add the server like this:
      ```json
      {
