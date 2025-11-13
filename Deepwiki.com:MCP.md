@@ -24,6 +24,9 @@ Users > liao6 > Library › Application Support › Code > User > globalStorage 
        }
      }
      ```
+
+Invalid MCP settings schema by Cline -> MCP Servers-> Conifgure
+
      Restart VS Code or reload the extension. Access it via the Cline panel (sidebar icon > menu > MCP Servers) to connect and manage.
    - **For Claude Desktop/Code**: Use the command:
      ```
