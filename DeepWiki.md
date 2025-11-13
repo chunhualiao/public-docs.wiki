@@ -1,5 +1,7 @@
 [[read]]
 
+[[Deepwiki.com:MCP]]
+
 https://github.com/AsyncFuncAI/deepwiki-open
 * [[DeepWiki-Open]]
 * [[DeepWiki:deep research]]
