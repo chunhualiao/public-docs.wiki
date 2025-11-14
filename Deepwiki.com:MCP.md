@@ -6,6 +6,35 @@ Yes, deepwiki.com does provide an MCP server for open source projects indexed on
 
 The base server URL is `https://mcp.deepwiki.com/`, with endpoints supporting SSE (Server-Sent Events) at `/sse` (recommended for most integrations) or Streamable HTTP at `/mcp`.
 
+## OpenAI example
+
+https://platform.openai.com/docs/guides/tools-connectors-mcp
+
+```
+from openai import OpenAI
+
+client = OpenAI()
+
+resp = client.responses.create(
+    model="gpt-5",
+    tools=[
+        {
+            "type": "mcp",
+            "server_label": "deepwiki",
+            "server_url": "https://mcp.deepwiki.com/mcp",
+            "require_approval": {
+                "never": {
+                    "tool_names": ["ask_question", "read_wiki_structure"]
+                }
+            }
+        },
+    ],
+    input="What transport protocols does the 2025-03-26 version of the MCP spec (modelcontextprotocol/modelcontextprotocol) support?",
+)
+
+print(resp.output_text)
+```
+
 ### How to Test the MCP Server for https://deepwiki.com/rose-compiler/rose-full
 Since this is a remote MCP server designed for integration with AI coding assistants (e.g., Cline in VS Code, Claude Desktop, Cursor, or Devin), testing typically involves configuring your client to connect to the server and then invoking its tools via prompts or API calls. No local installation is needed. Here's how to set it up and test:
 
