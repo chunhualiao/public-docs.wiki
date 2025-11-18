@@ -1,5 +1,7 @@
 [[ollama]]
 
+see also [[LiteLLM:option]]
+
 When using models with **Ollama** (via the CLI command `ollama run`, the REST API endpoints like `/api/generate` or `/api/chat`, or client libraries), you can configure inference hyperparameters through two main mechanisms:
 
 1. **Default/fixed settings** — Baked into the model when you create it (via a **Modelfile** using `ollama create`).
