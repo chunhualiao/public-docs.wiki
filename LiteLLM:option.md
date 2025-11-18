@@ -1,3 +1,42 @@
+## Gemini
+
+When using LiteLLM, you can configure hyperparameters at both the provider and model-specific levels, and for general fine-tuning. Available hyperparameters include standard API parameters like  and , provider-specific settings (e.g., ), and fine-tuning parameters such as  and . [[1](https://docs.litellm.ai/docs/completion/input), [2](https://docs.litellm.ai/docs/fine_tuning), [3](https://docs.litellm.ai/docs/completion/provider_specific_params), [4](https://docs.litellm.ai/docs/providers/hyperbolic)]  
+Common configuration parameters 
+
+• Standard API parameters: These are parameters that influence the model's response directly. 
+
+	• : Controls randomness in the output. 
+	• : Limits the length of the generated response. 
+	• : Enables or disables streaming responses. 
+
+• Model-specific parameters: These are often defined when adding a new model to the  and can include provider-specific settings. 
+
+	• : The user-facing alias for the model. 
+	• : A dictionary for LiteLLM-specific configurations, such as  for SageMaker models. 
+	• : A provider-specific parameter, as shown in [LiteLLM's documentation](https://docs.litellm.ai/docs/completion/provider_specific_params) (https://docs.litellm.ai/docs/completion/provider_specific_params). 
+
+• Fine-tuning parameters: These are used for training a model and are specified separately, as detailed in [LiteLLM's fine-tuning documentation](https://docs.litellm.ai/docs/fine_tuning) (https://docs.litellm.ai/docs/fine_tuning). 
+
+	• : The number of examples in each training batch. 
+	• : The number of full training cycles. 
+	• : A scaling factor for the learning rate. [[1](https://docs.litellm.ai/docs/completion/input), [2](https://docs.litellm.ai/docs/fine_tuning), [3](https://docs.litellm.ai/docs/completion/provider_specific_params), [4](https://docs.litellm.ai/docs/providers/hyperbolic), [5](https://docs.litellm.ai/docs/proxy/model_management#:~:text=The%20litellm_params%20parameter%20is%20a%20dictionary%20that,to%20provide%20additional%20information%20about%20the%20model)]  
+
+Where to configure 
+
+• Input/API calls: You can pass standard parameters directly in your API call, such as  or . 
+•  configuration: When setting up models, you can add provider-specific parameters and model-specific configurations within the  in your  file. 
+• Fine-tuning: For fine-tuning jobs, hyperparameters are passed as part of the request body for the specific fine-tuning job. [[2](https://docs.litellm.ai/docs/fine_tuning), [3](https://docs.litellm.ai/docs/completion/provider_specific_params), [4](https://docs.litellm.ai/docs/providers/hyperbolic), [5](https://docs.litellm.ai/docs/proxy/model_management#:~:text=The%20litellm_params%20parameter%20is%20a%20dictionary%20that,to%20provide%20additional%20information%20about%20the%20model), [6](https://amaiya.github.io/onprem/#:~:text=Other%20parameters%20(e.g.%2C%20api_key%20%2C%20device_map%20%2C,by%20supplying%20it%20to%20LLM.%20prompt%20.)]  
+
+AI responses may include mistakes.
+
+[1] https://docs.litellm.ai/docs/completion/input
+[2] https://docs.litellm.ai/docs/fine_tuning
+[3] https://docs.litellm.ai/docs/completion/provider_specific_params
+[4] https://docs.litellm.ai/docs/providers/hyperbolic
+[5] [https://docs.litellm.ai/docs/proxy/model_management](https://docs.litellm.ai/docs/proxy/model_management#:~:text=The%20litellm_params%20parameter%20is%20a%20dictionary%20that,to%20provide%20additional%20information%20about%20the%20model)
+[6] [https://amaiya.github.io/onprem/](https://amaiya.github.io/onprem/#:~:text=Other%20parameters%20(e.g.%2C%20api_key%20%2C%20device_map%20%2C,by%20supplying%20it%20to%20LLM.%20prompt%20.)
+
+## Grok
 LiteLLM provides an **OpenAI-compatible API server** (often called the LiteLLM Proxy) that acts as a unified gateway to over 100 LLM providers (OpenAI, Azure, Anthropic, Cohere, Ollama, Hugging Face, Bedrock, Vertex AI, etc.). The exposed hyperparameters/options fall into two categories:
 
 1. **Per-request options** — Passed in the `/chat/completions`, `/completions`, or `/embeddings` request body (exactly like the OpenAI API).
