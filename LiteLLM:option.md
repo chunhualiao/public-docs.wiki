@@ -5,9 +5,9 @@ Common configuration parameters
 
 • Standard API parameters: These are parameters that influence the model's response directly. 
 
-	• : Controls randomness in the output. 
-	• : Limits the length of the generated response. 
-	• : Enables or disables streaming responses. 
+	• temperature : Controls randomness in the output. 
+	• max_tokens : Limits the length of the generated response. 
+	• stream : Enables or disables streaming responses. 
 
 • Model-specific parameters: These are often defined when adding a new model to the  and can include provider-specific settings. 
 
