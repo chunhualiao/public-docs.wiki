@@ -1,4 +1,6 @@
 
+[[.json vs .jsonl]]
+
 ## pretty-print
 
 python3 -m json.tool $@ > $@.pretty || cp $@ $@.pretty
