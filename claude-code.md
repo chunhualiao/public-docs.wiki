@@ -1,3 +1,5 @@
+https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic
+
 https://www.youtube.com/watch?v=6eBSHbLKuN0
 
 [[claude code:open source alternatives]]
