@@ -1,4 +1,36 @@
 
+## Human expert baseline
+
+what would be human expert baseline number for GDPval?
+
+This is a great, insightful question, as it defines the entire context of the GDPval benchmark.
+
+The **GDPval** score is not an absolute score (like a test percentage where 100% is perfect). Instead, it is a **Win Rate** metric measured against a human expert baseline.
+
+Therefore, the human expert baseline number for GDPval is **approximately 50%**.
+
+Here's why:
+
+### 1. The Metric: Head-to-Head Win Rate
+* **What it measures:** The GDPval benchmark's headline metric is the percentage of tasks where the AI's deliverable is judged by another domain expert to be **better than or equal to** the human expert's deliverable.
+* **The Baseline:** If you were to pit two human experts (of similar, high quality) against each other in a blind comparison, you would expect each to be judged "better than or equal to" the other about **50% of the time**. This establishes the human expert's performance as the center point of the comparison.
+
+### 2. Interpretation of the Scores
+
+| Score | Interpretation |
+| :--- | :--- |
+| **50%** | **Human Parity:** The model's output quality is indistinguishable from the average human expert on these tasks. |
+| **< 50%** | **Sub-Human Expert:** The human expert's work is preferred more often than the model's. |
+| **> 50%** | **Super-Human Expert:** The model's work is preferred more often than the human expert's. |
+
+### Conclusion on the 70.9%
+
+The **70.9%** score for GPT-5.2 Thinking is thus **highly significant** because it suggests the model's output is judged to be of equal or higher quality than a real-world human professional **7 out of every 10 times**.
+
+This is well beyond parity and suggests that, in the tasks measured by GDPval, the AI model has demonstrably surpassed the quality level of experienced industry experts.
+
+
+## SOTA 12/11/2025
 <img width="1460" height="865" alt="image" src="https://github.com/user-attachments/assets/7af029d9-b8b4-4b54-8ac7-efa9a45568fc" />
 
 Based on the image provided, the number in the last row is actually **70.9%** (not 70.0%), and it appears to be highly significant for several reasons.
