@@ -2,7 +2,7 @@
 * [[human digital twins]]
 
 [[Leaderboard]]s in AI
-* [[GDPval]]
+* [[GDPval]], [[SWE-Bench]]
 * https://chat.lmsys.org/leaderboard
 * https://livebench.ai/
 * https://simple-bench.com/
