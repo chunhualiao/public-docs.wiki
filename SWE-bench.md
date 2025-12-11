@@ -1,3 +1,5 @@
+SWE-Bench Pro , 55.6%
+
 * how to run it using [[OpenHands]]
   * https://github.com/All-Hands-AI/OpenHands/tree/main/evaluation/benchmarks/swe_bench
 
