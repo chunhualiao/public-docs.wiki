@@ -1,5 +1,17 @@
 ### OpenRouter Pricing Comparison (as of February 2026)
 
+<html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
+Rank (Original) | Model | Provider | Input Price ($$   /M tokens) | Output Price (   $$/M tokens) | Context Length | Notes / Key Features
+-- | -- | -- | -- | -- | -- | --
+1 | Gemini 3 Flash Preview | Google | $0.50 | $3.00 | 1.05M | High-speed thinking model, agentic workflows, multimodal (text/images/audio/video/PDF)
+2 | Claude Sonnet 4.5 | Anthropic | $3.00 | $15.00 | 1M (beta) / 200K (GA) | Hybrid reasoning for agents & coding; 1M available with beta header
+6 | Gemini 2.5 Flash | Google | $0.30 | $2.50 | 1M+ | Workhorse for reasoning, coding, math; built-in thinking
+9 | Grok 4.1 Fast | xAI | $0.20 | $0.50 | 2M | Best for agentic tool calling, real-world tasks like support/research
+10 | Gemini 2.5 Flash Lite | Google | $0.10 – $0.13 | $0.40 – $0.50 | 1M+ | Ultra-low cost & latency variant, high-volume / long-context use
+
+</body></html>
+
+
 Prices are **per 1 million tokens** and based on the most recent available data from OpenRouter model pages and provider docs.  
 Note: Prices may vary slightly by provider routing, context length thresholds (>128K or >200K tokens often double), or caching. These are **standard rates** (no caching discounts applied unless noted). All models are available via OpenRouter.
 
